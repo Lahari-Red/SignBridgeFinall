@@ -1,0 +1,23 @@
+{
+  "checkpoint": "stream_ctc_v3big.pt",
+  "step": 17500,
+  "vocab": 350,
+  "heldout_unseen_signers": {
+    "isolated": {
+      "exact": 0.753,
+      "word_acc_1_minus_wer": 0.75,
+      "positional_recall": 0.755
+    },
+    "two_words": {
+      "exact": 0.561,
+      "word_acc_1_minus_wer": 0.747,
+      "positional_recall": 0.7405
+    },
+    "four_words": {
+      "exact": 0.308,
+      "word_acc_1_minus_wer": 0.7495,
+      "positional_recall": 0.72725
+    }
+  },
+  "all_data": false
+}

@@ -1,0 +1,80 @@
+vocab 357 words (268 INCLUDE, 89 iSign); rest frames 17136; loaded in 2s
+test words with unseen-signer clips: 185
+params 4.0M
+step 500 loss 5.205 44s
+step 1000 loss 2.050 87s
+step 1500 loss 0.911 130s
+step 2000 loss 0.584 173s
+step 2500 loss 0.404 216s
+  eval {"isolated": {"exact": 0.7666666666666667, "word_acc_1_minus_wer": 0.7666666666666667, "positional_recall": 0.7666666666666667}, "two_words": {"exact": 0.5766666666666667, "word_acc_1_minus_wer": 0.7633333333333333, "positional_recall": 0.76}, "four_words": {"exact": 0.2733333333333333, "word_acc_1_minus_wer": 0.7283333333333334, "positional_recall": 0.7058333333333333}}
+step 3000 loss 0.336 260s
+step 3500 loss 0.299 303s
+step 4000 loss 0.254 346s
+step 4500 loss 0.235 388s
+step 5000 loss 0.190 431s
+  eval {"isolated": {"exact": 0.7933333333333333, "word_acc_1_minus_wer": 0.7933333333333333, "positional_recall": 0.7933333333333333}, "two_words": {"exact": 0.6333333333333333, "word_acc_1_minus_wer": 0.7883333333333333, "positional_recall": 0.7833333333333333}, "four_words": {"exact": 0.30333333333333334, "word_acc_1_minus_wer": 0.7475, "positional_recall": 0.725}}
+step 5500 loss 0.188 475s
+step 6000 loss 0.162 518s
+step 6500 loss 0.149 561s
+step 7000 loss 0.151 604s
+step 7500 loss 0.129 647s
+  eval {"isolated": {"exact": 0.7733333333333333, "word_acc_1_minus_wer": 0.77, "positional_recall": 0.7733333333333333}, "two_words": {"exact": 0.6433333333333333, "word_acc_1_minus_wer": 0.7933333333333333, "positional_recall": 0.7883333333333333}, "four_words": {"exact": 0.3, "word_acc_1_minus_wer": 0.7558333333333334, "positional_recall": 0.74}}
+step 8000 loss 0.128 690s
+step 8500 loss 0.125 732s
+step 9000 loss 0.112 774s
+step 9500 loss 0.105 817s
+step 10000 loss 0.107 860s
+  eval {"isolated": {"exact": 0.7833333333333333, "word_acc_1_minus_wer": 0.7766666666666666, "positional_recall": 0.7866666666666666}, "two_words": {"exact": 0.62, "word_acc_1_minus_wer": 0.7766666666666666, "positional_recall": 0.775}, "four_words": {"exact": 0.3466666666666667, "word_acc_1_minus_wer": 0.765, "positional_recall": 0.7566666666666667}}
+step 10500 loss 0.095 904s
+step 11000 loss 0.096 947s
+step 11500 loss 0.083 989s
+step 12000 loss 0.087 1031s
+step 12500 loss 0.079 1074s
+  eval {"isolated": {"exact": 0.78, "word_acc_1_minus_wer": 0.7766666666666666, "positional_recall": 0.78}, "two_words": {"exact": 0.6066666666666667, "word_acc_1_minus_wer": 0.7783333333333333, "positional_recall": 0.775}, "four_words": {"exact": 0.33666666666666667, "word_acc_1_minus_wer": 0.7616666666666667, "positional_recall": 0.7533333333333333}}
+step 13000 loss 0.089 1118s
+step 13500 loss 0.067 1161s
+step 14000 loss 0.073 1204s
+step 14500 loss 0.068 1247s
+step 15000 loss 0.069 1289s
+  eval {"isolated": {"exact": 0.7766666666666666, "word_acc_1_minus_wer": 0.7766666666666666, "positional_recall": 0.7766666666666666}, "two_words": {"exact": 0.6233333333333333, "word_acc_1_minus_wer": 0.7866666666666666, "positional_recall": 0.7833333333333333}, "four_words": {"exact": 0.32, "word_acc_1_minus_wer": 0.7541666666666667, "positional_recall": 0.7466666666666667}}
+step 15500 loss 0.067 1333s
+step 16000 loss 0.054 1376s
+step 16500 loss 0.056 1419s
+step 17000 loss 0.054 1462s
+step 17500 loss 0.050 1505s
+  eval {"isolated": {"exact": 0.7633333333333333, "word_acc_1_minus_wer": 0.76, "positional_recall": 0.7633333333333333}, "two_words": {"exact": 0.6066666666666667, "word_acc_1_minus_wer": 0.775, "positional_recall": 0.7716666666666666}, "four_words": {"exact": 0.3233333333333333, "word_acc_1_minus_wer": 0.7466666666666667, "positional_recall": 0.735}}
+step 18000 loss 0.051 1548s
+step 18500 loss 0.046 1590s
+step 19000 loss 0.047 1634s
+step 19500 loss 0.046 1676s
+step 20000 loss 0.049 1720s
+  eval {"isolated": {"exact": 0.76, "word_acc_1_minus_wer": 0.76, "positional_recall": 0.7633333333333333}, "two_words": {"exact": 0.59, "word_acc_1_minus_wer": 0.7633333333333333, "positional_recall": 0.7616666666666667}, "four_words": {"exact": 0.31666666666666665, "word_acc_1_minus_wer": 0.7458333333333333, "positional_recall": 0.7341666666666666}}
+step 20500 loss 0.044 1764s
+step 21000 loss 0.042 1807s
+step 21500 loss 0.039 1853s
+step 22000 loss 0.038 1896s
+step 22500 loss 0.042 1942s
+  eval {"isolated": {"exact": 0.7533333333333333, "word_acc_1_minus_wer": 0.75, "positional_recall": 0.7533333333333333}, "two_words": {"exact": 0.5866666666666667, "word_acc_1_minus_wer": 0.765, "positional_recall": 0.7616666666666667}, "four_words": {"exact": 0.3, "word_acc_1_minus_wer": 0.745, "positional_recall": 0.7325}}
+step 23000 loss 0.036 1989s
+step 23500 loss 0.039 2035s
+step 24000 loss 0.040 2078s
+step 24500 loss 0.040 2123s
+step 25000 loss 0.037 2167s
+  eval {"isolated": {"exact": 0.75, "word_acc_1_minus_wer": 0.7466666666666667, "positional_recall": 0.75}, "two_words": {"exact": 0.5966666666666667, "word_acc_1_minus_wer": 0.7716666666666666, "positional_recall": 0.7683333333333333}, "four_words": {"exact": 0.30666666666666664, "word_acc_1_minus_wer": 0.7425, "positional_recall": 0.7316666666666667}}
+final {
+  "isolated": {
+    "exact": 0.747,
+    "word_acc_1_minus_wer": 0.746,
+    "positional_recall": 0.747
+  },
+  "two_words": {
+    "exact": 0.558,
+    "word_acc_1_minus_wer": 0.746,
+    "positional_recall": 0.7445
+  },
+  "four_words": {
+    "exact": 0.341,
+    "word_acc_1_minus_wer": 0.7585,
+    "positional_recall": 0.7475
+  }
+}

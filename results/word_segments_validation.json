@@ -1,0 +1,191 @@
+{
+  "words": [
+    "school",
+    "happy",
+    "mother",
+    "today",
+    "book",
+    "water",
+    "time",
+    "night",
+    "day",
+    "where",
+    "what",
+    "why",
+    "go"
+  ],
+  "chance": 0.07692307692307693,
+  "ctc": {
+    "top1": 0.08333333333333333,
+    "n": 12,
+    "mean_rank": 4.75,
+    "per_word": {
+      "school": {
+        "best": "happy",
+        "rank_of_true": 6
+      },
+      "happy": {
+        "best": "happy",
+        "rank_of_true": 1
+      },
+      "mother": {
+        "best": "today",
+        "rank_of_true": 6
+      },
+      "today": {
+        "best": "happy",
+        "rank_of_true": 2
+      },
+      "book": {
+        "best": "today",
+        "rank_of_true": 3
+      },
+      "water": {
+        "best": "today",
+        "rank_of_true": 4
+      },
+      "time": {
+        "best": "today",
+        "rank_of_true": 10
+      },
+      "night": {
+        "best": "today",
+        "rank_of_true": 7
+      },
+      "day": {
+        "best": "today",
+        "rank_of_true": 4
+      },
+      "where": {
+        "best": "today",
+        "rank_of_true": 3
+      },
+      "what": {
+        "best": "today",
+        "rank_of_true": 5
+      },
+      "go": {
+        "best": "today",
+        "rank_of_true": 6
+      }
+    }
+  },
+  "naive": {
+    "top1": 0.07692307692307693,
+    "n": 13,
+    "mean_rank": 7.923076923076923,
+    "per_word": {
+      "school": {
+        "best": "today",
+        "rank_of_true": 5
+      },
+      "happy": {
+        "best": "today",
+        "rank_of_true": 3
+      },
+      "mother": {
+        "best": "happy",
+        "rank_of_true": 10
+      },
+      "today": {
+        "best": "today",
+        "rank_of_true": 1
+      },
+      "book": {
+        "best": "happy",
+        "rank_of_true": 13
+      },
+      "water": {
+        "best": "today",
+        "rank_of_true": 4
+      },
+      "time": {
+        "best": "today",
+        "rank_of_true": 7
+      },
+      "night": {
+        "best": "happy",
+        "rank_of_true": 13
+      },
+      "day": {
+        "best": "today",
+        "rank_of_true": 9
+      },
+      "where": {
+        "best": "today",
+        "rank_of_true": 8
+      },
+      "what": {
+        "best": "today",
+        "rank_of_true": 12
+      },
+      "why": {
+        "best": "today",
+        "rank_of_true": 10
+      },
+      "go": {
+        "best": "today",
+        "rank_of_true": 8
+      }
+    }
+  },
+  "random": {
+    "top1": 0.15384615384615385,
+    "n": 13,
+    "mean_rank": 6.461538461538462,
+    "per_word": {
+      "school": {
+        "best": "today",
+        "rank_of_true": 5
+      },
+      "happy": {
+        "best": "happy",
+        "rank_of_true": 1
+      },
+      "mother": {
+        "best": "happy",
+        "rank_of_true": 2
+      },
+      "today": {
+        "best": "today",
+        "rank_of_true": 1
+      },
+      "book": {
+        "best": "where",
+        "rank_of_true": 11
+      },
+      "water": {
+        "best": "happy",
+        "rank_of_true": 4
+      },
+      "time": {
+        "best": "today",
+        "rank_of_true": 13
+      },
+      "night": {
+        "best": "what",
+        "rank_of_true": 11
+      },
+      "day": {
+        "best": "today",
+        "rank_of_true": 11
+      },
+      "where": {
+        "best": "happy",
+        "rank_of_true": 4
+      },
+      "what": {
+        "best": "happy",
+        "rank_of_true": 3
+      },
+      "why": {
+        "best": "happy",
+        "rank_of_true": 9
+      },
+      "go": {
+        "best": "today",
+        "rank_of_true": 9
+      }
+    }
+  }
+}

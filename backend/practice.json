@@ -1,0 +1,23 @@
+{
+  "_about": "Practice set for sign -> speech. Every sign is an INCLUDE dataset word with held-out-signer recordings; sentences follow the stitched-sentence patterns the open model was trained on (training/stitch_data.py). 'signs' is the order to sign the words in; English function words (is, a, the) are not signed.",
+  "sentences": [
+    {"text": "Hello teacher", "signs": ["hello", "teacher"]},
+    {"text": "How are you", "signs": ["how are you"]},
+    {"text": "Good evening mother", "signs": ["good evening", "mother"]},
+    {"text": "Thank you teacher", "signs": ["thank you", "teacher"]},
+    {"text": "He is a teacher", "signs": ["he", "teacher"]},
+    {"text": "She is a manager", "signs": ["she", "manager"]},
+    {"text": "They are healthy", "signs": ["they", "healthy"]},
+    {"text": "He is tall", "signs": ["he", "tall"]},
+    {"text": "She is young", "signs": ["she", "young"]},
+    {"text": "The mother is sick", "signs": ["mother", "sick"]},
+    {"text": "The president is a teacher", "signs": ["president", "teacher"]},
+    {"text": "The cat is brown", "signs": ["cat", "brown"]},
+    {"text": "The shirt is red", "signs": ["shirt", "red"]},
+    {"text": "The dog is white", "signs": ["dog", "white"]},
+    {"text": "The new laptop", "signs": ["new", "laptop"]},
+    {"text": "The long train", "signs": ["long", "train"]},
+    {"text": "The president is short", "signs": ["president", "short"]},
+    {"text": "The sister is quiet", "signs": ["sister", "quiet"]}
+  ]
+}

@@ -1,0 +1,791 @@
+{
+  "checkpoint": "signbridge_seq2seq_v6_ep12.pt",
+  "include_test_clips": 1139,
+  "word_gate": -0.25,
+  "conditions": {
+    "clean": {
+      "accuracy": 0.675153643546971,
+      "gate_pass": 0.66900790166813,
+      "spoken_and_right": 0.5601404741000878,
+      "right_of_spoken": 0.8372703412073491
+    },
+    "rest_0.5s": {
+      "accuracy": 0.6742756804214223,
+      "gate_pass": 0.659350307287094,
+      "spoken_and_right": 0.5539947322212467,
+      "right_of_spoken": 0.8402130492676432
+    },
+    "rest_1.5s": {
+      "accuracy": 0.6777875329236172,
+      "gate_pass": 0.6540825285338016,
+      "spoken_and_right": 0.5539947322212467,
+      "right_of_spoken": 0.8469798657718121
+    },
+    "slow_2x": {
+      "accuracy": 0.6382791922739245,
+      "gate_pass": 0.5847234416154522,
+      "spoken_and_right": 0.48024582967515367,
+      "right_of_spoken": 0.8213213213213213
+    },
+    "fast_0.5x": {
+      "accuracy": 0.6584723441615452,
+      "gate_pass": 0.6514486391571555,
+      "spoken_and_right": 0.5390693590869183,
+      "right_of_spoken": 0.8274932614555256
+    },
+    "hold_mid": {
+      "accuracy": 0.6611062335381914,
+      "gate_pass": 0.6374012291483757,
+      "spoken_and_right": 0.5346795434591747,
+      "right_of_spoken": 0.8388429752066116
+    }
+  },
+  "sentence_paused": {
+    "sentences": 300,
+    "word_recall": 0.702523240371846,
+    "all_words_found": 0.41333333333333333,
+    "exact": 0.3566666666666667
+  },
+  "per_word_clean_accuracy": {
+    "actor": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "adult": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "afternoon": {
+      "accuracy": 0.0,
+      "clips": 7
+    },
+    "alright": {
+      "accuracy": 0.8333333333333334,
+      "clips": 6
+    },
+    "animal": {
+      "accuracy": 1.0,
+      "clips": 5
+    },
+    "artist": {
+      "accuracy": 0.42857142857142855,
+      "clips": 7
+    },
+    "author": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "baby": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "bad": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "bank": {
+      "accuracy": 0.0,
+      "clips": 8
+    },
+    "bedroom": {
+      "accuracy": 0.875,
+      "clips": 8
+    },
+    "bicycle": {
+      "accuracy": 0.6,
+      "clips": 5
+    },
+    "big": {
+      "accuracy": 0.0,
+      "clips": 6
+    },
+    "bird": {
+      "accuracy": 0.6,
+      "clips": 5
+    },
+    "black": {
+      "accuracy": 0.75,
+      "clips": 4
+    },
+    "blue": {
+      "accuracy": 0.0,
+      "clips": 4
+    },
+    "boat": {
+      "accuracy": 0.4,
+      "clips": 5
+    },
+    "book": {
+      "accuracy": 0.5,
+      "clips": 8
+    },
+    "boy": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "brother": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "brown": {
+      "accuracy": 1.0,
+      "clips": 5
+    },
+    "bus": {
+      "accuracy": 0.8,
+      "clips": 5
+    },
+    "camera": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "car": {
+      "accuracy": 0.4,
+      "clips": 5
+    },
+    "cat": {
+      "accuracy": 0.6,
+      "clips": 5
+    },
+    "cell phone": {
+      "accuracy": 0.2857142857142857,
+      "clips": 7
+    },
+    "child": {
+      "accuracy": 0.75,
+      "clips": 4
+    },
+    "city": {
+      "accuracy": 0.75,
+      "clips": 8
+    },
+    "clock": {
+      "accuracy": 0.5714285714285714,
+      "clips": 7
+    },
+    "clothing": {
+      "accuracy": 0.0,
+      "clips": 4
+    },
+    "cold": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "colour": {
+      "accuracy": 0.5,
+      "clips": 4
+    },
+    "computer": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "cool": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "court": {
+      "accuracy": 0.5555555555555556,
+      "clips": 9
+    },
+    "cow": {
+      "accuracy": 1.0,
+      "clips": 5
+    },
+    "crowd": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "daughter": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "doctor": {
+      "accuracy": 0.7142857142857143,
+      "clips": 7
+    },
+    "dog": {
+      "accuracy": 0.6,
+      "clips": 5
+    },
+    "dress": {
+      "accuracy": 0.75,
+      "clips": 4
+    },
+    "dry": {
+      "accuracy": 0.8333333333333334,
+      "clips": 6
+    },
+    "evening": {
+      "accuracy": 0.8571428571428571,
+      "clips": 7
+    },
+    "fall": {
+      "accuracy": 0.0,
+      "clips": 8
+    },
+    "family": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "fan": {
+      "accuracy": 0.14285714285714285,
+      "clips": 7
+    },
+    "fast": {
+      "accuracy": 0.0,
+      "clips": 6
+    },
+    "father": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "fish": {
+      "accuracy": 0.6,
+      "clips": 5
+    },
+    "friday": {
+      "accuracy": 0.42857142857142855,
+      "clips": 7
+    },
+    "friend": {
+      "accuracy": 0.25,
+      "clips": 4
+    },
+    "girl": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "good": {
+      "accuracy": 0.16666666666666666,
+      "clips": 6
+    },
+    "good afternoon": {
+      "accuracy": 1.0,
+      "clips": 9
+    },
+    "good evening": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "good morning": {
+      "accuracy": 0.6,
+      "clips": 10
+    },
+    "good night": {
+      "accuracy": 0.7777777777777778,
+      "clips": 9
+    },
+    "grandfather": {
+      "accuracy": 1.0,
+      "clips": 3
+    },
+    "grandmother": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "green": {
+      "accuracy": 0.5,
+      "clips": 4
+    },
+    "grey": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "ground": {
+      "accuracy": 0.8888888888888888,
+      "clips": 9
+    },
+    "happy": {
+      "accuracy": 0.8333333333333334,
+      "clips": 6
+    },
+    "hat": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "he": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "healthy": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "hello": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "horse": {
+      "accuracy": 0.4,
+      "clips": 5
+    },
+    "hospital": {
+      "accuracy": 1.0,
+      "clips": 8
+    },
+    "hot": {
+      "accuracy": 0.5,
+      "clips": 6
+    },
+    "hour": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "house": {
+      "accuracy": 0.75,
+      "clips": 8
+    },
+    "how are you": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "husband": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "i": {
+      "accuracy": 0.6666666666666666,
+      "clips": 6
+    },
+    "india": {
+      "accuracy": 0.7777777777777778,
+      "clips": 9
+    },
+    "it": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "job": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "king": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "lamp": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "laptop": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "large": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "lawyer": {
+      "accuracy": 0.7142857142857143,
+      "clips": 7
+    },
+    "library": {
+      "accuracy": 0.625,
+      "clips": 8
+    },
+    "little": {
+      "accuracy": 0.5,
+      "clips": 6
+    },
+    "location": {
+      "accuracy": 0.5555555555555556,
+      "clips": 9
+    },
+    "long": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "loud": {
+      "accuracy": 0.3333333333333333,
+      "clips": 6
+    },
+    "man": {
+      "accuracy": 0.0,
+      "clips": 4
+    },
+    "manager": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "market": {
+      "accuracy": 0.125,
+      "clips": 8
+    },
+    "minute": {
+      "accuracy": 0.0,
+      "clips": 7
+    },
+    "mobile": {
+      "accuracy": 0.0,
+      "clips": 7
+    },
+    "monday": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "monsoon": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "month": {
+      "accuracy": 0.8571428571428571,
+      "clips": 7
+    },
+    "morning": {
+      "accuracy": 0.42857142857142855,
+      "clips": 7
+    },
+    "mother": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "mouse": {
+      "accuracy": 0.2,
+      "clips": 5
+    },
+    "narrow": {
+      "accuracy": 0.8333333333333334,
+      "clips": 6
+    },
+    "neighbour": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "new": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "night": {
+      "accuracy": 0.375,
+      "clips": 8
+    },
+    "office": {
+      "accuracy": 0.0,
+      "clips": 8
+    },
+    "old": {
+      "accuracy": 0.16666666666666666,
+      "clips": 6
+    },
+    "orange": {
+      "accuracy": 0.75,
+      "clips": 4
+    },
+    "pant": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "parent": {
+      "accuracy": 0.75,
+      "clips": 4
+    },
+    "park": {
+      "accuracy": 0.5555555555555556,
+      "clips": 9
+    },
+    "patient": {
+      "accuracy": 0.8571428571428571,
+      "clips": 7
+    },
+    "phone": {
+      "accuracy": 0.0,
+      "clips": 7
+    },
+    "pink": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "plane": {
+      "accuracy": 1.0,
+      "clips": 5
+    },
+    "player": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "pleased": {
+      "accuracy": 1.0,
+      "clips": 10
+    },
+    "pocket": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "police": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "president": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "priest": {
+      "accuracy": 0.5714285714285714,
+      "clips": 7
+    },
+    "queen": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "quiet": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "radio": {
+      "accuracy": 0.42857142857142855,
+      "clips": 7
+    },
+    "red": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "reporter": {
+      "accuracy": 0.42857142857142855,
+      "clips": 7
+    },
+    "restaurant": {
+      "accuracy": 0.125,
+      "clips": 8
+    },
+    "road": {
+      "accuracy": 0.125,
+      "clips": 8
+    },
+    "saturday": {
+      "accuracy": 0.0,
+      "clips": 7
+    },
+    "school": {
+      "accuracy": 0.625,
+      "clips": 8
+    },
+    "screen": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "season": {
+      "accuracy": 0.8571428571428571,
+      "clips": 7
+    },
+    "secretary": {
+      "accuracy": 0.7142857142857143,
+      "clips": 7
+    },
+    "she": {
+      "accuracy": 0.8333333333333334,
+      "clips": 6
+    },
+    "shirt": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "shoes": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "shop": {
+      "accuracy": 0.3,
+      "clips": 10
+    },
+    "short": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "sick": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "sister": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "skirt": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "slow": {
+      "accuracy": 0.5,
+      "clips": 6
+    },
+    "small": {
+      "accuracy": 0.3333333333333333,
+      "clips": 6
+    },
+    "soldier": {
+      "accuracy": 0.5714285714285714,
+      "clips": 7
+    },
+    "son": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "spring": {
+      "accuracy": 0.8571428571428571,
+      "clips": 7
+    },
+    "store": {
+      "accuracy": 0.5,
+      "clips": 10
+    },
+    "street": {
+      "accuracy": 0.5,
+      "clips": 8
+    },
+    "student": {
+      "accuracy": 0.5714285714285714,
+      "clips": 7
+    },
+    "suit": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "summer": {
+      "accuracy": 0.7142857142857143,
+      "clips": 7
+    },
+    "sunday": {
+      "accuracy": 0.42857142857142855,
+      "clips": 7
+    },
+    "t shirt": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "tall": {
+      "accuracy": 1.0,
+      "clips": 6
+    },
+    "teacher": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "television": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "temple": {
+      "accuracy": 0.8888888888888888,
+      "clips": 9
+    },
+    "thank you": {
+      "accuracy": 0.8,
+      "clips": 10
+    },
+    "they": {
+      "accuracy": 0.6666666666666666,
+      "clips": 6
+    },
+    "thursday": {
+      "accuracy": 0.0,
+      "clips": 7
+    },
+    "ticket": {
+      "accuracy": 0.4,
+      "clips": 5
+    },
+    "time": {
+      "accuracy": 0.625,
+      "clips": 8
+    },
+    "today": {
+      "accuracy": 0.0,
+      "clips": 7
+    },
+    "tomorrow": {
+      "accuracy": 0.0,
+      "clips": 7
+    },
+    "train": {
+      "accuracy": 1.0,
+      "clips": 5
+    },
+    "train station": {
+      "accuracy": 0.8888888888888888,
+      "clips": 9
+    },
+    "train ticket": {
+      "accuracy": 0.4,
+      "clips": 5
+    },
+    "transportation": {
+      "accuracy": 1.0,
+      "clips": 5
+    },
+    "truck": {
+      "accuracy": 1.0,
+      "clips": 5
+    },
+    "tuesday": {
+      "accuracy": 0.42857142857142855,
+      "clips": 7
+    },
+    "university": {
+      "accuracy": 1.0,
+      "clips": 9
+    },
+    "waiter": {
+      "accuracy": 0.5714285714285714,
+      "clips": 7
+    },
+    "warm": {
+      "accuracy": 0.5,
+      "clips": 6
+    },
+    "we": {
+      "accuracy": 0.8333333333333334,
+      "clips": 6
+    },
+    "wednesday": {
+      "accuracy": 1.0,
+      "clips": 7
+    },
+    "week": {
+      "accuracy": 0.8571428571428571,
+      "clips": 7
+    },
+    "wet": {
+      "accuracy": 0.6666666666666666,
+      "clips": 6
+    },
+    "white": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "wide": {
+      "accuracy": 0.3333333333333333,
+      "clips": 6
+    },
+    "wife": {
+      "accuracy": 1.0,
+      "clips": 4
+    },
+    "winter": {
+      "accuracy": 0.0,
+      "clips": 7
+    },
+    "woman": {
+      "accuracy": 0.0,
+      "clips": 4
+    },
+    "year": {
+      "accuracy": 1.0,
+      "clips": 8
+    },
+    "yellow": {
+      "accuracy": 0.0,
+      "clips": 4
+    },
+    "yesterday": {
+      "accuracy": 0.14285714285714285,
+      "clips": 7
+    },
+    "you": {
+      "accuracy": 0.6666666666666666,
+      "clips": 12
+    },
+    "young": {
+      "accuracy": 1.0,
+      "clips": 6
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "checkpoint": "signbridge_seq2seq_v3.pt",
+  "include_test_clips": 1129,
+  "include_words": 269,
+  "isolated_word_free_accuracy": 0.04428697962798937,
+  "isolated_word_closed_set_accuracy": 0.046058458813108945,
+  "stitched_sentences": 1000,
+  "sentence_exact_match": 0.004,
+  "sentence_bleu": 0.5045906614273441,
+  "signed_word_recall": 0.09683333333333331,
+  "examples": [
+    {
+      "ref": "the author goes to the bank",
+      "hyp": "the story of the story in the poem"
+    },
+    {
+      "ref": "alright president",
+      "hyp": "ships punished"
+    },
+    {
+      "ref": "the waiter has a plane",
+      "hyp": "new words learnt from the sky"
+    },
+    {
+      "ref": "alright sister",
+      "hyp": "a girl is talking to her mother's school"
+    },
+    {
+      "ref": "the hat is white",
+      "hyp": "wolf"
+    },
+    {
+      "ref": "good night waiter",
+      "hyp": "islrtc is the sign name"
+    },
+    {
+      "ref": "good afternoon",
+      "hyp": "isl"
+    },
+    {
+      "ref": "the bad family",
+      "hyp": "i have a lot of legs"
+    },
+    {
+      "ref": "the bicycle is green",
+      "hyp": "sign language is very important"
+    },
+    {
+      "ref": "the neighbour and the adult are sick",
+      "hyp": "the house of the house helps us understand the process of making papers in the class"
+    },
+    {
+      "ref": "the quiet television",
+      "hyp": "17 f"
+    },
+    {
+      "ref": "the friend and the brother are old",
+      "hyp": "page 152"
+    },
+    {
+      "ref": "what is the time",
+      "hyp": "let's see what happened"
+    },
+    {
+      "ref": "good morning student",
+      "hyp": "in class 5 the class starts from class 3"
+    },
+    {
+      "ref": "what is that laptop",
+      "hyp": "flies"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "n": 300,
+  "s2t": "signbridge_seq2seq_full.pt",
+  "t2m": "text2motion.pt",
+  "real clip (ceiling)": {
+    "top1": 0.05333333333333334,
+    "top5": 0.08666666666666667,
+    "median_rank": 80.0,
+    "wrist_travel_per_s": 2.0676373875141145,
+    "finger_variation": 0.3763456517457962
+  },
+  "other sentence's clip (floor)": {
+    "top1": 0.006666666666666667,
+    "top5": 0.02,
+    "median_rank": 148.0,
+    "wrist_travel_per_s": 2.0676373875141145,
+    "finger_variation": 0.3763456517457962
+  },
+  "old frame-regression model": {
+    "top1": 0.0,
+    "top5": 0.02,
+    "median_rank": 150.5,
+    "wrist_travel_per_s": 0.30449886386593183,
+    "finger_variation": 0.12800138015300036
+  },
+  "new motion-code model (greedy)": {
+    "top1": 0.006666666666666667,
+    "top5": 0.03333333333333333,
+    "median_rank": 142.0,
+    "wrist_travel_per_s": 0.08763851893444856,
+    "finger_variation": 0.03326754415718218
+  },
+  "new motion-code model (sampled)": {
+    "top1": 0.01,
+    "top5": 0.03333333333333333,
+    "median_rank": 138.0,
+    "wrist_travel_per_s": 0.5368648084625601,
+    "finger_variation": 0.2040073952358216
+  }
+}

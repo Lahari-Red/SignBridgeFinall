@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Section 3 tables</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 24px; }
+  h2 { font-size: 16px; margin: 28px 0 8px; }
+  table { border-collapse: collapse; margin-bottom: 8px; }
+  th, td { border: 1px solid #000; padding: 6px 8px; font-size: 12px; }
+  th { background: #f2f2f2; }
+  td { text-align: right; }
+  td:first-child, th:first-child { text-align: left; }
+</style>
+</head>
+<body>
+<h2>Table 1. Sign-to-text ablation</h2>
+<table>
+<tr><th>Checkpoint</th><th>Isolated exact</th><th>1–4 word recall</th><th>1–4 sequence exact</th><th>iSign BLEU</th><th>iSign chrF</th></tr>
+<tr><td>iSign only</td><td>4.5 [3.3, 5.6]</td><td>2.8 [2.3, 3.5]</td><td>1.3 [0.7, 2.1]</td><td>3.58 [3.41, 3.76]</td><td>21.43 [21.24, 21.62]</td></tr>
+<tr><td>After adding stitched INCLUDE sentences</td><td>6.1 [4.7, 7.6]</td><td>35.4 [33.9, 37.0]</td><td>0.4 [0.1, 0.8]</td><td>3.60 [3.43, 3.76]</td><td>21.79 [21.58, 21.99]</td></tr>
+<tr><td>v5's training changes</td><td>69.0 [66.2, 71.7]</td><td>70.2 [68.2, 71.9]</td><td>40.7 [37.6, 43.7]</td><td>3.67 [3.51, 3.86]</td><td>20.80 [20.61, 20.99]</td></tr>
+<tr><td>Robustness fine-tuning</td><td>67.5 [64.8, 70.4]</td><td>69.6 [67.9, 71.4]</td><td>39.2 [36.2, 42.2]</td><td>3.84 [3.65, 4.02]</td><td>21.24 [21.03, 21.43]</td></tr>
+</table>
+<h2>Table 2. Robustness</h2>
+<table>
+<tr><th>Checkpoint</th><th>Rest 1.5 s</th><th>Half speed</th><th>Held pose</th><th>Paused word recall</th><th>Paused exact</th></tr>
+<tr><td>iSign only</td><td>0.6 [0.2, 1.1]</td><td>1.3 [0.7, 2.0]</td><td>2.9 [1.9, 3.9]</td><td>2.8 [1.7, 3.9]</td><td>0.0 [0.0, 0.0]</td></tr>
+<tr><td>After adding stitched INCLUDE sentences</td><td>2.3 [1.5, 3.2]</td><td>5.4 [4.1, 6.8]</td><td>5.5 [4.2, 7.0]</td><td>39.6 [36.3, 42.6]</td><td>0.3 [0.0, 1.0]</td></tr>
+<tr><td>v5's training changes</td><td>5.0 [3.9, 6.2]</td><td>63.1 [60.3, 66.0]</td><td>65.4 [62.8, 68.1]</td><td>72.6 [69.2, 75.8]</td><td>23.3 [18.7, 28.0]</td></tr>
+<tr><td>Robustness fine-tuning</td><td>67.7 [65.1, 70.4]</td><td>63.8 [61.2, 66.5]</td><td>66.1 [63.3, 68.7]</td><td>70.3 [66.9, 73.6]</td><td>35.7 [30.7, 41.0]</td></tr>
+</table>
+<h2>Table 3. Back-translation</h2>
+<table>
+<tr><th>Motion</th><th>Top-1</th><th>Top-5</th><th>Median rank</th><th>Wrist travel</th></tr>
+<tr><td>Real clip</td><td>5.3 [3.0, 7.7]</td><td>8.7 [5.7, 12.0]</td><td>80 [64, 93]</td><td>2.07 [1.90, 2.29]</td></tr>
+<tr><td>Mismatched real clip</td><td>0.7 [0.0, 1.7]</td><td>2.0 [0.7, 3.7]</td><td>148 [137, 164]</td><td>2.07 [1.90, 2.29]</td></tr>
+<tr><td>Frame regression</td><td>0.0 [0.0, 0.0]</td><td>2.0 [0.7, 3.7]</td><td>150.5 [137.5, 168.0]</td><td>0.30 [0.30, 0.31]</td></tr>
+<tr><td>Motion codes, greedy</td><td>0.7 [0.0, 1.7]</td><td>3.3 [1.7, 5.3]</td><td>142 [122, 159]</td><td>0.09 [0.08, 0.10]</td></tr>
+<tr><td>Motion codes, sampled</td><td>1.0 [0.0, 2.3]</td><td>3.3 [1.7, 5.7]</td><td>138 [120.5, 146.5]</td><td>0.54 [0.51, 0.56]</td></tr>
+</table>
+</body>
+</html>

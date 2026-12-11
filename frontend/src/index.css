@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/* Anek Latin, variable 300-800. Vendored so the typography survives a
+   demo with no network. One file per subset - Google serves the same
+   variable font for every weight. */
+@font-face{font-family:'Anek Latin';font-style:normal;font-weight:300 800;font-display:swap;src:url('/fonts/anek-latin-var-latin.woff2') format('woff2-variations');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Anek Latin';font-style:normal;font-weight:300 800;font-display:swap;src:url('/fonts/anek-latin-var-latin-ext.woff2') format('woff2-variations');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+
+/* SIGNBRIDGE — the ISLRTC grey-seamless studio, restated in slate blue.
+   One flat ground, warm ivory cards resting on it, and a lighter wall behind
+   the avatar so the signing figure reads. Colour is scoped by meaning:
+   marigold acts, vermilion means genuine live capture, indigo means a
+   measured number. There is deliberately no warning hue — nothing here is
+   styled as an error, and a warning colour would eventually get used on the
+   honesty copy, which is a statement of fact, not a fault. */
+@theme {
+  /* ground — the studio wall the whole app sits on */
+  --color-bg: #66798F;
+  --color-on-bg: #F7F6F1;
+  --color-on-bg-dim: #DDE2E8;
+
+  /* the avatar's wall, lighter than the page so the figure reads against it */
+  --color-stage: #8FA0B2;
+  --color-stage-rule: #445A73;
+  --color-stage-caption: #2B3A4B;
+
+  /* paper */
+  --color-surface: #F6F4EE;
+  --color-surface-2: #E8E5DC;
+  --color-field: #FDFCF7;
+  --color-line: #D5D1C6;
+  --color-line-bright: #C7C3B8;
+
+  /* ink on paper */
+  --color-ink: #16202B;
+  --color-ink-figure: #0F1720;
+  --color-ink-body: #333E4B;
+  --color-ink-dim: #5B6673;
+  --color-ink-soft: #868F9B;
+  --color-ink-past: #6E7789;
+
+  /* accents, scoped by meaning */
+  --color-accent: #E9A62B;
+  --color-live: #D0452F;
+  --color-data: #2F4B8F;
+
+  --font-display: "Anek Latin", ui-sans-serif, system-ui, sans-serif;
+}
+
+html, body, #root { height: 100%; }
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  /* Live figures change in place; lining them up stops the jitter that a
+     monospace face was previously doing this job for. */
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+*:focus-visible {
+  outline: 2.5px solid var(--color-live);
+  outline-offset: 2px;
+}
+
+input, button { font-family: inherit; font-variant-numeric: inherit; }
+input[type="range"] { accent-color: var(--color-ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  /* The avatar's motion IS the content — a signer who cannot see the sign move
+     has nothing to read. Interface motion stops; signing does not. */
+  .avatar-motion, .avatar-motion * {
+    animation-duration: revert !important;
+    transition-duration: revert !important;
+  }
+}

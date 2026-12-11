@@ -1,0 +1,6000 @@
+43a0131cb836-1
+  ref: page 91
+  hyp: page 91
+43a0131cb836-2
+  ref: the tiger and the mosquito
+  hyp: big bunny
+43a0131cb836-3
+  ref: read and act out this story
+  hyp: let's read the story
+43a0131cb836-4
+  ref: a tiger was dozing under a tree
+  hyp: and on the right side we have a picture of a lion
+43a0131cb836-5
+  ref: a mosquito came buzzing by
+  hyp: and on the right side of the page we have a table
+43a0131cb836-6
+  ref: the tiger said hey mosquito go away
+  hyp: the king asked the king to go to the desert
+43a0131cb836-7
+  ref: the mosquito said why should i go away
+  hyp: i don't want to go to the bank
+43a0131cb836-8
+  ref: i'm not afraid of you
+  hyp: i don't want to do it
+43a0131cb836-9
+  ref: the tiger was angry he hit out with his paw
+  hyp: and on the right side you have to go to sleep
+43a0131cb836-10
+  ref: page 92 the mosquito flew off
+  hyp: i don't want to go to the bank
+43a0131cb836-11
+  ref: the paw struck his own cheek
+  hyp: and on the right side we have a picture of the river
+43a0131cb836-12
+  ref: the blow scraped his cheek it began to bleed
+  hyp: i am going to tell you
+43a0131cb836-13
+  ref: the mosquito buzzed away
+  hyp: i don't want to go to the forest
+43a0131cb836-14
+  ref: the tiger struck with his other paw
+  hyp: i am going to tell you about this
+43a0131cb836-15
+  ref: the mosquito flew off this time too he hit himself
+  hyp: the sun's upside down
+43a0131cb836-16
+  ref: the tiger was helpless
+  hyp: he said that he can't walk
+43a0131cb836-17
+  ref: the mosquito continued to buzz the tiger got up and quietly walked away
+  hyp: i can't go to the bank
+43a0131cb836-18
+  ref: the mosquito called out after him don't be so proud my friend everyone is great in his own way
+  hyp: if you want to go to the shop
+43a0131cb836-19
+  ref: a story by mrinalini srivastava
+  hyp: the story of the story is varun singh
+43a0131cb836-20
+  ref: new words angry
+  hyp: new words
+43a0131cb836-21
+  ref: bleed great
+  hyp: we have a picture of a boy
+43a0131cb836-22
+  ref: hit
+  hyp: hat
+43a0131cb836-23
+  ref: proud
+  hyp: hat
+43a0131cb836-24
+  ref: let's read
+  hyp: let's read
+43a0131cb836-25
+  ref: i must not hit anyone
+  hyp: i don't want to go alone
+43a0131cb836-26
+  ref: i'm proud to be an indian page
+  hyp: i am going to go back to india
+43a0131cb836-27
+  ref: 93
+  hyp: 33
+43a0131cb836-28
+  ref: reading is fun what was the tiger doing
+  hyp: reading is fun
+43a0131cb836-29
+  ref: when the mosquito came buzzing by
+  hyp: what do you do
+43a0131cb836-30
+  ref: why did the tiger's cheek start to bleed
+  hyp: what was the lion doing
+43a0131cb836-31
+  ref: why did the tiger walk away
+  hyp: what is the lion doing
+43a0131cb836-32
+  ref: let's talk
+  hyp: let's talk
+43a0131cb836-33
+  ref: why did the mosquito say
+  hyp: it is important for you to have to wait for a long time
+43a0131cb836-34
+  ref: i'm not afraid of you
+  hyp: what did you want to do
+43a0131cb836-35
+  ref: say aloud
+  hyp: say aloud
+43a0131cb836-36
+  ref: bank
+  hyp: ship
+43a0131cb836-37
+  ref: goose fun
+  hyp: puffffalo
+43a0131cb836-38
+  ref: lamp
+  hyp: sun
+43a0131cb836-39
+  ref: bin
+  hyp: pit
+43a0131cb836-40
+  ref: gown
+  hyp: kitten
+43a0131cb836-41
+  ref: few lick
+  hyp: what did the child do
+43a0131cb836-42
+  ref: biscuit
+  hyp: let's listen
+43a0131cb836-43
+  ref: grey
+  hyp: bat
+43a0131cb836-44
+  ref: field
+  hyp: let's talk
+43a0131cb836-45
+  ref: lip
+  hyp: say aloud
+43a0131cb836-46
+  ref: bun
+  hyp: puppy
+43a0131cb836-47
+  ref: gun
+  hyp: listen
+43a0131cb836-48
+  ref: fish loose
+  hyp: net
+43a0131cb836-49
+  ref: let's share
+  hyp: let's share
+43a0131cb836-50
+  ref: what do we learn from this story
+  hyp: let's read the story
+43a0131cb836-51
+  ref: describe the lion and the tiger how are they different from each other
+  hyp: what are the things that you can see in the desert
+43a0131cb836-52
+  ref: here in a picture you can see a lion standing next to a tiger
+  hyp: you can see the picture of a bedroom
+43a0131cb836-53
+  ref: page 94
+  hyp: page 44
+43a0131cb836-54
+  ref: let's write
+  hyp: let's read
+43a0131cb836-55
+  ref: fill in the blanks by tracing the dotted woods
+  hyp: here are some words that are given in the space provided below
+43a0131cb836-56
+  ref: 1 a dash was dozing
+  hyp: 1 the sky is going on
+43a0131cb836-57
+  ref: under a tree
+  hyp: flowers
+43a0131cb836-58
+  ref: trace the dots to form the word
+  hyp: dash dash dash
+43a0131cb836-59
+  ref: t i g e r
+  hyp: t
+43a0131cb836-60
+  ref: 2
+  hyp: 2
+43a0131cb836-61
+  ref: a dash came buzzing by
+  hyp: what did the child do you think
+43a0131cb836-62
+  ref: trace the dots to form the word m o
+  hyp: fill in the blanks
+43a0131cb836-63
+  ref: s q u i t o three
+  hyp: s
+43a0131cb836-64
+  ref: the tiger hit out with his dash
+  hyp: what is the lion doing
+43a0131cb836-65
+  ref: trace the dots to make the word p
+  hyp: dash pit
+43a0131cb836-66
+  ref: a w 4
+  hyp: w
+43a0131cb836-67
+  ref: the mosquito buzzed
+  hyp: i don't have any time
+43a0131cb836-68
+  ref: dash trace the dots
+  hyp: and on the right side of the page we have a picture of a boy
+43a0131cb836-69
+  ref: to make the word awa
+  hyp: this is called the ganga
+43a0131cb836-70
+  ref: y 5
+  hyp: what is the area of the square
+43a0131cb836-71
+  ref: everyone is dash in his own way trace the dots to make the word gr e a t
+  hyp: blank why didn't you like to go
+43a0131cb836-72
+  ref: page 95
+  hyp: page 95
+43a0131cb836-73
+  ref: let's read and write
+  hyp: let's read
+43a0131cb836-74
+  ref: g h i
+  hyp: g h g i g i
+43a0131cb836-75
+  ref: j k
+  hyp: k k k
+43a0131cb836-76
+  ref: l
+  hyp: l
+43a0131cb836-77
+  ref: here are some alphabets given below connect the dots to complete each and every alphabet g
+  hyp: now connect the dots to complete the letters
+43a0131cb836-78
+  ref: h i j k l
+  hyp: kim jong universe
+43a0131cb836-79
+  ref: follow the same pattern for each and every line
+  hyp: now connect the dots to complete the letters
+43a0131cb836-80
+  ref: page 96 let's do
+  hyp: page 99 let's draw
+43a0131cb836-81
+  ref: look at the pictures below
+  hyp: look at the pictures
+43a0131cb836-82
+  ref: what are the cat and mouse saying
+  hyp: what is the colour of the cat
+43a0131cb836-83
+  ref: first say this in your language
+  hyp: in english i am an animal
+43a0131cb836-84
+  ref: now act out the story and say the words and sentences in english
+  hyp: write the names of the children in the space provided below
+43a0131cb836-85
+  ref: the giant mouse
+  hyp: a big frog
+43a0131cb836-86
+  ref: in the first picture you can see a mouse holding a piece of cheese while the cat secretly notices him
+  hyp: here you can see a picture of a pothole
+43a0131cb836-87
+  ref: in the second picture the cat is chasing after the mouse while the mouse runs away in the third picture
+  hyp: here you can see a picture of a cat
+43a0131cb836-88
+  ref: the rat is trying to scare the cat off using a magnifying glass
+  hyp: on the right side we have a picture of a boy standing on the right side of the page
+57cab2a92c69-1
+  ref: page 28
+  hyp: page 8
+57cab2a92c69-2
+  ref: here we can see a lovely picture of a tree on which are seated a bird and many of its young ones page
+  hyp: here you can see a beautiful picture of a beautiful bear and a beautiful beak
+57cab2a92c69-3
+  ref: 29
+  hyp: page 39
+57cab2a92c69-4
+  ref: flying together
+  hyp: a big big big big big big big big big big big big big big big big big big big big big big big big big big big big big
+57cab2a92c69-5
+  ref: what are some of the things your parents and teachers
+  hyp: she's mother's mother's mother said
+57cab2a92c69-6
+  ref: tell you to do on time
+  hyp: what is the reason for this
+57cab2a92c69-7
+  ref: get up in the morning
+  hyp: a big buzzzzy
+57cab2a92c69-8
+  ref: do the homework
+  hyp: this is the sign name
+57cab2a92c69-9
+  ref: pack your school bag
+  hyp: you can go to school
+57cab2a92c69-10
+  ref: trees and plants are to be conserved
+  hyp: the ships are trying to protect the ship
+57cab2a92c69-11
+  ref: discuss in class and find out which plants
+  hyp: there are many countries around the world
+57cab2a92c69-12
+  ref: creepers or trees may be harmful for the existence of others
+  hyp: what are the things that you can do
+57cab2a92c69-13
+  ref: what happened when you didn't do as they asked you to do
+  hyp: what does the child want to do
+57cab2a92c69-15
+  ref: deep in a forest stood a very tall tree
+  hyp: a big bunny
+57cab2a92c69-16
+  ref: its leafy branches spread out like strong arms this tree
+  hyp: in the sky the sun is very cold and it is very cold that we can see a lot of animals
+57cab2a92c69-17
+  ref: was the home of a flock of wild geese
+  hyp: which is called geometry
+57cab2a92c69-19
+  ref: they felt safe there
+  hyp: i don't want to go to the top
+57cab2a92c69-20
+  ref: one of the geese was a wise old bird
+  hyp: he was very well known for his life
+57cab2a92c69-22
+  ref: he noticed a small creeper at the foot of the tree
+  hyp: and on the right side you can see a picture of a tree
+57cab2a92c69-23
+  ref: spoke to the other birds about it
+  hyp: i can't go to the shop
+57cab2a92c69-24
+  ref: do you see that creeper
+  hyp: i can't go to the shop
+57cab2a92c69-25
+  ref: he said to them
+  hyp: you can see a picture of a tree
+57cab2a92c69-26
+  ref: let us destroy it
+  hyp: and on the right side you can see somebody on the right side
+57cab2a92c69-27
+  ref: why must we destroy it ask the geese in surprise
+  hyp: i'm going to tell you about a few things that's why i'm going to do it
+57cab2a92c69-28
+  ref: it is so small what harm can it do
+  hyp: i'm going to tell you about it
+57cab2a92c69-29
+  ref: my friends replied the wise old bird that little creeper will soon grow as it creeps up this tree it will become thick and strong what of that asked the geese
+  hyp: when he heard that he couldn't let him go to the back
+57cab2a92c69-30
+  ref: what harm can a creeper do us don't you see reply the wise bird with the help of that creeper it will be possible for someone to climb this tree a hunter can come up and kill us all page
+  hyp: he said that he couldn't go to the shop but he couldn't do it
+57cab2a92c69-31
+  ref: 30
+  hyp: 3
+57cab2a92c69-32
+  ref: well there's no hurry they replied the creeper is very small
+  hyp: and on the right side we have the right side of the page
+57cab2a92c69-33
+  ref: it would be a pity to destroy it now
+  hyp: i can't do it
+57cab2a92c69-34
+  ref: destroy the creeper while it is still young
+  hyp: i can't walk on the right side
+57cab2a92c69-35
+  ref: the old bird advised now it is tender and you can cut it easily
+  hyp: the king told him that he couldn't be able to do it
+57cab2a92c69-36
+  ref: later it will become hard and you will not be able to cut it
+  hyp: he ran away from his house
+57cab2a92c69-37
+  ref: we'll see we'll see answered the birds
+  hyp: when he saw the video he saw the video he saw the video
+57cab2a92c69-38
+  ref: but they did not destroy the creeper
+  hyp: they are not allowed to use plastic bags
+57cab2a92c69-39
+  ref: they forgot the wise old bird's advice
+  hyp: he said he will go to the bank
+57cab2a92c69-40
+  ref: as the creeper grew it began winding its way up the tree
+  hyp: when you go to the top right side you can see a picture of a boy wearing a t shirt
+57cab2a92c69-41
+  ref: stronger and stronger it became until it was as strong as a thick rope one morning when the geese had gone out in search of food
+  hyp: it's very cold
+57cab2a92c69-42
+  ref: a hunter came to the forest
+  hyp: the story of the story is shown in the story
+57cab2a92c69-43
+  ref: so
+  hyp: the sky has said that
+57cab2a92c69-44
+  ref: and this is where the wild geese live he said to himself
+  hyp: there are many people who are in the forests
+57cab2a92c69-45
+  ref: when they come back in the evening
+  hyp: when he came to sleep he came to the night
+57cab2a92c69-46
+  ref: i shall catch them
+  hyp: he was shocked to see the video
+57cab2a92c69-47
+  ref: the hunter climbed up the tree with the help of the creeper
+  hyp: in the picture you can see a boy wearing a t shirt and a tumbler
+57cab2a92c69-48
+  ref: he got to the top
+  hyp: in the sky
+57cab2a92c69-49
+  ref: and spread his net there page 31
+  hyp: the tree page number 4
+57cab2a92c69-51
+  ref: then he climbed down and went away
+  hyp: the indian army reached the spot
+57cab2a92c69-52
+  ref: in the evening the geese returned home
+  hyp: when he came to his house he came to his house
+57cab2a92c69-53
+  ref: they did not notice the net
+  hyp: they will not be allowed to enter the house
+57cab2a92c69-54
+  ref: as they flew into the tree they were trapped they struggled hard to get out but could not help help cried the geese we are caught in the hunter's net oh what shall we do don't make a fuss now long ago i told you to destroy the creeper but you did not
+  hyp: there are two different types of garbage that are being used in the seas
+57cab2a92c69-55
+  ref: now see what has happened
+  hyp: how did the child see the video
+57cab2a92c69-56
+  ref: tomorrow morning the hunter will come back and kill us all
+  hyp: the farmer's wife went to the river and ran away
+57cab2a92c69-57
+  ref: we were foolish
+  hyp: this is why they are not able to do it
+57cab2a92c69-58
+  ref: wept the birds we are very sorry
+  hyp: what do you think is your dream to be a part of your life
+57cab2a92c69-59
+  ref: we did not listen to you
+  hyp: i can't do it
+57cab2a92c69-60
+  ref: please tell us what to do
+  hyp: i can't be able to do it i can't do it
+57cab2a92c69-61
+  ref: then listen carefully
+  hyp: we can see a picture of a room with a pinhole camera
+57cab2a92c69-62
+  ref: when the hunter comes you must all pretend to be dead just lie still
+  hyp: when he came to the river he ran away he ran away he ran away
+57cab2a92c69-63
+  ref: the hunter will not want dead birds
+  hyp: i am sure you will be able to see if you want to go back to india
+57cab2a92c69-64
+  ref: he will throw us to the ground
+  hyp: when he heard that he couldn't go to the river he couldn't go away
+57cab2a92c69-65
+  ref: it will then be easy for him to climb down collect the dead birds
+  hyp: i can't walk on my feet i can't walk
+57cab2a92c69-66
+  ref: and take them home
+  hyp: i don't have to do it
+57cab2a92c69-67
+  ref: page 32
+  hyp: page 3
+57cab2a92c69-68
+  ref: when the last of us has been thrown down we must quickly get up
+  hyp: he ran away from the tree
+57cab2a92c69-69
+  ref: and fly away
+  hyp: the king told him to go to the shop
+57cab2a92c69-71
+  ref: in the morning the hunter came to the tree and climbed up he looked at the geese in the net they are all dead
+  hyp: he said that he could not be able to run away from the river and fell into the river
+57cab2a92c69-72
+  ref: he muttered to himself
+  hyp: and on the right side we have a picture of a bird
+57cab2a92c69-73
+  ref: he threw them out of the net one by one
+  hyp: i don't want to do it
+57cab2a92c69-74
+  ref: the birds lay still until the last one had been thrown down then all
+  hyp: a big big big big big big blew
+57cab2a92c69-75
+  ref: at once they got up flapped their wings and flew away
+  hyp: on the right side we have a picture of a boy standing on the right side of the page
+57cab2a92c69-76
+  ref: the hunter was taken by surprise from the top of the tree he watched all the geese fly away
+  hyp: i don't want to go to the shop
+57cab2a92c69-77
+  ref: a story by shiv kumar
+  hyp: in the story a 27 year old man named kannada
+57cab2a92c69-78
+  ref: adapted from stories from panchatantra
+  hyp: he was awarded the padma shri
+57cab2a92c69-79
+  ref: a wise old bird
+  hyp: the story of the cave
+57cab2a92c69-80
+  ref: new words
+  hyp: new words
+57cab2a92c69-81
+  ref: geese
+  hyp: do you think g e g e g
+57cab2a92c69-82
+  ref: plural for goose
+  hyp: there are many animals
+57cab2a92c69-83
+  ref: large web footed bird
+  hyp: goosebugs and wolf
+57cab2a92c69-84
+  ref: creeper
+  hyp: clay potholes
+57cab2a92c69-85
+  ref: plant that needs support to grow usually along a wall or a tree
+  hyp: they said that they are not allowed to enter the border and are not allowed to enter the country
+57cab2a92c69-86
+  ref: winding
+  hyp: wolf
+57cab2a92c69-88
+  ref: go in circular spiral course
+  hyp: and on the right side you can see a little monkey
+57cab2a92c69-89
+  ref: muttered
+  hyp: mittune
+57cab2a92c69-90
+  ref: spoken in a low tone
+  hyp: blue
+57cab2a92c69-91
+  ref: flapped
+  hyp: flies
+57cab2a92c69-92
+  ref: move wings up and down page 33
+  hyp: a big big big big big big tree page 4
+57cab2a92c69-94
+  ref: let's read
+  hyp: let's read
+57cab2a92c69-95
+  ref: 1 where did the geese live
+  hyp: 1
+57cab2a92c69-96
+  ref: 2
+  hyp: where did the children go to the house 3
+57cab2a92c69-97
+  ref: why did the old bird advise
+  hyp: you all know that the old man was aware about it
+57cab2a92c69-98
+  ref: the other words to destroy the creeper
+  hyp: but he didn't have a baby
+57cab2a92c69-100
+  ref: 3 why did the geese cry help help
+  hyp: 3 what does the turtle do you want to do
+57cab2a92c69-101
+  ref: 4 what did the hunter do when he thought that the geese were dead
+  hyp: what do you think about the child's wristling
+57cab2a92c69-102
+  ref: 5 why did the geese pretend to be dead 6
+  hyp: what is the monkey's wristling
+57cab2a92c69-103
+  ref: describe one incident when you got into trouble because you did not do your work on time
+  hyp: if you have a lot of experiences then you will be able to breathe in your life
+57cab2a92c69-104
+  ref: state whether the following statements are true or false 1
+  hyp: let's read the following sentences 1
+57cab2a92c69-105
+  ref: the tree was the house of a flock of parrots
+  hyp: here you can see a picture of a beard
+57cab2a92c69-106
+  ref: 2
+  hyp: 2
+57cab2a92c69-107
+  ref: the wise old bird wanted the creeper to be destroyed
+  hyp: to the right side of the page we have a picture of a little monkey
+57cab2a92c69-108
+  ref: 3 the hunter climbed the tree with the help of a ladder
+  hyp: 3 there is a picture of a tree in the sky
+57cab2a92c69-109
+  ref: 4 when caught
+  hyp: 4 big
+57cab2a92c69-110
+  ref: in the net the foolish birds began to weep
+  hyp: the lion came to the fair and saw a big big big big big big big big big big big cat
+57cab2a92c69-111
+  ref: 5 the wise old bird helped them to escape
+  hyp: 5 the child was sleeping in the bedroom
+57cab2a92c69-112
+  ref: page 34
+  hyp: page 34
+57cab2a92c69-113
+  ref: let's listen
+  hyp: let's talk
+57cab2a92c69-114
+  ref: listen to the following paragraph
+  hyp: let's read the text
+57cab2a92c69-115
+  ref: the ant and the dove
+  hyp: imitation
+57cab2a92c69-116
+  ref: on his way home an ant saw a sparkling fountain
+  hyp: when i saw the tree i saw a big beard and ran away from the sea
+57cab2a92c69-117
+  ref: he crawled onto its wall to take a closer look
+  hyp: i am very excited to see the isl interpretation i am very excited to see the isl interpretation
+57cab2a92c69-119
+  ref: suddenly he slipped and fell into the water
+  hyp: and then there were a lot of water on the ground
+57cab2a92c69-120
+  ref: he gurgled and panicked and waved his legs in the air help i can't swim he cried luckily
+  hyp: the forest department came to the forest and ran away from the forest
+57cab2a92c69-121
+  ref: just at that moment a friendly dove flew by
+  hyp: he was wearing a t shirt and a t shirt
+57cab2a92c69-122
+  ref: she saw that the tiny ant was drowning and quickly flew to a nearby tree
+  hyp: he ran away from the tree and ran away
+57cab2a92c69-123
+  ref: she pulled off a leaf and let it glide down to the ant here you are she cooed and
+  hyp: he ran away from the tree and ran away
+57cab2a92c69-124
+  ref: flew away
+  hyp: and on the right side we have the right side
+57cab2a92c69-125
+  ref: adapted from aesop's fables
+  hyp: the story of the story is satisfactox
+57cab2a92c69-126
+  ref: 1 why do you think the dove
+  hyp: 1 what is the old man
+57cab2a92c69-127
+  ref: helped the ant
+  hyp: what do you think
+57cab2a92c69-128
+  ref: 2
+  hyp: 2 let's read the table
+57cab2a92c69-129
+  ref: how do you think the ant felt on finding the leaf
+  hyp: what do you think about the child's life
+57cab2a92c69-130
+  ref: 3 have you ever been in trouble like the ant did
+  hyp: the third one is the third one is a picture of a dog
+57cab2a92c69-131
+  ref: anyone help you
+  hyp: let me tell you about it
+57cab2a92c69-132
+  ref: page 35
+  hyp: page 35
+57cab2a92c69-133
+  ref: let's talk
+  hyp: let's talk
+57cab2a92c69-134
+  ref: 1 work in pairs
+  hyp: 1 b
+57cab2a92c69-135
+  ref: ask your friend questions about all the things he does
+  hyp: write the letters on the right side of the page
+57cab2a92c69-136
+  ref: use question words such as
+  hyp: 5 word building
+57cab2a92c69-137
+  ref: where
+  hyp: aeroplane
+57cab2a92c69-138
+  ref: what
+  hyp: what is it
+57cab2a92c69-139
+  ref: how who
+  hyp: what do you want
+57cab2a92c69-141
+  ref: when
+  hyp: for a long time
+57cab2a92c69-142
+  ref: why
+  hyp: let's do
+57cab2a92c69-143
+  ref: one is done for you
+  hyp: let's do
+57cab2a92c69-144
+  ref: anu
+  hyp: what are the names of the old man's names
+57cab2a92c69-145
+  ref: i watched tv in the evening
+  hyp: when he saw that he was watching the match he was watching the match
+57cab2a92c69-146
+  ref: amit
+  hyp: when he saw that he couldn't let him go to the shop
+57cab2a92c69-147
+  ref: when do you watch tv anu
+  hyp: he said the barber would be able to hear the barber
+57cab2a92c69-148
+  ref: i play games amit
+  hyp: the man then ran away from the body and ran away
+57cab2a92c69-149
+  ref: blank
+  hyp: dash 7
+57cab2a92c69-150
+  ref: i collect stamps amit
+  hyp: when the man asked him to go to the hospital he gave him a baby to the hospital
+57cab2a92c69-151
+  ref: blank anu
+  hyp: dash
+57cab2a92c69-152
+  ref: i play in the ground amit
+  hyp: and on the right side we have the right side of the page
+57cab2a92c69-153
+  ref: blank anu
+  hyp: dash
+57cab2a92c69-154
+  ref: on sunday i go shopping
+  hyp: and on the bottom of the page
+57cab2a92c69-155
+  ref: amit
+  hyp: when he saw that he was 15 years old he was raped by the police
+57cab2a92c69-156
+  ref: blank 2
+  hyp: blank 2
+57cab2a92c69-157
+  ref: answer these questions about yourself
+  hyp: let's read the following sentences 1
+57cab2a92c69-158
+  ref: one what is your name
+  hyp: what is the space provided in the space provided below 1
+57cab2a92c69-159
+  ref: 2 what languages do you speak
+  hyp: what do you know in the sky
+57cab2a92c69-160
+  ref: 3 how old are you
+  hyp: what does the sultan go to the barrel
+57cab2a92c69-161
+  ref: 4 which is your favourite food
+  hyp: what do you like to do
+57cab2a92c69-162
+  ref: 5 where did you go yesterday
+  hyp: there are five things that are going on
+57cab2a92c69-163
+  ref: 6 which country do you belong to
+  hyp: what is the tree in the sky
+57cab2a92c69-164
+  ref: 7 when do you go to sleep
+  hyp: do you want to go to sleep at night
+57cab2a92c69-165
+  ref: 8 why do you drink milk
+  hyp: what did the ball do you do
+57cab2a92c69-166
+  ref: page 36
+  hyp: page 34
+57cab2a92c69-167
+  ref: 3 in groups of 5 discuss what you would do if you were caught in the following situations
+  hyp: 3 what is the colour of the wolf on the right side of the page
+57cab2a92c69-168
+  ref: your friend falls in the play field
+  hyp: the friend's friend's friend's friend
+57cab2a92c69-169
+  ref: and is hurt
+  hyp: let's go
+57cab2a92c69-170
+  ref: you are trapped in a fire
+  hyp: it's like a big buzzzzy
+57cab2a92c69-171
+  ref: you are stuck in a traffic jam
+  hyp: the bus drivers are driving
+57cab2a92c69-172
+  ref: let's write 1
+  hyp: let's write 1
+57cab2a92c69-173
+  ref: the words in the clouds describe something or someone in the story
+  hyp: in the sky there are some words that you can see the words in the sky
+57cab2a92c69-174
+  ref: name them in the blanks provided
+  hyp: what are the words that you think about
+57cab2a92c69-175
+  ref: make sentences of your own with the words given in the clouds wise
+  hyp: help the children understand the text in english
+57cab2a92c69-176
+  ref: blank careless
+  hyp: blank
+57cab2a92c69-177
+  ref: blank
+  hyp: blank
+57cab2a92c69-178
+  ref: thick and strong blank
+  hyp: b dash
+57cab2a92c69-179
+  ref: foolish blank
+  hyp: dash
+57cab2a92c69-180
+  ref: tall blank
+  hyp: the sky dash
+57cab2a92c69-181
+  ref: page 38
+  hyp: page 37
+57cab2a92c69-182
+  ref: 2 here are some answers about the given picture
+  hyp: 2 here is a picture of a and a
+57cab2a92c69-183
+  ref: 1 the color of the ant is black
+  hyp: 1 what is the reason for your mind
+57cab2a92c69-184
+  ref: 2 it lives on land 3 it has
+  hyp: 2 when you go to the house 4
+57cab2a92c69-185
+  ref: 3 long antennae
+  hyp: buzzzzz
+57cab2a92c69-186
+  ref: 4 it crawls on the ground
+  hyp: 4 when we go to the shop
+57cab2a92c69-187
+  ref: 5 it eats sugar
+  hyp: five flowers and flowers
+57cab2a92c69-188
+  ref: now frame questions for the above answers
+  hyp: apadzzzzzzzzzzzzzzzzzzzzzzzzzz advertises
+57cab2a92c69-189
+  ref: you have been provided with a space three
+  hyp: fill in the blanks 3
+57cab2a92c69-190
+  ref: fill in the blanks with prepositions
+  hyp: dash dash
+57cab2a92c69-191
+  ref: such as to
+  hyp: you can see the news of the diversity of the diversity of the song
+57cab2a92c69-192
+  ref: at off
+  hyp: a f
+57cab2a92c69-193
+  ref: on
+  hyp: o n
+57cab2a92c69-194
+  ref: in into
+  hyp: nitish kumar's name is nitish kumar
+57cab2a92c69-195
+  ref: with
+  hyp: w
+57cab2a92c69-196
+  ref: one has been done for you
+  hyp: if you have to be able to understand what you do
+57cab2a92c69-197
+  ref: 1
+  hyp: 1
+57cab2a92c69-198
+  ref: this tree was the home of a flock of wild geese
+  hyp: in the picture you can see some animals on the right side of the house
+57cab2a92c69-199
+  ref: 2
+  hyp: 2
+57cab2a92c69-200
+  ref: he noticed the creeper blank the foot of the tree the creeper blank the foot of the tree 3
+  hyp: and on the right side we see the picture of the tree 3
+57cab2a92c69-201
+  ref: it would be a pity blank destroy it now
+  hyp: when he came to the shop he was adamant he was adamant
+57cab2a92c69-202
+  ref: 4 as they flew blank the tree they were trapped
+  hyp: 4 there is a picture of a bear
+57cab2a92c69-203
+  ref: 5 the boy ran blank the dog
+  hyp: 5 there is a picture of a girl
+57cab2a92c69-205
+  ref: 6 the frogs jumped
+  hyp: 6 flies
+57cab2a92c69-206
+  ref: blank the well 8
+  hyp: he was very surprised to see the beard he saw a big beard
+57cab2a92c69-207
+  ref: the girl was thrilled blank see her new bicycle
+  hyp: he was very happy to see the girl's wolf and he was very happy to see the boy's hand
+57cab2a92c69-208
+  ref: 8 the birds were caught blank the net
+  hyp: 2 a big big big big big big tree
+57cab2a92c69-209
+  ref: 9 the children walked blank the bridge
+  hyp: the horrrrificient in the horrrifics of the mountains
+57cab2a92c69-210
+  ref: page 39
+  hyp: page 38
+57cab2a92c69-211
+  ref: 4 complete the paragraph with suitable words from the box
+  hyp: 4 read the following sentences in the space below and write the names of the following sentences
+57cab2a92c69-212
+  ref: around
+  hyp: pit
+57cab2a92c69-213
+  ref: across
+  hyp: aer
+57cab2a92c69-214
+  ref: with
+  hyp: ship
+57cab2a92c69-215
+  ref: along
+  hyp: o
+57cab2a92c69-216
+  ref: to
+  hyp: t
+57cab2a92c69-217
+  ref: after next to
+  hyp: in the mountains
+57cab2a92c69-218
+  ref: into
+  hyp: ship
+57cab2a92c69-219
+  ref: from
+  hyp: i'm going to tell you
+57cab2a92c69-220
+  ref: one day i was walking blank the bank of the river
+  hyp: one day i can dash
+57cab2a92c69-221
+  ref: i saw my friend running blank the field
+  hyp: i'm going to play with my friends my friend
+57cab2a92c69-222
+  ref: he was calling my name and waving blank me
+  hyp: i can go to the sky
+57cab2a92c69-223
+  ref: i stopped and waited
+  hyp: i don't have to wait
+57cab2a92c69-224
+  ref: blank some time
+  hyp: he had a long time
+57cab2a92c69-225
+  ref: he reached where i was standing
+  hyp: i'm going to be able to walk on the road
+57cab2a92c69-226
+  ref: he said i went all blank
+  hyp: i want to go to the shop
+57cab2a92c69-227
+  ref: the town looking for you
+  hyp: i can see what you want to do
+57cab2a92c69-228
+  ref: i have some exciting news to share
+  hyp: he was a very good singer
+57cab2a92c69-229
+  ref: blank you
+  hyp: to the right side of the page
+57cab2a92c69-230
+  ref: do you remember the old house
+  hyp: this is called n
+57cab2a92c69-231
+  ref: blank the name tree
+  hyp: he had to go to the bedroom of his house
+57cab2a92c69-232
+  ref: guess who is moving blank that house
+  hyp: and on the right side there's a picture of a bear
+57cab2a92c69-233
+  ref: janak das the great magician
+  hyp: abhijeet's son abhijeet and his son are very famous
+57cab2a92c69-234
+  ref: now we can learn lots of magic tricks blank him
+  hyp: here is a table given below the table
+57cab2a92c69-235
+  ref: 5
+  hyp: 5 pig
+57cab2a92c69-236
+  ref: fill in the blanks given below with question words
+  hyp: now trace the dotted lines to complete the following sentences
+57cab2a92c69-237
+  ref: for example where do you live 2
+  hyp: what do you think is the opposite of the child's wolf
+57cab2a92c69-238
+  ref: blank do you play 3
+  hyp: the game is blank 2
+57cab2a92c69-239
+  ref: blank do you get up
+  hyp: blank
+57cab2a92c69-240
+  ref: 3 blank do you have for breakfast 4
+  hyp: 3 blank 5
+57cab2a92c69-241
+  ref: blank do you go to school
+  hyp: i can dash
+57cab2a92c69-242
+  ref: 5 blank do you like best in the school
+  hyp: when you go to school you have to go to school to school
+57cab2a92c69-243
+  ref: games art or music
+  hyp: if you are not able to do it
+57cab2a92c69-245
+  ref: 6 blank is your birthday
+  hyp: it's a dash
+57cab2a92c69-246
+  ref: 7 blank do you want for your birthday
+  hyp: i can't be able to do it
+57cab2a92c69-247
+  ref: page 40
+  hyp: page 39
+57cab2a92c69-248
+  ref: 6 reference to context
+  hyp: 6 flexible
+57cab2a92c69-249
+  ref: 1 well
+  hyp: buzzzz
+57cab2a92c69-250
+  ref: there's no hurry the creeper is very small it would be a pity to destroy it now
+  hyp: it's a big breach on the top of the bed
+57cab2a92c69-251
+  ref: 2 so this is where the wild geese live
+  hyp: on the left side there is a picture of a square
+57cab2a92c69-253
+  ref: who said this blank
+  hyp: here is a picture of a square
+57cab2a92c69-254
+  ref: blank
+  hyp: i want to write down the names of the words in the space provided below
+57cab2a92c69-255
+  ref: to whom was it said blank blank
+  hyp: here are some words that are given in the space provided in the space provided below
+57cab2a92c69-256
+  ref: when was it said blank blank
+  hyp: here you can see a picture of a boy on the right side
+57cab2a92c69-258
+  ref: draw pictures of the speakers of the above lines
+  hyp: and on the right side of the page we have a picture of a square
+57cab2a92c69-261
+  ref: fun time
+  hyp: enjoy
+57cab2a92c69-262
+  ref: 1 proverbs are short wise sayings for example
+  hyp: 1 do you know that there is no one knows that it's true
+57cab2a92c69-263
+  ref: look before you leap
+  hyp: when he saw that he could not see the video
+57cab2a92c69-264
+  ref: this means that we should think carefully before we take any action
+  hyp: what do you think is the wristling of the dog
+57cab2a92c69-265
+  ref: here are some popular english proverbs
+  hyp: do you think the punjabi man is a famous singer
+57cab2a92c69-266
+  ref: read them aloud together and discuss what each could mean
+  hyp: we have to find out what you want to do
+57cab2a92c69-267
+  ref: old is gold
+  hyp: music
+57cab2a92c69-268
+  ref: as you sow so shall you reap
+  hyp: and on the right side of the page we have a table
+57cab2a92c69-269
+  ref: unity is strength
+  hyp: butterflies
+57cab2a92c69-270
+  ref: united we stand
+  hyp: it was very difficult to control the situation
+57cab2a92c69-271
+  ref: divided we fall
+  hyp: wolf
+57cab2a92c69-272
+  ref: a friend in need is a friend indeed
+  hyp: what are you like to do
+57cab2a92c69-273
+  ref: 2
+  hyp: 3
+57cab2a92c69-274
+  ref: look at this proverb
+  hyp: do you see the letters
+57cab2a92c69-275
+  ref: all's well that ends well
+  hyp: this is not the first time that the end of the end of june
+57cab2a92c69-276
+  ref: 1 discuss what it means 2 can you think of
+  hyp: what do you think is the opposite of the letters
+57cab2a92c69-277
+  ref: events or happenings in life where this proverb can be used
+  hyp: do you think that there are some kinds of things that are in the spaces 1
+57cab2a92c69-278
+  ref: write down your story or the event then read the paragraph to your neighbour
+  hyp: birbal's story is shown in the poem
+57cab2a92c69-279
+  ref: the clap word game
+  hyp: poem
+57cab2a92c69-280
+  ref: 3
+  hyp: 3
+57cab2a92c69-281
+  ref: let's play the clap word game
+  hyp: what are the words that are
+57cab2a92c69-282
+  ref: where the word produces one sound
+  hyp: let's find out what you can see
+57cab2a92c69-283
+  ref: clap once as in creep
+  hyp: this is not the first time that there are two types of tumbler
+57cab2a92c69-284
+  ref: clap twice if the word can be broken up into
+  hyp: it's the 2nd time that we have two different types of
+57cab2a92c69-285
+  ref: two syllables as in cree per
+  hyp: debt
+57cab2a92c69-286
+  ref: and thrice as in to mo rrow
+  hyp: to make a list of numbers that are made from the numbers
+57cab2a92c69-287
+  ref: creeper
+  hyp: definite
+57cab2a92c69-288
+  ref: struggled
+  hyp: locust
+57cab2a92c69-289
+  ref: tomorrow
+  hyp: and then we have to wait
+57cab2a92c69-290
+  ref: geeese
+  hyp: the wolf
+57cab2a92c69-291
+  ref: throw
+  hyp: bunny
+57cab2a92c69-292
+  ref: foolish
+  hyp: black
+57cab2a92c69-293
+  ref: possible
+  hyp: let's
+57cab2a92c69-294
+  ref: noticed
+  hyp: listen
+57cab2a92c69-295
+  ref: carefully
+  hyp: be careful
+57cab2a92c69-296
+  ref: flapped
+  hyp: lazy
+57cab2a92c69-297
+  ref: returned
+  hyp: i have to go to the shop
+57cab2a92c69-298
+  ref: evening
+  hyp: at night
+57cab2a92c69-299
+  ref: trapped
+  hyp: red
+57cab2a92c69-300
+  ref: surprise
+  hyp: plaza
+c68b4073e462-1
+  ref: page number 45 chapter
+  hyp: page 45
+c68b4073e462-2
+  ref: 13 colors
+  hyp: 133 c
+c68b4073e462-3
+  ref: raju hello
+  hyp: rrrrtc
+c68b4073e462-4
+  ref: can i play with you all
+  hyp: the sky is going to fall in the sky
+c68b4073e462-5
+  ref: how nice
+  hyp: i can't go to the shop
+c68b4073e462-6
+  ref: raju thank you
+  hyp: rohini is the only one
+c68b4073e462-7
+  ref: to parrot
+  hyp: this is why they were very worried
+c68b4073e462-8
+  ref: wow
+  hyp: he was very happy
+c68b4073e462-9
+  ref: your dress is so nice
+  hyp: he had a lot of health problems
+c68b4073e462-10
+  ref: it is a lovely color
+  hyp: isn't it
+c68b4073e462-11
+  ref: page number 46 parrot
+  hyp: page number 46 1
+c68b4073e462-12
+  ref: ow my dress it is green
+  hyp: i am very happy
+c68b4073e462-13
+  ref: it is bright
+  hyp: cat
+c68b4073e462-14
+  ref: crow
+  hyp: a big blackboard
+c68b4073e462-15
+  ref: my dress is black it is not bright it is as black as night page number
+  hyp: i'm going to be a big big dream i will be a big dream
+c68b4073e462-16
+  ref: 47
+  hyp: page 47
+c68b4073e462-17
+  ref: stork
+  hyp: look at the picture
+c68b4073e462-18
+  ref: my dress is white
+  hyp: kitten
+c68b4073e462-19
+  ref: peacock
+  hyp: what are the things that are the monkeys
+c68b4073e462-20
+  ref: my dress is green and blue i dance for children like you to the teacher
+  hyp: i am very happy to see the boy's mother's mother's mother's death
+c68b4073e462-21
+  ref: make the children say the dialogues
+  hyp: here is a picture of a tree
+c68b4073e462-22
+  ref: taking on the raju of raju
+  hyp: let's talk
+c68b4073e462-23
+  ref: and the birds page number
+  hyp: rip van winkles page numbers page number
+c68b4073e462-24
+  ref: 48 say aloud
+  hyp: say aloud let's talk
+c68b4073e462-25
+  ref: do you love colors yes i do
+  hyp: do you like to be a part of the mountain
+c68b4073e462-26
+  ref: red and orange green and blue i love colors
+  hyp: in the video the girl was talking to her parents and her face was very beautiful
+c68b4073e462-27
+  ref: dark and bright
+  hyp: this is the colour of the color
+c68b4073e462-28
+  ref: yellow and purple black and white
+  hyp: her mother's mother's mother's mother's mother's mother and mother
+c68b4073e462-29
+  ref: do you love colors yes i do
+  hyp: do you like to do something like to do it
+c68b4073e462-30
+  ref: page number 50
+  hyp: page 49
+c68b4073e462-31
+  ref: let's try this 1
+  hyp: let's try this 1
+c68b4073e462-32
+  ref: color this picture
+  hyp: here you can see a picture of a boy
+c68b4073e462-33
+  ref: given here is a picture
+  hyp: here are some pictures
+c68b4073e462-34
+  ref: a beautiful scenery
+  hyp: isn't it
+c68b4073e462-35
+  ref: you can see clouds rising above the river
+  hyp: here is a picture of a sky
+c68b4073e462-36
+  ref: and a tree on the bank
+  hyp: and on the right side we have a picture of a tree
+c68b4073e462-37
+  ref: there's also a bird sitting on the tree
+  hyp: here is a picture of a tree
+c68b4073e462-38
+  ref: draw this picture use your imagination and color it with all the colors possible to the teacher
+  hyp: and on the right side you can see a picture of a cat
+c68b4073e462-39
+  ref: help the children fill in suitable colours in the picture
+  hyp: help the children trace the letters
+c68b4073e462-40
+  ref: ask them to name the colors
+  hyp: what are the children doing
+c68b4073e462-41
+  ref: page number 50 3
+  hyp: page 45 3
+c68b4073e462-42
+  ref: trace these letters
+  hyp: trace these letters
+c68b4073e462-43
+  ref: capital a
+  hyp: a
+c68b4073e462-44
+  ref: now trace the dotted line to write
+  hyp: trace along the dotted lines
+c68b4073e462-45
+  ref: a capital k
+  hyp: a
+c68b4073e462-46
+  ref: join the dots to complete k capital v
+  hyp: trace along the dotted lines small letter v
+c68b4073e462-47
+  ref: now trace the dots and write v capital m
+  hyp: trace along the dotted line to write v
+c68b4073e462-48
+  ref: trace the dot in line to complete
+  hyp: trace along the dotted lines
+c68b4073e462-49
+  ref: n capital n
+  hyp: mahajan
+c68b4073e462-50
+  ref: trace the dotted line to write n
+  hyp: trace the dotted line to write n
+c68b4073e462-51
+  ref: capital w capital x
+  hyp: w
+c68b4073e462-52
+  ref: capital y
+  hyp: y
+c68b4073e462-53
+  ref: and capital z to the teacher
+  hyp: to the teacher help the children to the teacher
+c68b4073e462-54
+  ref: help the children trace the letters
+  hyp: trace the letters
+c68b4073e462-55
+  ref: page number 51 4
+  hyp: page 51 3
+c68b4073e462-56
+  ref: can you name a few of the things that you see in this picture
+  hyp: here you can see a picture of a pot
+c68b4073e462-57
+  ref: here is a scene from a market
+  hyp: here are some words given in the picture
+c68b4073e462-58
+  ref: in this picture there are vendors and customers there are shops
+  hyp: the farmer's wife went to the shop
+c68b4073e462-59
+  ref: and street vendors
+  hyp: and on the right side we have a picture of a monkey
+c68b4073e462-60
+  ref: can you find out few of the things in this picture to the teacher
+  hyp: here you can see some pictures of the words in the box
+c68b4073e462-61
+  ref: help the children name the objects in the picture
+  hyp: help the children help the children find out what they are
+4ea55d87345a-1
+  ref: page 69
+  hyp: page 9
+4ea55d87345a-2
+  ref: little tiger big tiger
+  hyp: when the child went to the zigzag
+4ea55d87345a-3
+  ref: there was a mother tiger and her small tiger cub
+  hyp: the old man came to the shop and came to the shop
+4ea55d87345a-4
+  ref: they left near a river in a shady jungle
+  hyp: the river was flying to the river
+4ea55d87345a-5
+  ref: when the sky was dark the mother tiger hunted for deer and pig
+  hyp: the lion came to the forest and saw a big big big beard
+4ea55d87345a-6
+  ref: the tiger cub stayed close
+  hyp: he was a little girl
+4ea55d87345a-7
+  ref: by his mother's side
+  hyp: wolf
+4ea55d87345a-8
+  ref: when the langur monkey saw her
+  hyp: the monkey is a monkey
+4ea55d87345a-9
+  ref: he called a loud harsh call watch out a tiger is coming
+  hyp: the rainwaters in the sky
+4ea55d87345a-10
+  ref: the sambhar deep bellowed the kakar deer barked and sometimes the game got away
+  hyp: the sultan told the king that he couldn't go to the forest
+4ea55d87345a-11
+  ref: she hunted then for jungle fowl for
+  hyp: pia piano piano
+4ea55d87345a-12
+  ref: pheasant and for frog
+  hyp: i saw a big big big big big big big big big big big big big big big big bigg boss
+4ea55d87345a-13
+  ref: or went to the river for fish
+  hyp: and on the right side of the page we have a picture of the elephant
+4ea55d87345a-14
+  ref: but she did not hunt every night
+  hyp: i'm going to go to the barber
+4ea55d87345a-15
+  ref: if the moon was bright
+  hyp: in the sky
+4ea55d87345a-16
+  ref: the mother tiger lay down and waited for the dawn she twitched the tip of her
+  hyp: when he came to sleep he came to the night he had to wait for a long time
+4ea55d87345a-17
+  ref: tail and the tiger cub pounced on her tail again and again
+  hyp: when he came to his house he saw that he couldn't walk
+4ea55d87345a-18
+  ref: page 70
+  hyp: page 100
+4ea55d87345a-19
+  ref: if he went too far away
+  hyp: but he couldn't be able to walk
+4ea55d87345a-20
+  ref: the mother tiger called him with a low quiet grunt
+  hyp: when he came to the shop he came to the shop
+4ea55d87345a-22
+  ref: the tiger cub came back but he did not like to stay near his mother in the jungle at night
+  hyp: he said he couldn't go to the desert
+4ea55d87345a-23
+  ref: one night
+  hyp: do you like to go back home
+4ea55d87345a-24
+  ref: the mother tiger was tired and closed her eyes the tiger cub saw a tiny frog
+  hyp: he was very happy to see the barber heard
+4ea55d87345a-25
+  ref: hopping along the ground
+  hyp: the girl's wolf and the other ones
+4ea55d87345a-26
+  ref: the tiger cub pounced but
+  hyp: i can't be able to do it
+4ea55d87345a-27
+  ref: frog hopped away
+  hyp: he looked up and saw a big beard
+4ea55d87345a-28
+  ref: he chased the frog and caught it
+  hyp: when he was able to do it he couldn't hear it
+4ea55d87345a-29
+  ref: and turned to show his mother
+  hyp: he asked him to go to the shop
+4ea55d87345a-30
+  ref: but she was not in sight
+  hyp: but he didn't want to do it
+4ea55d87345a-31
+  ref: instead he saw a tiger
+  hyp: when he saw the video he saw the video
+4ea55d87345a-32
+  ref: bigger than his mother
+  hyp: when they saw that they had a lot of experiences
+4ea55d87345a-33
+  ref: near him in the jungle
+  hyp: and on the right side we have a big bear
+4ea55d87345a-34
+  ref: the tigers green eyes glistened as he watched the tiger cub
+  hyp: he looked up and saw a big big big big big big big big cat
+4ea55d87345a-35
+  ref: the tiger cub was frightened
+  hyp: there are some kinds of animals that live in the mountains
+4ea55d87345a-36
+  ref: he could not hide or run
+  hyp: if you don't want to go to the shop
+4ea55d87345a-37
+  ref: he let the frog hop away
+  hyp: wolf
+4ea55d87345a-38
+  ref: the tiger crept up closer to the little tiger cub
+  hyp: he said that he couldn't walk
+4ea55d87345a-39
+  ref: but a roar filled the jungle
+  hyp: and on the right side we have a picture of a boy
+4ea55d87345a-40
+  ref: the roar of the mother tiger
+  hyp: he came to the forest and saw a big big beard
+4ea55d87345a-41
+  ref: she faced the other tiger
+  hyp: when he saw a big crowd he saw that he couldn't hear the barrel
+4ea55d87345a-42
+  ref: and he went away
+  hyp: i don't want to go to the shop
+4ea55d87345a-43
+  ref: the mother tiger liked to roar
+  hyp: i can't be able to see the barber
+4ea55d87345a-44
+  ref: a loud big tiger roar to tell
+  hyp: what do you like to do
+4ea55d87345a-45
+  ref: all the other animals in the jungle that she was there all the other animals in the jungle kept far far away
+  hyp: there are many deserts in the desert
+4ea55d87345a-46
+  ref: page 71
+  hyp: page 71
+4ea55d87345a-47
+  ref: the tiger cub also liked to roar
+  hyp: he liked the child in 8th 8th 8th 8th class
+4ea55d87345a-48
+  ref: a loud tiger cub roar to tell all the other animals in the jungle that he was there
+  hyp: on 8th november the mountains of the mountains in the mountains
+4ea55d87345a-49
+  ref: but all the other animals in the jungle were not afraid at all and none of them ran away but
+  hyp: do you like to go to the desert
+4ea55d87345a-50
+  ref: there came a year when the small tiger cub was a full grown tiger
+  hyp: he came to the desert and came to the desert
+4ea55d87345a-51
+  ref: he walked for miles alone
+  hyp: motivation
+4ea55d87345a-52
+  ref: hunting for game at night
+  hyp: he went to sleep with the lion
+4ea55d87345a-53
+  ref: when he roared to tell all the other animals in the jungle that he was there
+  hyp: he saw that he couldn't listen to the forest
+4ea55d87345a-54
+  ref: all the other animals in the jungle kept far far away
+  hyp: i'm going to go to the shop
+4ea55d87345a-55
+  ref: and a great big tiger that had been a small tiger cub
+  hyp: there were 800 people who lived in the mountains
+4ea55d87345a-56
+  ref: hearing his own loud roar
+  hyp: he was 8 years old
+4ea55d87345a-57
+  ref: smiled to himself a great
+  hyp: i can't see what you do
+4ea55d87345a-58
+  ref: big tiger smile
+  hyp: cat
+4ea55d87345a-59
+  ref: louis hamilton fuller new words
+  hyp: who lived in a small town called hydroxychoxychloroxychloroxy
+4ea55d87345a-60
+  ref: shady
+  hyp: rain
+4ea55d87345a-61
+  ref: bellowed
+  hyp: 5
+4ea55d87345a-62
+  ref: twitched pounced
+  hyp: but no one can't see what you can't do
+4ea55d87345a-63
+  ref: grunt game
+  hyp: 8 helen's wolf
+4ea55d87345a-64
+  ref: glistened roared
+  hyp: green chip
+4ea55d87345a-65
+  ref: pheasant
+  hyp: kitten
+4ea55d87345a-66
+  ref: fowl
+  hyp: and on the right side
+4ea55d87345a-67
+  ref: reading is fun
+  hyp: reading is fun
+4ea55d87345a-68
+  ref: tick the right answer 1
+  hyp: 1 fill in the blank 1 blank 1
+4ea55d87345a-69
+  ref: where did the mother tiger and her small tiger cub live a
+  hyp: what was the child going to the child's mother's house
+4ea55d87345a-70
+  ref: near a river b
+  hyp: b
+4ea55d87345a-71
+  ref: near a mountain c
+  hyp: to make a small letter
+4ea55d87345a-72
+  ref: near a forest d
+  hyp: there is a big tree in the forest
+4ea55d87345a-73
+  ref: near a sea 2
+  hyp: and then there are three columns
+4ea55d87345a-74
+  ref: what did the mother tiger hunt when the sky was dark
+  hyp: what did the child do you think
+4ea55d87345a-75
+  ref: sheep and goats
+  hyp: flies
+4ea55d87345a-76
+  ref: b fish
+  hyp: birbal
+4ea55d87345a-77
+  ref: and frogs
+  hyp: dog 6
+4ea55d87345a-78
+  ref: c dear and pigs
+  hyp: he said he couldn't go to the barrel
+4ea55d87345a-79
+  ref: d
+  hyp: to the right side of the page
+4ea55d87345a-80
+  ref: donkeys and horses three
+  hyp: the sky is a sky
+4ea55d87345a-81
+  ref: what did the tiger cub
+  hyp: 4 in the next day there is a day
+4ea55d87345a-82
+  ref: catch one night a
+  hyp: what is the area of the barrel
+4ea55d87345a-83
+  ref: a deer b
+  hyp: 1
+4ea55d87345a-84
+  ref: a frog c
+  hyp: dogs
+4ea55d87345a-85
+  ref: a pig d
+  hyp: 5 d
+4ea55d87345a-86
+  ref: a cat 2
+  hyp: 2
+4ea55d87345a-87
+  ref: what happened to the little tiger cub when he chased one frog
+  hyp: how did the birds go to the forest
+4ea55d87345a-88
+  ref: page 72
+  hyp: page 73 unit
+4ea55d87345a-89
+  ref: word building one
+  hyp: let's talk
+4ea55d87345a-90
+  ref: match the animals with their young ones
+  hyp: draw the children in the space below
+4ea55d87345a-91
+  ref: horse
+  hyp: b
+4ea55d87345a-92
+  ref: kitten dog
+  hyp: on the right side we have a picture of a square
+4ea55d87345a-93
+  ref: calf
+  hyp: dash
+4ea55d87345a-94
+  ref: cat
+  hyp: definite
+4ea55d87345a-95
+  ref: colt cow
+  hyp: fill in the blank in the sky
+4ea55d87345a-96
+  ref: puppy pig
+  hyp: dash 5
+4ea55d87345a-97
+  ref: cub tiger
+  hyp: go rounds of tree
+4ea55d87345a-98
+  ref: piglet
+  hyp: in the next part of the page
+4ea55d87345a-99
+  ref: sheep kid
+  hyp: i'm going to go to the sky
+4ea55d87345a-100
+  ref: goat
+  hyp: pitch
+4ea55d87345a-101
+  ref: duckling
+  hyp: puppy
+4ea55d87345a-102
+  ref: duck
+  hyp: pia pia pia pia pia pia pia pia pia pia pia pia pia pia pia pia
+4ea55d87345a-103
+  ref: lamb
+  hyp: it is rain
+4ea55d87345a-104
+  ref: page 73
+  hyp: page 173
+4ea55d87345a-105
+  ref: word game
+  hyp: second one is a good friend
+4ea55d87345a-106
+  ref: can you place these letters in their right order to form the names of animals
+  hyp: there are many words that are given in the box
+4ea55d87345a-107
+  ref: for example a
+  hyp: one has been done for you
+4ea55d87345a-108
+  ref: t c
+  hyp: o o o
+4ea55d87345a-109
+  ref: cat
+  hyp: d
+4ea55d87345a-110
+  ref: s e m o u
+  hyp: t dash
+4ea55d87345a-111
+  ref: dash r e
+  hyp: blank
+4ea55d87345a-112
+  ref: s e o h dash
+  hyp: h dash
+4ea55d87345a-113
+  ref: o i n l dash
+  hyp: o dash dash dash dash
+4ea55d87345a-114
+  ref: p e s h e dash
+  hyp: s dash
+4ea55d87345a-115
+  ref: r e d e dash
+  hyp: r dash
+4ea55d87345a-116
+  ref: l u b l dash
+  hyp: 10 dash dash
+4ea55d87345a-117
+  ref: g i t e r dash
+  hyp: t dash t dash
+4ea55d87345a-118
+  ref: f o l w
+  hyp: w dash w dash
+4ea55d87345a-119
+  ref: dash 3
+  hyp: blank
+4ea55d87345a-120
+  ref: the animals or birds in column a have to reach their homes in column b find out
+  hyp: second one is a big bunny bunny
+4ea55d87345a-121
+  ref: where they live
+  hyp: blank
+4ea55d87345a-122
+  ref: column a
+  hyp: a
+4ea55d87345a-123
+  ref: a bee
+  hyp: hello
+4ea55d87345a-124
+  ref: column b
+  hyp: bunny
+4ea55d87345a-125
+  ref: burrow
+  hyp: intellectual
+4ea55d87345a-126
+  ref: column a an ant column b
+  hyp: breach
+4ea55d87345a-127
+  ref: web column a
+  hyp: wolf
+4ea55d87345a-128
+  ref: a duck column b
+  hyp: certified
+4ea55d87345a-129
+  ref: nest
+  hyp: net
+4ea55d87345a-130
+  ref: for example
+  hyp: one has been done for you
+4ea55d87345a-131
+  ref: column a a tiger lives
+  hyp: he came to his house
+4ea55d87345a-132
+  ref: in a column b den
+  hyp: porridge
+4ea55d87345a-133
+  ref: column a a rabbit
+  hyp: big
+4ea55d87345a-134
+  ref: column b hive
+  hyp: ship
+4ea55d87345a-135
+  ref: column a a spider
+  hyp: 5
+4ea55d87345a-136
+  ref: column b pond column a
+  hyp: blank
+4ea55d87345a-137
+  ref: a sparrow
+  hyp: dash
+4ea55d87345a-138
+  ref: column b ant hill
+  hyp: on the right side
+4ea55d87345a-139
+  ref: page 74
+  hyp: page 74
+4ea55d87345a-140
+  ref: let's write
+  hyp: let's read
+4ea55d87345a-141
+  ref: now write 6 sentences
+  hyp: now here are some pictures
+4ea55d87345a-142
+  ref: from the pictures given in exercise 3
+  hyp: we have two different kinds of papers
+4ea55d87345a-143
+  ref: of word building
+  hyp: here are 6 words given in the space provided below
+4ea55d87345a-144
+  ref: one has been done for you below
+  hyp: one has been done for you
+4ea55d87345a-145
+  ref: a tiger lives in a den talk
+  hyp: in the house there is a house in the house
+4ea55d87345a-146
+  ref: time
+  hyp: what is the area of the square centimeters
+4ea55d87345a-147
+  ref: the little tiger cub slipped away
+  hyp: he came to the zigzag
+4ea55d87345a-148
+  ref: when his mother was asleep
+  hyp: to the right side of the page
+4ea55d87345a-149
+  ref: he soon got into trouble
+  hyp: he was very worried about the problem
+4ea55d87345a-150
+  ref: tell the class about a similar incident when you did not listen to your parents and found yourself in trouble
+  hyp: to the right side of the page
+4ea55d87345a-151
+  ref: dash dash team time
+  hyp: dash cat
+4ea55d87345a-152
+  ref: make groups
+  hyp: let's talk
+4ea55d87345a-153
+  ref: 1 person from each group should act like
+  hyp: what are the things that do you think
+4ea55d87345a-154
+  ref: 1 the mother tiger
+  hyp: second one is a lion
+4ea55d87345a-155
+  ref: 2 the cub
+  hyp: second one is a lion
+4ea55d87345a-156
+  ref: 3 the large male tiger
+  hyp: third one is a lion
+4ea55d87345a-157
+  ref: 4 the frog
+  hyp: group b
+4ea55d87345a-158
+  ref: 5 the sambhar or kakar deer
+  hyp: 5 plus 5
+4ea55d87345a-159
+  ref: 6 the langur monkey
+  hyp: i don't want to go to school
+4ea55d87345a-160
+  ref: now act out the story
+  hyp: let's act in the story
+4ea55d87345a-161
+  ref: first in your own language and then in english
+  hyp: let's write in the space provided below
+4ea55d87345a-162
+  ref: say aloud
+  hyp: say aloud
+4ea55d87345a-163
+  ref: quiet
+  hyp: 1
+4ea55d87345a-164
+  ref: quite
+  hyp: listen
+4ea55d87345a-165
+  ref: queen quarrel
+  hyp: the king's court
+4ea55d87345a-166
+  ref: bellow fellow
+  hyp: stare
+4ea55d87345a-167
+  ref: shallow swallow
+  hyp: definite
+4ea55d87345a-168
+  ref: big bigger
+  hyp: it is very big
+4ea55d87345a-169
+  ref: biggest small smaller
+  hyp: and on the right side
+4ea55d87345a-170
+  ref: smallest rich
+  hyp: we have a big argument
+4ea55d87345a-171
+  ref: page 75 4
+  hyp: page 105 3
+4ea55d87345a-172
+  ref: who am i
+  hyp: what did you do
+4ea55d87345a-173
+  ref: look at the pictures and read
+  hyp: here you can see some pictures
+4ea55d87345a-174
+  ref: the clues
+  hyp: let's read
+4ea55d87345a-175
+  ref: then complete this crosswood puzzle the first clue is done for you
+  hyp: now complete the following sentences for example one has been done for you
+4ea55d87345a-176
+  ref: 1 i give wool
+  hyp: 1st question
+4ea55d87345a-177
+  ref: 2 i lay eggs 3
+  hyp: 1 i can't do one
+4ea55d87345a-178
+  ref: i give you milk 4
+  hyp: 3
+4ea55d87345a-179
+  ref: i carry loads 5
+  hyp: 5
+4ea55d87345a-180
+  ref: i neigh 6
+  hyp: i can't walk 6
+4ea55d87345a-181
+  ref: i am man's best friend
+  hyp: my friend is my friend
+4ea55d87345a-182
+  ref: 7
+  hyp: 7
+4ea55d87345a-183
+  ref: i live in a sty
+  hyp: and on the right side we have a table
+4ea55d87345a-184
+  ref: 8 i bleat
+  hyp: 8 88 8
+4ea55d87345a-185
+  ref: 9 i am the ship of the desert
+  hyp: 9 i can't go to the desert
+9f1c001437d8-1
+  ref: page 146
+  hyp: page 146
+9f1c001437d8-2
+  ref: let's make a bookmark
+  hyp: let's read the poem aloud
+9f1c001437d8-3
+  ref: make your own bookmark
+  hyp: let's write your friend's name
+9f1c001437d8-4
+  ref: remember to treat your books well
+  hyp: we have to take care of the child
+9f1c001437d8-5
+  ref: never fold the corners of pages
+  hyp: we'll find out how to make a circle
+9f1c001437d8-6
+  ref: this makes books look shabby and old
+  hyp: page number 53
+9f1c001437d8-7
+  ref: a bookmark helps you to find the
+  hyp: we have a book
+9f1c001437d8-8
+  ref: page you were on when you last read your book here is a way
+  hyp: we have to be able to find out what you want to do
+9f1c001437d8-9
+  ref: to make your own beautiful dove bookmark
+  hyp: what is your mother's mother's mother's mother's favourite colour
+9f1c001437d8-10
+  ref: you need an
+  hyp: what does the child do
+9f1c001437d8-11
+  ref: old greeting card or wedding card or scissors
+  hyp: we have to be able to find out what you want to do
+9f1c001437d8-12
+  ref: a black bindi for the eyes
+  hyp: the blackboard is yellow
+9f1c001437d8-13
+  ref: method
+  hyp: let's read
+9f1c001437d8-14
+  ref: take the old card you will need
+  hyp: what do you think about the buddha ordinary
+9f1c001437d8-15
+  ref: to use the inside of the card
+  hyp: figure 10.1 shows
+9f1c001437d8-16
+  ref: fold it into
+  hyp: what are the things that are
+9f1c001437d8-17
+  ref: 2 as shown in the picture
+  hyp: here is a picture of a book
+9f1c001437d8-19
+  ref: trace the outline of a dove on the card
+  hyp: i'm going to go to the fair
+9f1c001437d8-20
+  ref: cut it along the lines
+  hyp: we read the letter
+9f1c001437d8-21
+  ref: make an outline with a black pen
+  hyp: you have to write a list of letters and write the names
+9f1c001437d8-22
+  ref: stick a bindi for the eye
+  hyp: if you have to pay the amount of rs 1 lakh or rs 1 lakh
+9f1c001437d8-23
+  ref: paste it on a strip of 2 inches by 4 inches
+  hyp: do you notice that the length of the plant is shown in figure 4.1
+9f1c001437d8-24
+  ref: your dove bookmark is now ready to be used
+  hyp: let's read the poem aloud with the poem
+9f1c001437d8-25
+  ref: page 147
+  hyp: page 14
+9f1c001437d8-26
+  ref: let's cover our book
+  hyp: let's make a small letter
+9f1c001437d8-28
+  ref: 1 spread your notebook on a brown paper
+  hyp: 1 here is a picture of a lion
+9f1c001437d8-29
+  ref: which is 4 inches bigger than your notebook
+  hyp: on the right side of the page we have a picture of a plate
+9f1c001437d8-30
+  ref: as shown in the picture
+  hyp: here is a picture of a boy
+9f1c001437d8-31
+  ref: 2
+  hyp: 2
+9f1c001437d8-32
+  ref: fold the paper into two halves with the book inside it in the middle
+  hyp: and on the right side of the page we see a picture of the river
+9f1c001437d8-33
+  ref: 3
+  hyp: in the front of the car's legs
+9f1c001437d8-34
+  ref: fold the two open flaps of paper inside the first and the last page of the book
+  hyp: figure 7.14 shows some of the water in the water
+9f1c001437d8-35
+  ref: and press to crease
+  hyp: there is a lot of water in water
+9f1c001437d8-36
+  ref: 4 fold the closed end of the two top and bottom flaps of the paper
+  hyp: you have to go to the bottom of the table
+9f1c001437d8-37
+  ref: forming a triangle
+  hyp: i can't be able to do it
+9f1c001437d8-38
+  ref: crease the paper and cut it
+  hyp: i can't be able to do it
+9f1c001437d8-39
+  ref: 5
+  hyp: and on the right side we have a picture of a ball
+9f1c001437d8-40
+  ref: fold the two front flaps inside the first page and crease it
+  hyp: and on the right side you can see a picture of a ball
+9f1c001437d8-41
+  ref: 6 fold the two back flaps under the last page and crease it
+  hyp: 6 we have to go to the top
+9f1c001437d8-42
+  ref: 7 now your book is neatly covered
+  hyp: what is the picture of the book
+9f1c001437d8-43
+  ref: 8 write your name and class on the cover
+  hyp: 8 fill in the blanks in the blanks
+9f1c001437d8-44
+  ref: then write the subject you will use this notebook for
+  hyp: we'll add some more ingredients to it
+9f1c001437d8-45
+  ref: page 148
+  hyp: page 148
+9f1c001437d8-46
+  ref: do you know
+  hyp: what do you know
+9f1c001437d8-47
+  ref: the earliest books were written by hand
+  hyp: what's going to school in the past
+9f1c001437d8-48
+  ref: 2000 years ago in india
+  hyp: in the last 30 years there are more than 3 000 years ago
+9f1c001437d8-49
+  ref: birch bark bhojapatra
+  hyp: now here you can see a picture of a ball
+9f1c001437d8-50
+  ref: and palm leaves talapatra were used for pages
+  hyp: here you can see a picture of a cow
+9f1c001437d8-51
+  ref: a pen and a black ink
+  hyp: fill in the blanks
+9f1c001437d8-52
+  ref: were used to write on birch bark
+  hyp: and on the right side we have the right side of the circle
+9f1c001437d8-53
+  ref: a sharp iron spike was used for writing on palm leaves
+  hyp: on the right side you can see the letters on the right side
+9f1c001437d8-54
+  ref: holes were drilled through the leaves
+  hyp: a picture is shown in figure 7.10
+9f1c001437d8-55
+  ref: and the book was held together by a string
+  hyp: when the water is polluted in the water and the water is lower than the water is lower than the water
+9f1c001437d8-56
+  ref: pictures of iron spike palm leaves
+  hyp: fill in the blanks
+9f1c001437d8-57
+  ref: birch bark palm leaf is given
+  hyp: and on the right side
+9f1c001437d8-59
+  ref: enjoy and read the poem
+  hyp: listen and enjoy this poem
+9f1c001437d8-60
+  ref: sing in chorus
+  hyp: read the table with the poem
+9f1c001437d8-61
+  ref: books are great books are fun
+  hyp: they are very happy and enjoyed by this poem
+9f1c001437d8-62
+  ref: books let you do what you have never done
+  hyp: there are many people who are not able to do anything
+9f1c001437d8-63
+  ref: read a good mystery solve a crime
+  hyp: i can't read what you want to do
+9f1c001437d8-64
+  ref: read about history go back in time
+  hyp: i read the poem and read the poem
+9f1c001437d8-65
+  ref: read about a lost dog where can it be
+  hyp: let's read the poem and read the poem
+9f1c001437d8-66
+  ref: read about a giant frog under the sea
+  hyp: i'm going to be a little monkey
+9f1c001437d8-68
+  ref: read a very funny book tears go away
+  hyp: read the poem with the colors and colors
+9f1c001437d8-69
+  ref: read a bright sunny book on a rainy day
+  hyp: it's rainwater
+9f1c001437d8-70
+  ref: chorus books are great books are fun let's read books everyone
+  hyp: read the poem aloud and enjoy this poem
+9f1c001437d8-71
+  ref: poem by mash goldfish adapted
+  hyp: let's read the poem
+dac1fcc8319a-0
+  ref: page number 128 the mumbai musicians
+  hyp: page 123 read
+dac1fcc8319a-1
+  ref: once upon a time there lived a donkey named goopu
+  hyp: after the day he began to go to the pundit
+dac1fcc8319a-2
+  ref: he had worked for many years in the house of a farmer
+  hyp: the farmer's houses in the house
+dac1fcc8319a-3
+  ref: he had carried many heavy sacks of corn and sugarcane from the farm to the factory
+  hyp: if you want to go to the potholes in the potholes
+dac1fcc8319a-4
+  ref: he was now very tired and old
+  hyp: now i will go to the bank
+dac1fcc8319a-5
+  ref: the farmer said to goopu oh you're a good donkey take the sack of corn and go and see the wood before you become too old
+  hyp: the farmer's wife said that he could not go to the shop
+dac1fcc8319a-6
+  ref: goopu smiled and said goodbye
+  hyp: here you can see a picture of a cow
+dac1fcc8319a-7
+  ref: he set off towards the city of mumbai
+  hyp: birbal bunny bunny bunny bunny bunny bunny bunny
+dac1fcc8319a-8
+  ref: i'm good at music
+  hyp: he couldn't be able to do it
+dac1fcc8319a-9
+  ref: i will go to mumbai and be a musician there
+  hyp: birbal lived in a village
+dac1fcc8319a-10
+  ref: on the way he met a dog
+  hyp: and on the right side of the page we have a picture of the river
+dac1fcc8319a-11
+  ref: wohoho where are you going asked doopu i'm going to mumbai to be a musician
+  hyp: and on the right side we have to go to the barbers and go to the barber
+dac1fcc8319a-12
+  ref: would you like to come too asked goopu oh yes i would replied doopu
+  hyp: i can't go to the barrel
+dac1fcc8319a-13
+  ref: off went the two friends on the dusty road to mumbai
+  hyp: he said that he couldn't walk
+dac1fcc8319a-14
+  ref: they saw a ball of fur in the middle of the road
+  hyp: and on the top of the road
+dac1fcc8319a-15
+  ref: who are you they asked
+  hyp: what did you want to go to the shop
+dac1fcc8319a-16
+  ref: meow i am furry the
+  hyp: look at the picture of a cat
+dac1fcc8319a-17
+  ref: cat said the cat
+  hyp: you can see the words in the space
+dac1fcc8319a-18
+  ref: oh would you like to come with us to become a musician
+  hyp: i can't go to the shop
+dac1fcc8319a-19
+  ref: asked goopu and doopu together page
+  hyp: the farmer's wife page number
+dac1fcc8319a-20
+  ref: 130
+  hyp: 13
+dac1fcc8319a-21
+  ref: oh i would love to come along replied furry
+  hyp: look at the colors of the cat
+dac1fcc8319a-22
+  ref: so off went the three together to become mumbai musicians
+  hyp: the sultan came to the barrel and buffaloes
+dac1fcc8319a-23
+  ref: soon they met cuckoo the cock
+  hyp: the king then came to the river and came to the king
+dac1fcc8319a-24
+  ref: i love music and wish to join your band
+  hyp: the king told the king of the king
+dac1fcc8319a-25
+  ref: they all reached a house with a light
+  hyp: when the sun is falling in the sky
+dac1fcc8319a-27
+  ref: they were tired and hungry
+  hyp: and on the top of the page we have a picture of a boy
+dac1fcc8319a-29
+  ref: they peeped in through the window and saw a table with delicious food
+  hyp: if you have to go to the zigzag and go to the shop
+dac1fcc8319a-30
+  ref: they decided to sing to let the people inside know that they were musicians
+  hyp: you all know that the king was very worried about the barrel
+dac1fcc8319a-31
+  ref: they sang
+  hyp: the barber went to the barber
+dac1fcc8319a-32
+  ref: ooooh ooooh ooooh ooooh ooooh
+  hyp: the kings and the kings who lived in the southern kingdoms
+dac1fcc8319a-33
+  ref: the people inside thought that ghosts had come to scare them they ran away as fast as they could
+  hyp: when the barber heard that he couldn't be able to go to the shop
+dac1fcc8319a-34
+  ref: goopu doopu and furry went into the house and ate the food till they could eat
+  hyp: hey bufffaloes and bufffaloes
+dac1fcc8319a-35
+  ref: no more
+  hyp: a little monkey
+dac1fcc8319a-36
+  ref: adapted from the bremen town musicians by grimm new words
+  hyp: this is called wolf
+dac1fcc8319a-37
+  ref: tired
+  hyp: new words
+dac1fcc8319a-38
+  ref: musician
+  hyp: poem
+dac1fcc8319a-39
+  ref: peeped delicious
+  hyp: wristles
+dac1fcc8319a-40
+  ref: ghosts scare
+  hyp: pufffffalo
+dac1fcc8319a-41
+  ref: page 132
+  hyp: page 113
+dac1fcc8319a-42
+  ref: reading is fun why did the farmer
+  hyp: reading is fun
+dac1fcc8319a-43
+  ref: tell goopu to see the world
+  hyp: what is the world's tallest living in the world
+dac1fcc8319a-44
+  ref: why did goopu doopu and furry want to go to mumbai
+  hyp: what did the barber do you like to do
+dac1fcc8319a-45
+  ref: why did the people in the house run away
+  hyp: what are the people in the house
+dac1fcc8319a-46
+  ref: let's talk
+  hyp: let's talk
+dac1fcc8319a-47
+  ref: if you were to join the animal band
+  hyp: the whistle is big
+dac1fcc8319a-48
+  ref: which animal would you want to be create the sound of that animal
+  hyp: how many animals live in the forests
+dac1fcc8319a-49
+  ref: get together with your friends as a group create the sound of the animal each one of you wants to be
+  hyp: there are many things in your friends and family
+dac1fcc8319a-50
+  ref: the donkey saw a ball of fur and it was a cat
+  hyp: did you see a big big big bunny
+dac1fcc8319a-51
+  ref: if you were to see a big ball of fur
+  hyp: what is the colour of the ghost
+dac1fcc8319a-52
+  ref: what could that be
+  hyp: what do you see
+dac1fcc8319a-53
+  ref: page
+  hyp: page
+dac1fcc8319a-54
+  ref: 133
+  hyp: page 133
+dac1fcc8319a-55
+  ref: let's sort out these words
+  hyp: here are some words given in the box
+dac1fcc8319a-56
+  ref: pick the words from the bags and put them on the right shelf
+  hyp: in the second picture you can see two letters and write the names of the letters
+dac1fcc8319a-57
+  ref: one has been done for you
+  hyp: one has been done for you
+dac1fcc8319a-58
+  ref: say the words aloud
+  hyp: let's talk
+dac1fcc8319a-59
+  ref: on the green bag you can see leg nest
+  hyp: and on the right side we have a picture of a ball
+dac1fcc8319a-60
+  ref: dice
+  hyp: clay
+dac1fcc8319a-61
+  ref: pig tree
+  hyp: closure
+dac1fcc8319a-62
+  ref: fish
+  hyp: there are some kinds of animals that live in the mountains
+dac1fcc8319a-63
+  ref: smile
+  hyp: he said
+dac1fcc8319a-64
+  ref: and seed
+  hyp: new words
+dac1fcc8319a-65
+  ref: and on the red bag you can see
+  hyp: and on the right side we have a picture of a ball
+dac1fcc8319a-66
+  ref: bell line
+  hyp: lazy
+dac1fcc8319a-67
+  ref: lip hill
+  hyp: he said that the sky is big
+dac1fcc8319a-68
+  ref: deep
+  hyp: definite
+dac1fcc8319a-69
+  ref: meal street
+  hyp: flower
+dac1fcc8319a-70
+  ref: kite
+  hyp: wind
+dac1fcc8319a-71
+  ref: well and now let's
+  hyp: pottery
+dac1fcc8319a-72
+  ref: start putting the words on the shelf on the top shelf
+  hyp: look at the following sentences in the space given below
+dac1fcc8319a-73
+  ref: put the words with short e words
+  hyp: fill in the blanks
+dac1fcc8319a-74
+  ref: like leg
+  hyp: for the first time there is a picture of a boy
+dac1fcc8319a-75
+  ref: and on the second shelf put short i words
+  hyp: in the second picture you can see a boy
+dac1fcc8319a-76
+  ref: like big
+  hyp: he has been done for you
+dac1fcc8319a-77
+  ref: on the third self from the top put the long e words like deep
+  hyp: in the second picture you can see a letter
+dac1fcc8319a-78
+  ref: and on the fourth one put long i words like smile
+  hyp: in the second picture you can see a boy with a circle
+dac1fcc8319a-79
+  ref: page number 134
+  hyp: page 113
+dac1fcc8319a-80
+  ref: let's write
+  hyp: let's write
+dac1fcc8319a-81
+  ref: do you play any musical instrument
+  hyp: do you like to do it
+dac1fcc8319a-82
+  ref: yes i dash
+  hyp: i can dash
+dac1fcc8319a-83
+  ref: if no which instrument do you want to learn
+  hyp: what if you want to go to the barber
+dac1fcc8319a-84
+  ref: i would dash
+  hyp: it is dash
+dac1fcc8319a-85
+  ref: add the word of the opposite gender in the given sentences
+  hyp: complete the following sentences in the box below
+dac1fcc8319a-86
+  ref: anju's mother and dash came to the school
+  hyp: he wanted to blank to be a blank
+dac1fcc8319a-87
+  ref: my uncle and dash
+  hyp: i am proud of you
+dac1fcc8319a-88
+  ref: came to visit us on monday
+  hyp: c dash millimeter
+dac1fcc8319a-89
+  ref: the lion and dash looked lovingly at their cub
+  hyp: the lions are very beautiful and beautiful
+dac1fcc8319a-90
+  ref: the king and dash sat on beautiful thrones
+  hyp: the king's administrativerators blank
+dac1fcc8319a-91
+  ref: the man is running and the dash is walking
+  hyp: he said that he couldn't be able to use the dash
+dac1fcc8319a-92
+  ref: my grandfather and dash went to the market
+  hyp: the government ordered the children to go to the shop
+dac1fcc8319a-93
+  ref: page number
+  hyp: page number 1
+dac1fcc8319a-94
+  ref: 135
+  hyp: 135
+dac1fcc8319a-95
+  ref: fun time
+  hyp: fun time
+dac1fcc8319a-96
+  ref: let's play bingo
+  hyp: let's read
+dac1fcc8319a-97
+  ref: write any nine words from the given list in the boxes
+  hyp: now complete the following sentences in the box below
+dac1fcc8319a-98
+  ref: put only one word in one box
+  hyp: match the words in the box
+dac1fcc8319a-99
+  ref: the teacher will call out any six words
+  hyp: help the children say the words in the box
+dac1fcc8319a-100
+  ref: if the word she calls out is in the box put a cross on it
+  hyp: 6 fill in the blanks
+dac1fcc8319a-101
+  ref: the one who crosses out all the words first shouts bingo
+  hyp: it is a long hair that has been going on for a long time
+dac1fcc8319a-102
+  ref: and is the winner
+  hyp: we are very successful
+dac1fcc8319a-103
+  ref: in the circle there are words like young
+  hyp: help the children write the sentences
+dac1fcc8319a-104
+  ref: smooth light
+  hyp: what are the things that are
+dac1fcc8319a-105
+  ref: few outside
+  hyp: and on the right side
+dac1fcc8319a-106
+  ref: beautiful slow
+  hyp: it is beautiful
+dac1fcc8319a-107
+  ref: fat up
+  hyp: monkey 1
+dac1fcc8319a-108
+  ref: good happy
+  hyp: good
+dac1fcc8319a-109
+  ref: slow
+  hyp: for example
+dac1fcc8319a-110
+  ref: and now use these words to fill in the bingo sheet
+  hyp: here you can see two letters in the space provided below
+dac1fcc8319a-111
+  ref: page number 136
+  hyp: page 133
+dac1fcc8319a-112
+  ref: in what way are these musical instruments different from each other put them into three groups
+  hyp: here you can see some pictures of the words in the box
+dac1fcc8319a-113
+  ref: based on how they are played
+  hyp: let's talk
+dac1fcc8319a-114
+  ref: there are some pictures of some musical instruments
+  hyp: here you can see a picture of a flower
+dac1fcc8319a-115
+  ref: tabla
+  hyp: wolf
+dac1fcc8319a-116
+  ref: sitar flute
+  hyp: and on the right side we have a table
+dac1fcc8319a-117
+  ref: dafli
+  hyp: sun
+dac1fcc8319a-118
+  ref: guitar
+  hyp: buzzzzzzzy
+dac1fcc8319a-119
+  ref: iktara shehnai
+  hyp: color the sun
+dac1fcc8319a-120
+  ref: dholak
+  hyp: wolf
+dac1fcc8319a-121
+  ref: violin
+  hyp: on the right side
+dac1fcc8319a-122
+  ref: page number 137
+  hyp: page 13
+dac1fcc8319a-123
+  ref: in the blue circle put the instruments that you play with fingers
+  hyp: here you can see a picture of a turtle
+dac1fcc8319a-124
+  ref: and in the pink one you can put the string instruments
+  hyp: here is a picture of a ball
+dac1fcc8319a-125
+  ref: and likewise in the green one
+  hyp: look at the colors
+dac1fcc8319a-126
+  ref: put the instrument that you blow into
+  hyp: here are some words that are given in the space provided for you
+dac1fcc8319a-127
+  ref: page number 138
+  hyp: page 123
+dac1fcc8319a-128
+  ref: this is the picture of a musical instrument called a jaltarang
+  hyp: here you can see a picture of a cat
+dac1fcc8319a-129
+  ref: here you can see picture of a boy trying to play something with a stick
+  hyp: here you can see some pictures of the words given below
+dac1fcc8319a-130
+  ref: in his hands there are sticks but ohh
+  hyp: i don't want to go to school
+dac1fcc8319a-131
+  ref: there are some cups filled with water
+  hyp: and on the right side we have to go to the right side
+dac1fcc8319a-132
+  ref: let's find out what happens
+  hyp: what are you going to do
+dac1fcc8319a-133
+  ref: make your own jaltarang
+  hyp: let's write what you want to do
+dac1fcc8319a-134
+  ref: get 6 to 10 bowls of the same size and shape
+  hyp: you can go to the airport
+dac1fcc8319a-135
+  ref: pour water into the bowls
+  hyp: and on the right side
+dac1fcc8319a-136
+  ref: keep the water at different levels
+  hyp: on the right side
+dac1fcc8319a-137
+  ref: use two pencils and strike the rim of the bowls to make musical sounds
+  hyp: you can see two different kinds of letters
+dac1fcc8319a-139
+  ref: the word jaltarang is made up of two words
+  hyp: in the second picture you can see two letters
+dac1fcc8319a-140
+  ref: jal water tarang music
+  hyp: 2 janta
+dac1fcc8319a-142
+  ref: now make new words by joining two words
+  hyp: now
+dac1fcc8319a-144
+  ref: one has been done for you
+  hyp: one has been done for you
+dac1fcc8319a-145
+  ref: the first one is done news plus paper newspaper
+  hyp: the first one is a poem
+dac1fcc8319a-146
+  ref: school plus bag
+  hyp: school
+dac1fcc8319a-147
+  ref: dash tooth plus paste
+  hyp: dash i
+dac1fcc8319a-148
+  ref: dash
+  hyp: dash
+dac1fcc8319a-149
+  ref: neck plus lace dash
+  hyp: the apple dash
+dac1fcc8319a-150
+  ref: some plus one dash
+  hyp: the flower is blank
+dac1fcc8319a-151
+  ref: bath plus room dash
+  hyp: it's a big buzzz
+dac1fcc8319a-152
+  ref: time plus table dash
+  hyp: one has been done for you
+dac1fcc8319a-153
+  ref: foot
+  hyp: dash
+dac1fcc8319a-154
+  ref: plus ball dash
+  hyp: the monkey is walking on the dash
+dac1fcc8319a-155
+  ref: car plus pet dash
+  hyp: i'd like to go to the house
+dac1fcc8319a-156
+  ref: page number 139
+  hyp: page 113
+dac1fcc8319a-157
+  ref: let's practice
+  hyp: let's try this
+dac1fcc8319a-158
+  ref: here is a sentence given below with dotted lines connect the dots
+  hyp: fill in the blanks in the blanks 1
+dac1fcc8319a-159
+  ref: to complete the sentence get up early in the morning
+  hyp: fill in the blanks
+dac1fcc8319a-160
+  ref: get up early in the morning and so on
+  hyp: let's listen to the sun
+ef52bca1a454-1
+  ref: page number 141
+  hyp: page 141
+ef52bca1a454-2
+  ref: unit 9
+  hyp: unit 9
+ef52bca1a454-3
+  ref: do you have a grandparent who does things for you
+  hyp: the old man is a boy
+ef52bca1a454-5
+  ref: let's read about the granny in this poem
+  hyp: let's read the poem aloud
+ef52bca1a454-6
+  ref: granny granny please comb my hair
+  hyp: the old man said i am going to go to school
+ef52bca1a454-7
+  ref: granny granny please comb my hair
+  hyp: the old man is going to go to school
+ef52bca1a454-8
+  ref: you always take your time you always take such care
+  hyp: you can see the pictures of the room
+ef52bca1a454-9
+  ref: you put me to sit on a cushion between your knees
+  hyp: i'm going to go to the irritation
+ef52bca1a454-10
+  ref: you rub a little coconut oil parting gentle as a breeze granny you have all the time in the world and when you are finished you always turn my head and say now who's a nice girl
+  hyp: how do you think it's too much better to be a little girl's wolf and then she couldn't be able to go to sleep for a long time
+ef52bca1a454-11
+  ref: by grace nichols
+  hyp: roberts
+ef52bca1a454-12
+  ref: new words
+  hyp: new words
+ef52bca1a454-13
+  ref: care
+  hyp: netizen
+ef52bca1a454-14
+  ref: cushion
+  hyp: frequently
+ef52bca1a454-15
+  ref: knees gentle
+  hyp: i'm very happy
+ef52bca1a454-16
+  ref: breeze
+  hyp: aeroplane
+ef52bca1a454-17
+  ref: world nice
+  hyp: the world is very important
+ef52bca1a454-18
+  ref: page number 142
+  hyp: page 143
+ef52bca1a454-19
+  ref: reading is fun
+  hyp: reading is fun
+ef52bca1a454-20
+  ref: what does the little girl want her granny to do
+  hyp: what did the child do you want to do
+ef52bca1a454-21
+  ref: what does granny rub on her hair
+  hyp: what did the child do you want to sleep in the afternoon
+ef52bca1a454-22
+  ref: does the little girl love her granny
+  hyp: she loved her mother and loved him
+ef52bca1a454-23
+  ref: let's talk
+  hyp: let's talk
+ef52bca1a454-24
+  ref: do your grandparents live with you
+  hyp: what is the girl's mother's name
+ef52bca1a454-25
+  ref: do you spend some time with them
+  hyp: what do you want to do
+ef52bca1a454-26
+  ref: how do you help them
+  hyp: what did you want to do
+ef52bca1a454-27
+  ref: let's share
+  hyp: let's share
+ef52bca1a454-28
+  ref: what do you call grandmother in your language
+  hyp: what is the name of the girl's mother
+ef52bca1a454-29
+  ref: what do you call grandfather in your language
+  hyp: what do you think is the girl's name
+ef52bca1a454-30
+  ref: do you know any old people
+  hyp: you all know that there are many people who do you know
+ef52bca1a454-31
+  ref: can you name them how can you make them happy
+  hyp: what do you want to do
+ef52bca1a454-33
+  ref: discuss with your class
+  hyp: let's discuss
+ef52bca1a454-34
+  ref: have you ever gone out with your grandparents
+  hyp: what do you think is the girl's mother's mother
+ef52bca1a454-35
+  ref: page number 143
+  hyp: page 143
+ef52bca1a454-36
+  ref: word building
+  hyp: say aloud
+ef52bca1a454-37
+  ref: make new words using letters from the word grandparents
+  hyp: what are the words that you can do
+ef52bca1a454-39
+  ref: you may use the letters in any order
+  hyp: what are the words that you can do
+ef52bca1a454-40
+  ref: one has been done for you
+  hyp: one has been done for you
+ef52bca1a454-41
+  ref: here in the picture you can see two happy grandparents
+  hyp: here you can see a picture of a boy
+ef52bca1a454-42
+  ref: with the word grandparents make other words in the seven other boxes like the one that is done for you rent
+  hyp: complete the following sentences 1
+ef52bca1a454-44
+  ref: sometimes we replace the names of people with another word
+  hyp: in the next 2 hours some people are able to read the letters and write the names of the letters
+ef52bca1a454-45
+  ref: instead of repeating the name replace the names in the sentences using a word from the box it
+  hyp: here are some words given in the space provided below
+ef52bca1a454-46
+  ref: i he
+  hyp: i want
+ef52bca1a454-47
+  ref: she my
+  hyp: she said
+ef52bca1a454-48
+  ref: you
+  hyp: do you think
+ef52bca1a454-49
+  ref: 1 mina is playing with a doll dash
+  hyp: 1 nigeria
+ef52bca1a454-50
+  ref: is a girl
+  hyp: and on the right side
+ef52bca1a454-51
+  ref: 2 ram is climbing a tree dash is a boy
+  hyp: 2 rihang has dash
+ef52bca1a454-52
+  ref: 3 do not eat that mango dash is not ripe
+  hyp: 3 fill in the blank in the blank
+ef52bca1a454-53
+  ref: page number
+  hyp: page 14 14 14 14 14 14
+ef52bca1a454-54
+  ref: 144 let's write
+  hyp: let's write
+ef52bca1a454-55
+  ref: suppose you go to stay with your grandparents for a week
+  hyp: what do you think is your mother's name
+ef52bca1a454-57
+  ref: make a list of things that you would like to take with you for them
+  hyp: what are the things that you can do
+ef52bca1a454-58
+  ref: do not forget to put
+  hyp: you can find out what you want
+ef52bca1a454-59
+  ref: a an or the before each thing
+  hyp: ashamedu
+ef52bca1a454-60
+  ref: and now you have some space to list out the things fun time
+  hyp: here are some words given in the space given below
+ef52bca1a454-61
+  ref: make a thank you card for your grandparents
+  hyp: let's write what you want to do
+ef52bca1a454-62
+  ref: you need chart paper of any colour of 9 inches by 12 inches
+  hyp: he said that he couldn't be able to do it in 1990
+ef52bca1a454-63
+  ref: sketch pens
+  hyp: who is the king
+ef52bca1a454-64
+  ref: sticker
+  hyp: h
+ef52bca1a454-65
+  ref: design block
+  hyp: what are the things that you have to write
+ef52bca1a454-66
+  ref: page number 145
+  hyp: page 145
+ef52bca1a454-67
+  ref: make it this way
+  hyp: let's try this
+ef52bca1a454-68
+  ref: 1 fold the paper into 2
+  hyp: 1 what are the things that are
+ef52bca1a454-69
+  ref: 2 draw or stick pictures on it
+  hyp: on the left side we have a picture of a book
+ef52bca1a454-70
+  ref: 3 write a message inside
+  hyp: do you notice that the process of making a piece of paper is shown in figure 3.1
+ef52bca1a454-71
+  ref: begin with dear grandfather or grandmother
+  hyp: you can write your mother's mother's mother
+ef52bca1a454-72
+  ref: activity time
+  hyp: let's work
+ef52bca1a454-73
+  ref: this is an outline of meena's grandfather
+  hyp: here you can see a picture of a boy
+ef52bca1a454-74
+  ref: add his hat tie mustache glasses stick etc
+  hyp: he said that he would not be able to be a part of his face
+ef52bca1a454-75
+  ref: write each word in the given box
+  hyp: fill in the blanks in the blanks
+ef52bca1a454-76
+  ref: call out the picture and write his name
+  hyp: what are the things that are
+ef52bca1a454-78
+  ref: on the left you can see picture of meena's grandfather
+  hyp: on the right side we have a picture of nancy
+ef52bca1a454-79
+  ref: now follow the instructions and name the things that you add
+  hyp: now what are you going to do
+ef52bca1a454-80
+  ref: page number 146
+  hyp: page 14
+ef52bca1a454-81
+  ref: a picnic
+  hyp: reading is fun
+ef52bca1a454-82
+  ref: this is a family picnic scene
+  hyp: the family is very happy and enjoyed
+ef52bca1a454-83
+  ref: give names to all the people
+  hyp: there are many people who have come to the shop
+ef52bca1a454-84
+  ref: look at the picture and make sentences using phrases given in the box
+  hyp: here are some words given in the space provided below
+ef52bca1a454-85
+  ref: here in the picture you can see a family of six people enjoying a picnic
+  hyp: here you can see a picture of a family
+ef52bca1a454-86
+  ref: now use these phrases to finish up sentences of what is happening in the picture
+  hyp: complete the following sentences in the space provided below
+ef52bca1a454-87
+  ref: page number 147
+  hyp: page 14
+ef52bca1a454-88
+  ref: eating food together
+  hyp: wolf
+ef52bca1a454-89
+  ref: picking up wrappers or waste papers
+  hyp: it's not easy to do it
+ef52bca1a454-90
+  ref: serving food playing football
+  hyp: wolf
+ef52bca1a454-91
+  ref: talking to elderly people
+  hyp: people are very worried
+ef52bca1a454-92
+  ref: fishing with grandfather
+  hyp: the old man's mother's mother is adorable
+f8fc65200887-1
+  ref: page 20 unit 2
+  hyp: page 200 unit 3
+f8fc65200887-2
+  ref: teamwork
+  hyp: activity 1
+f8fc65200887-3
+  ref: do you like to work and play with others
+  hyp: what do you like to do
+f8fc65200887-4
+  ref: page 22
+  hyp: page 22
+f8fc65200887-5
+  ref: let's sing and dance
+  hyp: let's sing
+f8fc65200887-6
+  ref: teamwork teamwork together we can make our dream work then we'll share the joy of what we've done teamwork everyone
+  hyp: he was very happy to be a part of his life
+f8fc65200887-7
+  ref: it's fun to shoot the basket ball through the hoop but if nobody passes then nobody shoots and the real erase just can't go on if nobody wants to pass the baton
+  hyp: it's very interesting to see the sun's wristles in the sky
+f8fc65200887-8
+  ref: we are the parts that make up the whole and we've got our eyes on a common goal
+  hyp: and then there is a picture of a kite
+f8fc65200887-9
+  ref: sometimes it can be a big plus when a you or a me becomes an us
+  hyp: this is the first time there is a picture of a new home
+f8fc65200887-10
+  ref: poem by jan nigro
+  hyp: let's read the poem
+f8fc65200887-11
+  ref: page 23
+  hyp: page 22
+f8fc65200887-12
+  ref: new words
+  hyp: new words
+f8fc65200887-13
+  ref: teamwork
+  hyp: twitch
+f8fc65200887-14
+  ref: combined effort of a group
+  hyp: it's very cold
+f8fc65200887-15
+  ref: hoop
+  hyp: r h e h
+f8fc65200887-16
+  ref: here wooden or iron ring trundled along by child
+  hyp: we have a picture of a boy on the right side of the page
+f8fc65200887-17
+  ref: passes
+  hyp: desk
+f8fc65200887-18
+  ref: move onward
+  hyp: we have a picture of a turtle
+f8fc65200887-19
+  ref: relay race
+  hyp: ring
+f8fc65200887-20
+  ref: race between teams of which each person does part of the distance
+  hyp: the farmer's administrativerators and administrativerators
+f8fc65200887-21
+  ref: baton
+  hyp: b
+f8fc65200887-22
+  ref: shot tube or stick carried in relay race
+  hyp: and on the right side of the page we see a picture of the river
+f8fc65200887-23
+  ref: let's read
+  hyp: let's read
+f8fc65200887-24
+  ref: complete the following sentences 1
+  hyp: fill in the blanks 1
+f8fc65200887-25
+  ref: if nobody passes the ball in a basketball game then you can't
+  hyp: do you think it's not true or false
+f8fc65200887-26
+  ref: blank 3
+  hyp: blank 2
+f8fc65200887-27
+  ref: in a relay race if no one passes the baton then blank
+  hyp: the farmer's wife went to the shop
+f8fc65200887-28
+  ref: think and write 1
+  hyp: let's read one
+f8fc65200887-29
+  ref: name the team members needed for the following one
+  hyp: one is done for you one
+f8fc65200887-30
+  ref: to play cricket we need
+  hyp: do you think he was a very well
+f8fc65200887-31
+  ref: batsmen bowlers
+  hyp: the first one is a horse
+f8fc65200887-32
+  ref: fielders
+  hyp: piano
+f8fc65200887-33
+  ref: coaches 3
+  hyp: music 2
+f8fc65200887-34
+  ref: to make a film we need
+  hyp: he was a musician
+f8fc65200887-35
+  ref: blank 4
+  hyp: blank 3
+f8fc65200887-36
+  ref: to run a good school we need
+  hyp: studying in class 1 he is a very well known businessman
+f8fc65200887-37
+  ref: blank 5
+  hyp: blank 3
+f8fc65200887-38
+  ref: to run a restaurant we need
+  hyp: he was a very well known man
+f8fc65200887-39
+  ref: blank
+  hyp: yes
+f8fc65200887-40
+  ref: page 24
+  hyp: page 3
+f8fc65200887-41
+  ref: complete the sets of rhyming words
+  hyp: in the box below this we have a picture of some words that are shown in the box
+f8fc65200887-42
+  ref: one has been done for you
+  hyp: we have a picture of a boy
+f8fc65200887-43
+  ref: words from the poem
+  hyp: here are some words that are given in the box
+f8fc65200887-44
+  ref: team
+  hyp: this is called the northeast
+f8fc65200887-45
+  ref: your own words
+  hyp: what are the different kinds of gold coins
+f8fc65200887-46
+  ref: beam
+  hyp: look at the following examples
+f8fc65200887-47
+  ref: plus
+  hyp: knock
+f8fc65200887-48
+  ref: done
+  hyp: deer
+f8fc65200887-49
+  ref: hoop
+  hyp: it's very cold
+f8fc65200887-50
+  ref: shoot
+  hyp: desk
+f8fc65200887-51
+  ref: goal
+  hyp: blackboard
+f8fc65200887-52
+  ref: joy 3
+  hyp: enjoy
+f8fc65200887-53
+  ref: read the poem
+  hyp: let's read the poem
+f8fc65200887-54
+  ref: for want of a nail
+  hyp: say aloud
+f8fc65200887-55
+  ref: for want of a nail
+  hyp: what is the area of the plant
+f8fc65200887-56
+  ref: the shoe was lost
+  hyp: we have a picture of a plant
+f8fc65200887-57
+  ref: for want of a shoe
+  hyp: what are the things that do you want to do
+f8fc65200887-58
+  ref: the horse was lost
+  hyp: buzzzy
+f8fc65200887-59
+  ref: for want of a horse
+  hyp: the king's courtiers became a part of the court
+f8fc65200887-60
+  ref: the rider was lost
+  hyp: it's very strong
+f8fc65200887-61
+  ref: for want of a rider
+  hyp: the government
+f8fc65200887-62
+  ref: the battle was lost
+  hyp: this is why he went to the court
+f8fc65200887-63
+  ref: for want of a battle
+  hyp: why did the king go to the court
+f8fc65200887-64
+  ref: the kingdom was lost
+  hyp: do you like to do it
+f8fc65200887-65
+  ref: and all for the want of a horseshoe nail
+  hyp: what is the story of the story
+f8fc65200887-66
+  ref: traditional rhyme
+  hyp: do you think page number
+f8fc65200887-67
+  ref: now
+  hyp: page 151
+f8fc65200887-68
+  ref: form questions for the answers given in the speech bubbles
+  hyp: 2 what are the words that you can see
+f8fc65200887-70
+  ref: question blank answer
+  hyp: fill in the blank space provided below
+f8fc65200887-71
+  ref: the shoe was lost because of the nail question
+  hyp: what are the names of the colors that you can see in the space provided below
+f8fc65200887-72
+  ref: blank answer
+  hyp: dash square centimeters
+f8fc65200887-73
+  ref: the kingdom was lost because the battle could not be fought question
+  hyp: what was the king's court 3
+f8fc65200887-74
+  ref: blank answer
+  hyp: fill in the blanks
+f8fc65200887-75
+  ref: the battle was lost because there was no rider
+  hyp: what did the sultan do you want to go to the sultan's house
+f8fc65200887-76
+  ref: page 25
+  hyp: page 24
+f8fc65200887-77
+  ref: now make three more questions and answers from the poem
+  hyp: we have a picture of a boy and a girl is shown in the figure
+f8fc65200887-78
+  ref: teamwork
+  hyp: we have a picture of a b c and d
+f8fc65200887-79
+  ref: question blank answer
+  hyp: 3 dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash dash
+f8fc65200887-80
+  ref: blank
+  hyp: dash
+f8fc65200887-81
+  ref: question blank answer
+  hyp: we have a picture of a square grid
+f8fc65200887-82
+  ref: blank
+  hyp: dash
+f8fc65200887-83
+  ref: question blank answer blank
+  hyp: 2 dash dash dash
+f8fc65200887-84
+  ref: picture composition
+  hyp: here you can see a picture of a boy
+f8fc65200887-85
+  ref: look at the picture
+  hyp: here are some pictures
+f8fc65200887-86
+  ref: and answer the questions in one sentence
+  hyp: we have a picture of a
+f8fc65200887-87
+  ref: using the word clues given in the box
+  hyp: look at the following sentences 1
+f8fc65200887-88
+  ref: page 26
+  hyp: page 25
+f8fc65200887-89
+  ref: plumber
+  hyp: one has been done for you
+f8fc65200887-90
+  ref: painter
+  hyp: a kite
+f8fc65200887-91
+  ref: mason
+  hyp: pottery
+f8fc65200887-92
+  ref: electrician
+  hyp: aeroplane
+f8fc65200887-93
+  ref: labourer
+  hyp: pothole
+f8fc65200887-94
+  ref: carpenter
+  hyp: a little monkey
+f8fc65200887-95
+  ref: gardener 1
+  hyp: let's find out one
+f8fc65200887-96
+  ref: who is laying the bricks
+  hyp: zebra
+f8fc65200887-97
+  ref: blank 2
+  hyp: blank 2
+f8fc65200887-98
+  ref: who is holding the ladder
+  hyp: the dog says the dog says
+f8fc65200887-99
+  ref: blank 4
+  hyp: blank 3
+f8fc65200887-100
+  ref: who is the man on the ladder
+  hyp: here is a picture of a girl
+f8fc65200887-101
+  ref: blank 5
+  hyp: answer these questions 4
+f8fc65200887-102
+  ref: who's making the door
+  hyp: sunglassses in the sky
+f8fc65200887-103
+  ref: blank 6
+  hyp: blank 5
+f8fc65200887-104
+  ref: who is painting the walls
+  hyp: the sky is falling in the sky
+f8fc65200887-105
+  ref: blank
+  hyp: a dash
+f8fc65200887-106
+  ref: now make up a story about the picture
+  hyp: here you can see a picture of a story
+f8fc65200887-107
+  ref: give names to the people
+  hyp: what are the words that are
+f8fc65200887-108
+  ref: write the story showing the importance of teamwork
+  hyp: here you can see a picture of a story
+f8fc65200887-109
+  ref: let's talk
+  hyp: let's talk
+f8fc65200887-110
+  ref: 1 in groups of 5 discuss what you enjoy doing alone
+  hyp: if you are not able to do it
+f8fc65200887-111
+  ref: and what you like doing in a group
+  hyp: what do you like to do
+f8fc65200887-112
+  ref: now prepare a list as shown below things i like doing alone blank
+  hyp: you can think of somebody's dreams
+f8fc65200887-113
+  ref: things i like doing in a group blank
+  hyp: we have a picture of a room
+f8fc65200887-114
+  ref: page 26 2
+  hyp: page 26 3
+f8fc65200887-115
+  ref: in your family what activities are done individually
+  hyp: what's the difference between your friends and friends
+f8fc65200887-116
+  ref: and as a group
+  hyp: what are the things that are you doing
+f8fc65200887-117
+  ref: my mother decides blank
+  hyp: i can dash
+f8fc65200887-118
+  ref: my father decides blank
+  hyp: i can dash
+f8fc65200887-119
+  ref: i decide blank
+  hyp: i can blank
+f8fc65200887-120
+  ref: we decide blank 4
+  hyp: what is the spacecraft blank 3
+f8fc65200887-121
+  ref: in a group
+  hyp: if you are not able to do it
+f8fc65200887-122
+  ref: mime an activity
+  hyp: if you are interested in this poem
+f8fc65200887-123
+  ref: picnic fair or mela
+  hyp: there are many things that are going on
+f8fc65200887-124
+  ref: cricket match etc which you enjoy
+  hyp: he has two different ways of acting in which he has acted in the song
+f8fc65200887-125
+  ref: the rest of the class should guess the activity and say
+  hyp: there are many things that have happened in the world
+f8fc65200887-126
+  ref: whether it is done in a group or alone
+  hyp: what do you think is the story of the king's entrepreneurs
+f8fc65200887-127
+  ref: let's write 1
+  hyp: let's write 1
+f8fc65200887-128
+  ref: in the puzzle
+  hyp: here is a picture of a square
+f8fc65200887-129
+  ref: find the words given in the column
+  hyp: page 151
+f8fc65200887-130
+  ref: notice that these words are formed by joining two words
+  hyp: here are some words given in the table below
+f8fc65200887-131
+  ref: one is done for you
+  hyp: here is a picture of a ball
+f8fc65200887-132
+  ref: find some more such words
+  hyp: here is a picture of a boy
+f8fc65200887-134
+  ref: some time
+  hyp: for a long time
+f8fc65200887-135
+  ref: everyone
+  hyp: in the village
+f8fc65200887-136
+  ref: basketball
+  hyp: moon
+f8fc65200887-137
+  ref: nobody
+  hyp: new words
+f8fc65200887-138
+  ref: teamwork
+  hyp: activity 1
+f8fc65200887-139
+  ref: baton
+  hyp: knit
+f8fc65200887-140
+  ref: page 27
+  hyp: page 37
+f8fc65200887-141
+  ref: 2 let's write a poem i have a kite
+  hyp: 2 read the poem below
+f8fc65200887-142
+  ref: but need a friend to fly it with
+  hyp: my friends and friends
+f8fc65200887-143
+  ref: i know a song
+  hyp: i know i know i know that
+f8fc65200887-144
+  ref: but need someone to hear it
+  hyp: what did the man do you want to do
+f8fc65200887-145
+  ref: i have a ball but need someone to catch it
+  hyp: i don't want to go to sleep
+f8fc65200887-146
+  ref: i blank
+  hyp: i'd like blank
+f8fc65200887-147
+  ref: i blank
+  hyp: i blank
+f8fc65200887-148
+  ref: i blank i
+  hyp: i don't like
+f8fc65200887-149
+  ref: blank fun time
+  hyp: blank
+f8fc65200887-150
+  ref: make groups of 10
+  hyp: let's do
+f8fc65200887-151
+  ref: and present one of the following activities in class
+  hyp: what do you think will you be able to do
+f8fc65200887-152
+  ref: skit song
+  hyp: float
+f8fc65200887-153
+  ref: dance
+  hyp: flies
+f8fc65200887-154
+  ref: painting a chart for class
+  hyp: here you can see a picture of a kite
+f8fc65200887-155
+  ref: make paper bags from old newspaper
+  hyp: what is the king's composition of the king's milk
+f8fc65200887-156
+  ref: say aloud
+  hyp: 2
+f8fc65200887-157
+  ref: we sometimes use short forms for some words
+  hyp: here are some words given in the box
+f8fc65200887-158
+  ref: for example we use
+  hyp: for example one has been done for you
+f8fc65200887-159
+  ref: i'm
+  hyp: i'm going to be a part of the map
+f8fc65200887-160
+  ref: for i am
+  hyp: i'd like this
+f8fc65200887-161
+  ref: and i've
+  hyp: i can't be able to do it
+f8fc65200887-162
+  ref: for i have
+  hyp: i would like to do it
+f8fc65200887-163
+  ref: these shortened words are called contractions
+  hyp: 700 years ago
+f8fc65200887-164
+  ref: this mark
+  hyp: trace the dotted lines
+f8fc65200887-165
+  ref: is an apostrophe
+  hyp: agricultural
+f8fc65200887-166
+  ref: which shows where the letters are left out
+  hyp: look at the letters
+f8fc65200887-167
+  ref: now read together
+  hyp: let's read
+f8fc65200887-168
+  ref: we will
+  hyp: wwewew
+f8fc65200887-169
+  ref: we'll
+  hyp: w
+f8fc65200887-170
+  ref: cannot can't
+  hyp: we have seen that we are not able to do it
+f8fc65200887-172
+  ref: we have
+  hyp: wristles
+f8fc65200887-173
+  ref: we've
+  hyp: w
+f8fc65200887-174
+  ref: you have
+  hyp: do you notice that the following examples of the following sentences
+f8fc65200887-175
+  ref: you've
+  hyp: v
+f8fc65200887-176
+  ref: there is
+  hyp: rashtrapati shivaji
+f8fc65200887-177
+  ref: there's
+  hyp: escalation
+f8fc65200887-178
+  ref: what have
+  hyp: who lived in the southern india
+f8fc65200887-179
+  ref: what've
+  hyp: netizen
+f8fc65200887-180
+  ref: we are
+  hyp: the first one is a picture of the world
+f8fc65200887-181
+  ref: we're
+  hyp: f
+f8fc65200887-182
+  ref: they are
+  hyp: to the right side of the page
+f8fc65200887-183
+  ref: they're
+  hyp: e
+f8fc65200887-184
+  ref: write the contractions for the following phrases
+  hyp: fill in the blanks in the blanks
+f8fc65200887-185
+  ref: has not blank
+  hyp: h dash
+f8fc65200887-186
+  ref: have not
+  hyp: vajjit
+f8fc65200887-187
+  ref: blank
+  hyp: blank
+f8fc65200887-188
+  ref: do not
+  hyp: o n
+f8fc65200887-189
+  ref: blank
+  hyp: dash
+f8fc65200887-190
+  ref: are not blank
+  hyp: r dash
+f8fc65200887-191
+  ref: 2
+  hyp: 2
+f8fc65200887-192
+  ref: write the full forms for the following
+  hyp: what is the area of the circle
+f8fc65200887-193
+  ref: weren't
+  hyp: wolf
+f8fc65200887-194
+  ref: blank
+  hyp: blank
+f8fc65200887-195
+  ref: she'll
+  hyp: s
+f8fc65200887-196
+  ref: blank
+  hyp: dash
+f8fc65200887-197
+  ref: wasnt
+  hyp: wristles
+f8fc65200887-198
+  ref: blank
+  hyp: blank
+f8fc65200887-199
+  ref: who's blank
+  hyp: w
+98f6b084cc67-1
+  ref: page 126
+  hyp: page 125
+98f6b084cc67-2
+  ref: the truth ballon suppose
+  hyp: what do you think is the rainwater
+98f6b084cc67-3
+  ref: you are going on a camping holiday
+  hyp: he was very happy to see the sultan enjoyed
+98f6b084cc67-4
+  ref: what are the four most important things you will carry with you
+  hyp: 4 what is the area of the table given in the table below
+98f6b084cc67-5
+  ref: choose from the tags attached to the hot air balloon
+  hyp: to the bottom of the page 50
+98f6b084cc67-6
+  ref: the tags are tool box
+  hyp: say the words that are given in the box
+98f6b084cc67-7
+  ref: radio
+  hyp: to the right side of the
+98f6b084cc67-8
+  ref: blanket
+  hyp: we have a picture of a boy
+98f6b084cc67-9
+  ref: sewing kit money
+  hyp: to the right side of the page we have
+98f6b084cc67-10
+  ref: candle football
+  hyp: stufffaloes
+98f6b084cc67-12
+  ref: the file values book the guide
+  hyp: page number 52
+98f6b084cc67-13
+  ref: to a happy life
+  hyp: page 81
+98f6b084cc67-14
+  ref: jewels food packets water bottles
+  hyp: wolf
+98f6b084cc67-16
+  ref: first aid kit
+  hyp: we have a picture of a boy
+98f6b084cc67-17
+  ref: box of matches
+  hyp: we have a picture of a b c
+98f6b084cc67-18
+  ref: blankspace has been provided for your answers
+  hyp: we have a picture of a b c
+98f6b084cc67-19
+  ref: page 127
+  hyp: page 126
+98f6b084cc67-20
+  ref: fun time crossword fun
+  hyp: enjoy this poem it is fun in india
+98f6b084cc67-21
+  ref: india is the country of many languages
+  hyp: we have a picture of naval
+98f6b084cc67-22
+  ref: let's see if you know what the people of the states in this crossword puzzle speak
+  hyp: what do you think
+98f6b084cc67-23
+  ref: the clues are given below
+  hyp: let's try
+98f6b084cc67-24
+  ref: the first letter of each answer has been filled in for you
+  hyp: one word in the box
+98f6b084cc67-25
+  ref: across
+  hyp: trace the dotted lines
+98f6b084cc67-26
+  ref: 1
+  hyp: 1
+98f6b084cc67-27
+  ref: this language is spoken in orissa 3
+  hyp: we have a picture of a hong kong
+98f6b084cc67-28
+  ref: it is spoken in karnataka
+  hyp: we have a picture of a
+98f6b084cc67-29
+  ref: 4
+  hyp: we have a picture of a boy standing on the right side
+98f6b084cc67-30
+  ref: the people of assam speak this language
+  hyp: how many people can do it
+98f6b084cc67-31
+  ref: 7
+  hyp: 1
+98f6b084cc67-32
+  ref: this language is used in andhra pradesh 8
+  hyp: people are very excited to see
+98f6b084cc67-33
+  ref: you can hear this spoken in maharashtra
+  hyp: what do you think is the area of maharashtra
+98f6b084cc67-34
+  ref: down
+  hyp: definite
+98f6b084cc67-35
+  ref: three
+  hyp: 2
+98f6b084cc67-36
+  ref: the people of kerala speak this language 6
+  hyp: what do you think is the area of the cube
+98f6b084cc67-37
+  ref: this is our national language
+  hyp: we have a picture of the ganga
+98f6b084cc67-38
+  ref: 6
+  hyp: red
+98f6b084cc67-39
+  ref: the language of the goan people
+  hyp: what do you want to do to do
+98f6b084cc67-40
+  ref: 7
+  hyp: 1
+98f6b084cc67-41
+  ref: this is spoken in tamil nadu 10
+  hyp: look at the map 6
+98f6b084cc67-42
+  ref: it is widely spoken in uttar pradesh and elsewhere page
+  hyp: we have a picture of a b c d
+98f6b084cc67-43
+  ref: 127 here
+  hyp: 122
+98f6b084cc67-44
+  ref: the crossword puzzle is given
+  hyp: here are some words given in the box
+MjFpCgFgt1A--0
+  ref: sponge sheep
+  hyp: music
+S5iuebvtDu0--0
+  ref: one past or many
+  hyp: listen
+S5iuebvtDu0--1
+  ref: you
+  hyp: let's read the story
+S5iuebvtDu0--2
+  ref: did you notice the title of this book
+  hyp: page 91
+S5iuebvtDu0--3
+  ref: art basics
+  hyp: figure 9.2 shows
+S5iuebvtDu0--4
+  ref: we have used the word yeah
+  hyp: and buddhism
+S5iuebvtDu0--5
+  ref: in plural
+  hyp: there are many different kinds of plants
+S5iuebvtDu0--6
+  ref: to draw attention to the fact that the past was different
+  hyp: some of the people who lived in the sanghas
+S5iuebvtDu0--7
+  ref: for different groups of people for example
+  hyp: page 92
+S5iuebvtDu0--8
+  ref: the lives of herders or farmers
+  hyp: he was a part of the plant
+S5iuebvtDu0--9
+  ref: were different from those of kings and queens
+  hyp: the king's courtiers became the king of king
+S5iuebvtDu0--10
+  ref: the lives of merchants were different from those of craft's persons and so on also
+  hyp: there is a picture of a man living in india
+S5iuebvtDu0--11
+  ref: as is true even today
+  hyp: five little monkeys
+S5iuebvtDu0--12
+  ref: people followed different practices and customs in different parts of the country
+  hyp: there were many people who lived in different parts of the country
+S5iuebvtDu0--13
+  ref: beech number 7
+  hyp: page 73
+S5iuebvtDu0--14
+  ref: for example today most people
+  hyp: here is a picture of a tree
+S5iuebvtDu0--15
+  ref: living in the undermanned islands
+  hyp: we have a picture of a plant that has been made in the southern city
+S5iuebvtDu0--16
+  ref: you
+  hyp: do you notice that it is not possible for you
+S5iuebvtDu0--17
+  ref: get their own food by fishing
+  hyp: we have a picture of a boy
+S5iuebvtDu0--18
+  ref: hunting and collecting forest produce by contrast
+  hyp: we have a picture of a beaker
+S5iuebvtDu0--19
+  ref: most people living in cities depend on others for supplies of food
+  hyp: we have a picture of a boy on the right side of the page we see the picture of the page
+S5iuebvtDu0--20
+  ref: differences such as these existed in the past as well besides
+  hyp: there are many kinds of plants and animals in the regions
+S5iuebvtDu0--21
+  ref: there's another kind of difference
+  hyp: what is the area of the area
+S5iuebvtDu0--22
+  ref: we know a great deal about kings and the battles they fought because they kept records of their victories
+  hyp: you all know that the king was very excited to know the king's story
+S5iuebvtDu0--23
+  ref: generally ordinary people
+  hyp: people were very excited to find out
+S5iuebvtDu0--24
+  ref: such as hunters fishing fork
+  hyp: and on the right side
+S5iuebvtDu0--25
+  ref: gatherers farmers
+  hyp: it's very interesting to see the beak
+S5iuebvtDu0--26
+  ref: or herders did not keep records of what they did
+  hyp: what do you think is the king's name of the monument
+S5iuebvtDu0--27
+  ref: while archeology helps us to find out about their lives
+  hyp: it's very important to find out how you can do it
+S5iuebvtDu0--28
+  ref: there's much that remains unknown
+  hyp: we have a picture of a plant
+S5iuebvtDu0--29
+  ref: what do dates mean
+  hyp: do you think that the water is used in water
+S5iuebvtDu0--30
+  ref: if somebody asks you the date
+  hyp: what is the answer
+S5iuebvtDu0--31
+  ref: you will probably mention the day month
+  hyp: and on the right side we have a picture of a boy
+S5iuebvtDu0--32
+  ref: and you
+  hyp: we have a picture of a plant
+S5iuebvtDu0--33
+  ref: 2000 something
+  hyp: for the last one year
+S5iuebvtDu0--34
+  ref: these years are counted from the date generally assigned to the birth of jesus christ
+  hyp: if you have to be able to find out what you want to do
+S5iuebvtDu0--35
+  ref: the founder of christianity so
+  hyp: that is the first time that it has been done for years
+S5iuebvtDu0--36
+  ref: 2000 means 2000 years after the birth of christ
+  hyp: i can't go to the shop
+S5iuebvtDu0--37
+  ref: all dates before the birth of christ are counted backwards and usually have the letters bc which means
+  hyp: we have seen that we can see some of these things that are made from the pinhole cameras
+S5iuebvtDu0--38
+  ref: before christ added on
+  hyp: what is the area of the table below this we have
+S5iuebvtDu0--39
+  ref: in this book
+  hyp: figure 7.4 shows
+S5iuebvtDu0--40
+  ref: we will refer to dates
+  hyp: the process of reproduction
+S5iuebvtDu0--41
+  ref: going back from the present using
+  hyp: if you are not able to do it
+S5iuebvtDu0--42
+  ref: 2000 as our starting point page number 8
+  hyp: page 98
+S5iuebvtDu0--43
+  ref: letters with dates bc
+  hyp: we have a picture of a b
+S5iuebvtDu0--44
+  ref: we have seen stands for before christ
+  hyp: we have some different kinds of food items
+S5iuebvtDu0--45
+  ref: you will sometimes find ad before dates
+  hyp: there are some words that are given in the box
+S5iuebvtDu0--46
+  ref: this stands for two latin words
+  hyp: do you think
+S5iuebvtDu0--47
+  ref: ano domingi or
+  hyp: figure 7.4 shows
+S5iuebvtDu0--48
+  ref: in the year of the lord
+  hyp: what are the words that are written in english
+S5iuebvtDu0--49
+  ref: that is christ so
+  hyp: this is because the baby was born in the field of abduct
+S5iuebvtDu0--50
+  ref: 2012 can
+  hyp: page 122
+S5iuebvtDu0--51
+  ref: also be written as ad
+  hyp: what is the area of the square
+S5iuebvtDu0--52
+  ref: 2 0 1 2 sometimes ce
+  hyp: we have a picture of a boy on the right side of the page
+S5iuebvtDu0--53
+  ref: is used instead of ad and
+  hyp: the second one is a b
+S5iuebvtDu0--54
+  ref: bce instead of bc the letters
+  hyp: what do you think
+S5iuebvtDu0--55
+  ref: ce stand for
+  hyp: we have a picture of a piece of yarn
+S5iuebvtDu0--56
+  ref: common era
+  hyp: figure 7.3b
+S5iuebvtDu0--57
+  ref: and bce for
+  hyp: figure 7.8 shows
+S5iuebvtDu0--58
+  ref: before common era
+  hyp: fibers
+S5iuebvtDu0--59
+  ref: we use these terms because
+  hyp: what do you think about the child's child
+S5iuebvtDu0--60
+  ref: the christian era is now used in most countries of the world in india is a place that does not belong to the neutral pr dynamics
+  hyp: in the world there are many ways in which the world is also a part of the world
+S5iuebvtDu0--61
+  ref: we began using this form of dating from about 200 years ago and sometimes the letters
+  hyp: about 2001 years ago
+S5iuebvtDu0--62
+  ref: bp meaning before present are used
+  hyp: do you think
+S5iuebvtDu0--63
+  ref: find two dates
+  hyp: question number five
+S5iuebvtDu0--64
+  ref: mentioned on page number three
+  hyp: page 37
+S5iuebvtDu0--65
+  ref: which set of letters would you use for them
+  hyp: here are some words given in the box
+S5iuebvtDu0--67
+  ref: elsewhere
+  hyp: look at the bottom of the page
+S5iuebvtDu0--68
+  ref: we have seen that inscriptions are inscribed on hard surfaces
+  hyp: we have a picture of a square
+S5iuebvtDu0--69
+  ref: many of these were inscribed several hundreds of years ago
+  hyp: in the past 1000 years ago
+S5iuebvtDu0--70
+  ref: all inscriptions
+  hyp: in the last box below this we have a picture of a boy
+S5iuebvtDu0--71
+  ref: contain both scripts and languages
+  hyp: do you notice that the venation of the plant is shown in figure 7.1
+S5iuebvtDu0--72
+  ref: languages which were used as well as scripts
+  hyp: here is a picture of a boy
+S5iuebvtDu0--73
+  ref: have changed over time so
+  hyp: there were many people who lived in the sanghas
+S5iuebvtDu0--74
+  ref: how do scholars understand what was inscribed
+  hyp: what do you think is the opposite of the following sentences
+S5iuebvtDu0--75
+  ref: this can be done through a process known as
+  hyp: we have a picture of a girl and a girl
+S5iuebvtDu0--76
+  ref: desi ferment on page number eight
+  hyp: figure 8.4 shows
+S5iuebvtDu0--77
+  ref: a picture is shown consisting of
+  hyp: here is a picture of a boy
+S5iuebvtDu0--78
+  ref: various inscriptions page number nine
+  hyp: page 99
+S5iuebvtDu0--79
+  ref: one of the most famous stories of desifement comes from egypt
+  hyp: in the northern india 54 years ago
+S5iuebvtDu0--80
+  ref: a country in north africa
+  hyp: and the craftspersons of the buddha
+S5iuebvtDu0--81
+  ref: where there were kings and queens about 5 000 years ago
+  hyp: we have a picture of a book
+S5iuebvtDu0--82
+  ref: rosetta is a town on the north coast of egypt
+  hyp: in the northern india
+S5iuebvtDu0--84
+  ref: an inscribed stone was found which contained
+  hyp: we have a picture of a boy
+S5iuebvtDu0--85
+  ref: inscriptions in three different languages and scripts greek
+  hyp: the second one is a picture of a girl and a girl is seen wearing a turmeric milk
+S5iuebvtDu0--86
+  ref: and two forms of egyptian scholars
+  hyp: the third one is a picture of a plant
+S5iuebvtDu0--87
+  ref: who could read greek figure out
+  hyp: there is a picture of a girl
+S5iuebvtDu0--88
+  ref: that the names of kings and queens were enclosed in a little frame
+  hyp: we have a picture of a boy on the right side of the page we have a picture of a boy
+S5iuebvtDu0--89
+  ref: called kartush
+  hyp: octagon
+S5iuebvtDu0--90
+  ref: they then placed the greek and the egyptian signs side by side and identified the sounds for which the egyptian letters stood
+  hyp: we have a picture of a plant that is shown in figure 7.1
+S5iuebvtDu0--91
+  ref: as you can see a lion stood for l and a bird
+  hyp: there is a picture of animals and animals
+S5iuebvtDu0--92
+  ref: for e
+  hyp: a
+S5iuebvtDu0--93
+  ref: once they knew what the letters stood for
+  hyp: what is the area of the plant
+S5iuebvtDu0--94
+  ref: they could read other inscriptions as well
+  hyp: we have a picture of a b c
+S5iuebvtDu0--96
+  ref: you have to interview an archaeologist
+  hyp: this is why he was not able to do it
+S5iuebvtDu0--97
+  ref: prepare a list of five questions that you would like to ask him or her
+  hyp: we have a picture of a boy on the right side of the page we see a picture of a boy
+S5iuebvtDu0--98
+  ref: let's recall number one
+  hyp: we have a picture of a plant
+S5iuebvtDu0--99
+  ref: match the following sentences narmada valley
+  hyp: we have a picture of a plant
+S5iuebvtDu0--101
+  ref: magadh
+  hyp: figure 7.3b
+S5iuebvtDu0--102
+  ref: garo hills
+  hyp: figure 7.10
+S5iuebvtDu0--103
+  ref: indus and its tribute reads
+  hyp: we have a picture of a boy on the right side of the page
+S5iuebvtDu0--105
+  ref: ganga valley on the right hand side
+  hyp: what is the area of the map
+S5iuebvtDu0--106
+  ref: the following sentences are written the first big kingdom
+  hyp: what do you think about
+S5iuebvtDu0--108
+  ref: hunting and gathering
+  hyp: the sultan was very angry
+S5iuebvtDu0--109
+  ref: cities about
+  hyp: how do you see the roots of the plant
+S5iuebvtDu0--110
+  ref: 2500 years ago
+  hyp: 2500 years ago
+S5iuebvtDu0--111
+  ref: agriculture
+  hyp: let's draw
+S5iuebvtDu0--112
+  ref: the first cities
+  hyp: there were many things that were used to find out
+S5iuebvtDu0--113
+  ref: nn 2
+  hyp: question number two
+S5iuebvtDu0--114
+  ref: list one major difference between
+  hyp: and write the names of the colors
+S5iuebvtDu0--115
+  ref: manuscripts and inscriptions guards
+  hyp: we have some different kinds of words in the box below
+S5iuebvtDu0--116
+  ref: for this exercise are traveling
+  hyp: magnificient
+S5iuebvtDu0--117
+  ref: manuscript
+  hyp: we have a picture of a boy
+S5iuebvtDu0--118
+  ref: inscription
+  hyp: we have a picture of a boy standing on the right side
+S5iuebvtDu0--119
+  ref: archeology
+  hyp: school
+S5iuebvtDu0--120
+  ref: historian source
+  hyp: we have a picture of a man
+S5iuebvtDu0--121
+  ref: disseferment
+  hyp: we have a picture of a boy
+S5iuebvtDu0--122
+  ref: let's discuss
+  hyp: let's read the table below
+S5iuebvtDu0--123
+  ref: number 3
+  hyp: question number three
+S5iuebvtDu0--124
+  ref: return to rashida's question
+  hyp: what is the area of the plant
+S5iuebvtDu0--125
+  ref: can you think of some answers to it page number 10
+  hyp: what is the area of the page 100
+S5iuebvtDu0--126
+  ref: number 4
+  hyp: question number five
+S5iuebvtDu0--127
+  ref: make a list of all the objects that archeologists may find
+  hyp: in the box below this we have a picture of a plant
+S5iuebvtDu0--128
+  ref: which of these could be made of stone
+  hyp: what are the things that are
+S5iuebvtDu0--129
+  ref: number 5
+  hyp: question number five
+S5iuebvtDu0--130
+  ref: why do you think ordinary men and women did not generally keep records of what they did
+  hyp: what do you think about what do you think
+S5iuebvtDu0--131
+  ref: number 6 describe at least
+  hyp: 66 years ago
+S5iuebvtDu0--132
+  ref: do whys in which you think the lives of kings
+  hyp: he lived in a village
+S5iuebvtDu0--133
+  ref: would have been different from those of farmers
+  hyp: let's read the table below
+S5iuebvtDu0--134
+  ref: let's do
+  hyp: what is the area of the plant
+S5iuebvtDu0--135
+  ref: 7 find the word
+  hyp: page number 7
+S5iuebvtDu0--136
+  ref: crafts persons on page 1
+  hyp: do you see the colour of the plant
+S5iuebvtDu0--137
+  ref: you
+  hyp: figure 8.8 shows
+S5iuebvtDu0--138
+  ref: list at least five different crafts that you know about today
+  hyp: what is the area of the square centimeters
+S5iuebvtDu0--139
+  ref: are the croft persians i mean
+  hyp: what do you think will you do in the blanks
+S5iuebvtDu0--140
+  ref: b women c
+  hyp: we have a picture of a
+S5iuebvtDu0--141
+  ref: both men and women
+  hyp: the third question is
+S5iuebvtDu0--142
+  ref: 8 what were the subjects
+  hyp: page 88
+S5iuebvtDu0--143
+  ref: on which books were written in the past
+  hyp: and the story of the story
+S5iuebvtDu0--144
+  ref: which of these would you like to read
+  hyp: what are you interested in this poem
+S5iuebvtDu0--145
+  ref: some important dates
+  hyp: page 150
+S5iuebvtDu0--146
+  ref: the beginning of agriculture eat
+  hyp: page 88
+S5iuebvtDu0--147
+  ref: 1000 years ago the first cities
+  hyp: 3000 years ago
+S5iuebvtDu0--148
+  ref: on the indus
+  hyp: in the northeast asia
+S5iuebvtDu0--149
+  ref: 4700 years ago
+  hyp: 4700 years ago
+S5iuebvtDu0--150
+  ref: cities in the ganga valley a big kingdom
+  hyp: the ganga is a part of the ganga
+S5iuebvtDu0--151
+  ref: in maghad
+  hyp: do you think it is not easy to do it
+S5iuebvtDu0--152
+  ref: 2500 years ago the present
+  hyp: 2500 years ago
+S5iuebvtDu0--153
+  ref: about 2000 ad
+  hyp: what is the area of the cube
+S5iuebvtDu0--154
+  ref: or ce
+  hyp: what part of the map is shown in the table
+S5iuebvtDu0--155
+  ref: 4
+  hyp: music
+NoVPRWXWUZE--0
+  ref: 1st busy day
+  hyp: music
+NoVPRWXWUZE--1
+  ref: history for class 6 entitled
+  hyp: in the class 6 is equal to 6
+NoVPRWXWUZE--2
+  ref: all pasts 1
+  hyp: this is because they are not allowed to participate in the project
+NoVPRWXWUZE--3
+  ref: page number 79
+  hyp: page 99
+NoVPRWXWUZE--4
+  ref: chapter number eight title
+  hyp: 8
+NoVPRWXWUZE--5
+  ref: vital villages thriving towns
+  hyp: what do you think
+NoVPRWXWUZE--7
+  ref: prabhakar at blacksmiths shop
+  hyp: rohini and rohini are a part of the map
+NoVPRWXWUZE--8
+  ref: prabhakar sat watching the smiths at the local shop
+  hyp: he was a part of the beaker
+NoVPRWXWUZE--10
+  ref: there was a small bench on which iron tools like axes and sickles were laid out
+  hyp: in the box below this we have a picture of a square
+NoVPRWXWUZE--11
+  ref: ready for sale
+  hyp: he was also a famous monster
+NoVPRWXWUZE--12
+  ref: a bright fire was burning
+  hyp: they have to be able to find out
+NoVPRWXWUZE--13
+  ref: and two men were heating and beating metal rods into shape
+  hyp: we have seen that we are not able to find out how much water can be used in water
+NoVPRWXWUZE--14
+  ref: it was very hot and noisy and yet
+  hyp: there were many men and women and women
+NoVPRWXWUZE--15
+  ref: it was fascinating to watch what was happening iron tools and agriculture
+  hyp: we see a picture of a boy who was talking to him
+NoVPRWXWUZE--17
+  ref: we often take the use of iron for granted today
+  hyp: we can see a lot of things in the box
+NoVPRWXWUZE--18
+  ref: things made of iron and steel are a part of our daily lives
+  hyp: how do you think it is possible to be used to find out how much water can be used in water
+NoVPRWXWUZE--19
+  ref: the use of iron began in the subcontinent around 3000 years ago
+  hyp: about 3000 years ago
+NoVPRWXWUZE--21
+  ref: some of the largest collections of iron tools and weapons were found in the meghalithic barriens about which you read in chapter 4
+  hyp: page 44
+NoVPRWXWUZE--22
+  ref: around 2500 years ago
+  hyp: we have a picture of a plant that is shown in figure 10.1
+NoVPRWXWUZE--23
+  ref: there's evidence for the growing use of iron tools these included
+  hyp: there are many kinds of plants and animals that live in different regions
+NoVPRWXWUZE--24
+  ref: axes for clearing forests and the iron ploucher
+  hyp: 2500 years ago
+NoVPRWXWUZE--25
+  ref: as we had seen in chapter 5
+  hyp: do you notice that the length of the plant is shown in figure 10.1
+NoVPRWXWUZE--26
+  ref: the plow share was useful for increasing agricultural production
+  hyp: page 82
+NoVPRWXWUZE--27
+  ref: other steps to increase production
+  hyp: do you notice that the process of reproduction
+NoVPRWXWUZE--29
+  ref: irrigation the kings and kingdoms
+  hyp: page number 54
+NoVPRWXWUZE--30
+  ref: you have been reading about could not have existed
+  hyp: we have a picture of a plant
+NoVPRWXWUZE--31
+  ref: without the support of flourishing villages
+  hyp: they were very difficult to control the spread of the gangaji mahajanpadas
+NoVPRWXWUZE--32
+  ref: while new tools and the system of transplantation
+  hyp: page number 55
+NoVPRWXWUZE--33
+  ref: in chapter 5 increased production
+  hyp: figure 10.14 shows
+NoVPRWXWUZE--34
+  ref: irrigation was also used
+  hyp: they are not able to do it
+NoVPRWXWUZE--35
+  ref: irrigation works that were built during this time included canals
+  hyp: what do you think about the buddha ordinary
+NoVPRWXWUZE--36
+  ref: wills thanks
+  hyp: and buddhism
+NoVPRWXWUZE--37
+  ref: and artificial lakes
+  hyp: there were many people who lived in the forest
+NoVPRWXWUZE--39
+  ref: on the right side of the speech
+  hyp: let us find out what you do
+NoVPRWXWUZE--40
+  ref: some tools are shown
+  hyp: we can see a picture of a plant
+NoVPRWXWUZE--41
+  ref: these are iron tools here's a set of captions
+  hyp: here are some words given in the table given below
+NoVPRWXWUZE--42
+  ref: choose the right one
+  hyp: it's not easy to do it
+NoVPRWXWUZE--43
+  ref: for each of the pictures sickle
+  hyp: here is a picture of a boy
+NoVPRWXWUZE--45
+  ref: dongs axe
+  hyp: blessings and blessings
+NoVPRWXWUZE--46
+  ref: prepare a list of at least five objects made of iron or steel that you use almost every day page number 80
+  hyp: and the third one is the third one is a picture of a square
+NoVPRWXWUZE--47
+  ref: if you look at the chart
+  hyp: o
+NoVPRWXWUZE--48
+  ref: you will find that some of the stages in the construction of irrigation works are mentioned
+  hyp: here you can see a picture of a boy who is standing on the right side
+NoVPRWXWUZE--49
+  ref: fill in the rest by using the following phrases
+  hyp: what do you think is your friend's name
+NoVPRWXWUZE--50
+  ref: labour is provided by the people
+  hyp: 1 men and women
+NoVPRWXWUZE--51
+  ref: farmers also benefit because crop production is more certain
+  hyp: 2 farmers
+NoVPRWXWUZE--52
+  ref: farmers have to increase production
+  hyp: the farmers
+NoVPRWXWUZE--53
+  ref: to be taxes
+  hyp: there were taxes that were used to pay taxes
+NoVPRWXWUZE--54
+  ref: kings provide money and plan
+  hyp: 3 kings
+NoVPRWXWUZE--55
+  ref: irrigation works so
+  hyp: page 155
+NoVPRWXWUZE--56
+  ref: kings need money for armies
+  hyp: 1 king
+NoVPRWXWUZE--57
+  ref: palaces folds two they demand
+  hyp: and the mahajanpadas
+NoVPRWXWUZE--58
+  ref: taxes from farmers
+  hyp: people who lived in the sangha
+NoVPRWXWUZE--59
+  ref: 3
+  hyp: ribbone
+NoVPRWXWUZE--60
+  ref: fill in the blank fill in the blank
+  hyp: there are 4 columns
+NoVPRWXWUZE--61
+  ref: this is possible with irrigation
+  hyp: and on the bottom of the page
+NoVPRWXWUZE--62
+  ref: 5 fill in the blank
+  hyp: 5 fill in the blanks
+NoVPRWXWUZE--63
+  ref: 6 filling the blank 7
+  hyp: 6
+NoVPRWXWUZE--64
+  ref: production increases food
+  hyp: page 92
+NoVPRWXWUZE--65
+  ref: so does revenue
+  hyp: 8 buddhism
+NoVPRWXWUZE--66
+  ref: 9
+  hyp: rhyg
+NoVPRWXWUZE--67
+  ref: fill in the blank
+  hyp: unit 9
+NoVPRWXWUZE--68
+  ref: who lived in the villages
+  hyp: farmers and men and women
+NoVPRWXWUZE--69
+  ref: there were at least three different kinds of people living in most villages in the southern and northern parts of the subcontinent during the tamil region the
+  hyp: in south asia and south asia
+NoVPRWXWUZE--70
+  ref: large land owners were known as villalla
+  hyp: who lived in the south africa
+NoVPRWXWUZE--72
+  ref: ordinary plowmen were known as
+  hyp: do you think it would be possible to be a part of the village
+NoVPRWXWUZE--73
+  ref: unevar landless liberals
+  hyp: archaeologists and architects
+NoVPRWXWUZE--74
+  ref: including slaves were known as kadai ciara
+  hyp: we are very hard to find out what we are going to do
+NoVPRWXWUZE--76
+  ref: and adimai page number
+  hyp: 2 music page number
+NoVPRWXWUZE--77
+  ref: 81 in the northern part of the country
+  hyp: page 81
+NoVPRWXWUZE--78
+  ref: the village headman was known as
+  hyp: and traders
+NoVPRWXWUZE--79
+  ref: the gram
+  hyp: this is the mahajanpada
+NoVPRWXWUZE--80
+  ref: usually men from the same family
+  hyp: that's how the roots are called
+NoVPRWXWUZE--81
+  ref: held the position for generations in other words
+  hyp: we have to be able to find out whether it is not true or falsely
+NoVPRWXWUZE--82
+  ref: the post was hereditary the post was hereditary
+  hyp: this is why they were not allowed to enter the country
+NoVPRWXWUZE--83
+  ref: was often the largest landowner generally
+  hyp: architects and architects
+NoVPRWXWUZE--84
+  ref: he had sleeves and hired workers to cultivate the land besides
+  hyp: in the sanghastrapati shivaji mahajanpadas
+NoVPRWXWUZE--85
+  ref: as he was powerful the king
+  hyp: we are very happy to find out what we do
+NoVPRWXWUZE--86
+  ref: often used him to collect taxes from the village
+  hyp: architects
+NoVPRWXWUZE--87
+  ref: he also functioned as a judge
+  hyp: why do you think he was a part of the court
+NoVPRWXWUZE--88
+  ref: and sometimes as a policeman
+  hyp: and the king's courtiers
+NoVPRWXWUZE--89
+  ref: apart from the gram bhujak there were other independent farmers
+  hyp: here you can see a picture of a friend
+NoVPRWXWUZE--92
+  ref: were smaller land owners and then
+  hyp: arabic
+NoVPRWXWUZE--93
+  ref: they were men and women such as the das karmakar
+  hyp: why do you think it was a famous monastery
+NoVPRWXWUZE--94
+  ref: you
+  hyp: do you think this is not true or false
+NoVPRWXWUZE--95
+  ref: who did not own land
+  hyp: he doesn't have anybody
+NoVPRWXWUZE--96
+  ref: and had to earn a living working on the fields
+  hyp: the sultan told him to go to the shop
+NoVPRWXWUZE--97
+  ref: owned by others in most villages
+  hyp: i am going to be a part of the map
+NoVPRWXWUZE--98
+  ref: there were some craftspersons such as the blacksmith
+  hyp: what do you think about the buddha ordinary
+NoVPRWXWUZE--100
+  ref: water
+  hyp: some of the people who lived in the forest
+NoVPRWXWUZE--101
+  ref: carpenter and we were
+  hyp: architects and architects
+NoVPRWXWUZE--103
+  ref: the earliest tamil compositions
+  hyp: architects
+NoVPRWXWUZE--104
+  ref: some of the earliest works in tamil
+  hyp: there were several major changes in the ganga
+NoVPRWXWUZE--105
+  ref: known as sangam literature
+  hyp: you all know about the buddha ordinary of the buddha
+NoVPRWXWUZE--106
+  ref: were composed around 2 300 years ago
+  hyp: this is why they were not able to find out about
+NoVPRWXWUZE--107
+  ref: you
+  hyp: 2 300 years ago
+NoVPRWXWUZE--108
+  ref: these texts were called sangam
+  hyp: you may have seen a map of the map
+NoVPRWXWUZE--109
+  ref: because they were supposed to have been composed and compiled in assemblies known as sangams
+  hyp: page number 175 in france
+NoVPRWXWUZE--110
+  ref: of poets that were held in the city of madurai see map number seven
+  hyp: when he heard about the buddha he came to the forest
+NoVPRWXWUZE--111
+  ref: page no 105
+  hyp: do you think it is not easy for us to know
+NoVPRWXWUZE--112
+  ref: the tamil terms mentioned above are found in sangam literature
+  hyp: the story of the ganga
+NoVPRWXWUZE--113
+  ref: finding out about cities
+  hyp: what is the area of the river
+NoVPRWXWUZE--114
+  ref: stories
+  hyp: the story of the story is shown in the story
+NoVPRWXWUZE--115
+  ref: travelers sculpture and
+  hyp: architects and craftspersons
+NoVPRWXWUZE--116
+  ref: archeology
+  hyp: archaeologists
+NoVPRWXWUZE--117
+  ref: you may have heard of the jatakas
+  hyp: singular
+NoVPRWXWUZE--119
+  ref: these were stories that were probably composed by ordinary people and then
+  hyp: the story of the buddha and the buddha
+NoVPRWXWUZE--120
+  ref: written down and preserved by buddhist
+  hyp: to the right side of the page
+NoVPRWXWUZE--121
+  ref: monks
+  hyp: arabic
+NoVPRWXWUZE--122
+  ref: here is a part of a jatak story
+  hyp: this is a story of the janpada
+NoVPRWXWUZE--123
+  ref: which tells us how a poor man
+  hyp: archaeologists
+NoVPRWXWUZE--124
+  ref: gradually became rich
+  hyp: do you notice that the water is used in water
+NoVPRWXWUZE--126
+  ref: page number 82 the clever poor man
+  hyp: page number 82
+NoVPRWXWUZE--127
+  ref: once upon a time
+  hyp: he said that he was not a part of his life
+NoVPRWXWUZE--128
+  ref: there was a clever poor young man who lived in a city
+  hyp: archaeologists
+NoVPRWXWUZE--129
+  ref: his only resource was a dead rat he started off by selling it
+  hyp: he was very worried about his mother's mother's mother's mother's mother's mother
+NoVPRWXWUZE--130
+  ref: for a coin to a hotel for their cat
+  hyp: the king told him to go to the shop
+NoVPRWXWUZE--132
+  ref: then one day there was a storm
+  hyp: one day there were a few days ago
+NoVPRWXWUZE--133
+  ref: the king's garden was littered with branches and leaves
+  hyp: the kings lived in the forest
+NoVPRWXWUZE--135
+  ref: and the gardener was at a loss as to how to clear the mess
+  hyp: the farmer said he couldn't be able to do it
+NoVPRWXWUZE--136
+  ref: the young man offered to clean the garden if he could keep the wood and leaves
+  hyp: the barber asked the king to go to the barrels
+NoVPRWXWUZE--138
+  ref: the gardner agreed at once
+  hyp: what was the farmer's friend
+NoVPRWXWUZE--139
+  ref: the young man rounded up all the children who were playing
+  hyp: the king told him to go to the shop
+NoVPRWXWUZE--140
+  ref: with an offer of sweets for every stick and leave that they could collect
+  hyp: he said i can't be able to go to the forest
+NoVPRWXWUZE--141
+  ref: in no time every scrap had been neatly piled near the entrance
+  hyp: there are two columns in table 1.1
+NoVPRWXWUZE--142
+  ref: just then the king's spotter was on the lookout for fuel with which to bake his spots so he took the whole lot
+  hyp: he met the king's wife and asked him to go to the court
+NoVPRWXWUZE--143
+  ref: and paid the young man for it
+  hyp: you have to do it
+NoVPRWXWUZE--144
+  ref: our young man now thought of another plan
+  hyp: do you think he was a part of his life
+NoVPRWXWUZE--145
+  ref: he carried a jar full of water to the city gate and offered water
+  hyp: he went to the river and went to the river
+NoVPRWXWUZE--146
+  ref: to 500 grass cutters
+  hyp: architect
+NoVPRWXWUZE--147
+  ref: they were pleased
+  hyp: and distributed food to 50 people
+NoVPRWXWUZE--148
+  ref: and said you have done us a good turn
+  hyp: he was very happy to see the barber
+NoVPRWXWUZE--149
+  ref: tell us what can we do for you
+  hyp: he was able to help him solve the problem
+NoVPRWXWUZE--150
+  ref: you replied
+  hyp: he wanted to talk to his friends
+NoVPRWXWUZE--151
+  ref: i'll let you know when i need your help
+  hyp: and to go to the banks
+NoVPRWXWUZE--152
+  ref: he then made friends with the trader
+  hyp: i can't be able to see what you want to do
+NoVPRWXWUZE--154
+  ref: one day the trader told him
+  hyp: one day he was a man
+NoVPRWXWUZE--155
+  ref: tomorrow a horse dealer is coming to town with 500 horses
+  hyp: he said that he will not be able to pay the fine of rs 5 lakh
+NoVPRWXWUZE--157
+  ref: hearing this our young man went back to the grass cutters he said
+  hyp: he said i can't be able to go to the shop
+NoVPRWXWUZE--158
+  ref: please give me a bundle of grass each
+  hyp: we have a picture of a ship
+NoVPRWXWUZE--159
+  ref: and don't sell your grass till mine is sold they agreed
+  hyp: i can't be a part of my music and i will never be able to do it
+NoVPRWXWUZE--160
+  ref: and gave him 500 bundles of grass
+  hyp: he came to know that he was not able to find out about his life
+NoVPRWXWUZE--162
+  ref: when the horse dealer could not buy grass anywhere else he purchased the young man's grass
+  hyp: he said that he had no idea about the situation in the past few days
+NoVPRWXWUZE--163
+  ref: for a thousand coins
+  hyp: we have a picture of a girl on the right side of the page we have a picture of a girl
+NoVPRWXWUZE--164
+  ref: list the occupations of the persons mentioned in the story
+  hyp: the story of the story is shown in the story
+NoVPRWXWUZE--165
+  ref: for each one try and decide whether
+  hyp: abhijar was also a part of the ganga
+NoVPRWXWUZE--166
+  ref: they would have lived a only in the city b
+  hyp: arabic bhakti is the only ones
+NoVPRWXWUZE--167
+  ref: only in villages c
+  hyp: do you think it is not easy for you to know
+NoVPRWXWUZE--168
+  ref: in both cities and villages
+  hyp: there are some kinds of plants and animals that live in the mountains
+NoVPRWXWUZE--169
+  ref: why do you think the horse dealer was coming to the city do you think
+  hyp: what do you think about the buddha
+NoVPRWXWUZE--170
+  ref: women could have taken up the occupations mentioned in the story
+  hyp: there are some of these things that are written in the world
+NoVPRWXWUZE--172
+  ref: give reasons for your answer
+  hyp: what is the reason for the answer
+NoVPRWXWUZE--173
+  ref: we can use other kinds of evidence to find out about life in some of these early cities
+  hyp: what are the ways to find out about the lives of the monuments
+NoVPRWXWUZE--174
+  ref: sculptors carved scenes depicting people's lives in towns and villages
+  hyp: there were many people who lived in the forest
+NoVPRWXWUZE--175
+  ref: as well as in the forest many of these sculptors
+  hyp: there were many people who lived in the southern regions
+NoVPRWXWUZE--176
+  ref: were used to decorate railings
+  hyp: what are the words that are
+NoVPRWXWUZE--177
+  ref: pillars and gateways of buildings
+  hyp: do you think it is not possible for us to find out
+NoVPRWXWUZE--178
+  ref: that were visited by people
+  hyp: we have a picture of a boy
+NoVPRWXWUZE--179
+  ref: page number 83
+  hyp: page 83
+NoVPRWXWUZE--180
+  ref: on the top of this page
+  hyp: 3 here is a picture of a picture
+NoVPRWXWUZE--181
+  ref: the picture is shown this is a ringwell
+  hyp: here is a picture of a boy standing on the right side of the page
+NoVPRWXWUZE--182
+  ref: found in delhi
+  hyp: this is why they were not allowed to enter the country
+NoVPRWXWUZE--183
+  ref: in what ways do you think the system of drainage
+  hyp: we have a picture of the buddha
+NoVPRWXWUZE--184
+  ref: was different from that of the harappans because many of the system
+  hyp: what is the area of the map
+NoVPRWXWUZE--185
+  ref: that developed from about 2500 years ago were capitals of the mahenjodaro that you learnt about in chapter 5
+  hyp: about 2500 years ago
+NoVPRWXWUZE--187
+  ref: as we had seen some of these cities were surrounded by massive fortification walls
+  hyp: we have a picture of a house
+NoVPRWXWUZE--188
+  ref: in many cities archeologists have found rows of pots or ceramic rings arranged
+  hyp: how do you think
+NoVPRWXWUZE--189
+  ref: one on top of the other
+  hyp: there were several ways to find out how it could be used to be used to find out
+NoVPRWXWUZE--190
+  ref: these are known as ring wells
+  hyp: we have a picture of a plant
+NoVPRWXWUZE--191
+  ref: these seem to have been used as toilets in some cases and as drains and garbage dumps
+  hyp: in column 2 heading is shown in figure 1.1
+NoVPRWXWUZE--192
+  ref: these ring wells are usually found in individual houses
+  hyp: there are two columns that are given in column 1
+NoVPRWXWUZE--193
+  ref: we have hardly any remains of palaces markets
+  hyp: there were a lot of people who lived in the forest
+NoVPRWXWUZE--194
+  ref: or of homes of ordinary people
+  hyp: there are many things that are used in the house
+NoVPRWXWUZE--195
+  ref: perhaps some are yet to be discovered by archaeologists others
+  hyp: it is difficult for the government to make ends meet
+NoVPRWXWUZE--196
+  ref: made of wood mud brick and touch
+  hyp: in the northern sea
+NoVPRWXWUZE--197
+  ref: may not have survived on the right hand side of the speech
+  hyp: we have a picture of a defamation and a girl's hand
+NoVPRWXWUZE--198
+  ref: a picture is shown it's a sculpture
+  hyp: page 66
+NoVPRWXWUZE--199
+  ref: from sachi
+  hyp: this is why they were not allowed to enter the country
+NoVPRWXWUZE--200
+  ref: this is a sculpture from sachi a site with stupas in madhya pradesh showing the scene in a city
+  hyp: in the northern india
+NoVPRWXWUZE--202
+  ref: you will learn more about sanchi in chapter 11
+  hyp: do you think this is the first time
+NoVPRWXWUZE--203
+  ref: notice the way walls are shown
+  hyp: figgger 7.10
+NoVPRWXWUZE--204
+  ref: are the made of brick
+  hyp: what is the area of the ganga
+NoVPRWXWUZE--205
+  ref: wood or stone
+  hyp: and on the right side of the page we have a picture of a dog
+NoVPRWXWUZE--206
+  ref: now look at the railings are they made of wood
+  hyp: the graph is shown in the form of the grapes
+NoVPRWXWUZE--208
+  ref: describe the roofs of the buildings
+  hyp: bunches
+NoVPRWXWUZE--210
+  ref: another way of finding out about early cities is from the accounts of sailors and travellers who visited them
+  hyp: some of these were the most important reasons for the kings and the kings
+NoVPRWXWUZE--211
+  ref: one of the most detailed accounts that has been found was by an unknown greek sailor
+  hyp: he was very worried that he could not be able to meet him
+NoVPRWXWUZE--212
+  ref: he described all the poets he visited
+  hyp: figure 7.14 shows
+NoVPRWXWUZE--213
+  ref: find baruch on map 7 page
+  hyp: buddhism and buddhism
+NoVPRWXWUZE--214
+  ref: 105 and then read his description of the city
+  hyp: page 179
+soTXzil_LzI--0
+  ref: remember to subscribe
+  hyp: music
+soTXzil_LzI--1
+  ref: page 84
+  hyp: page 84
+soTXzil_LzI--2
+  ref: lesson 7
+  hyp: lesson 7
+soTXzil_LzI--3
+  ref: please
+  hyp: we can see a picture of a beaker and the other ones with the other side of the house
+soTXzil_LzI--4
+  ref: by premchand
+  hyp: let's read the story on the right side
+soTXzil_LzI--5
+  ref: before you read
+  hyp: netizens
+soTXzil_LzI--7
+  ref: has your best friend ever done something you thought was wrong what did you do then
+  hyp: what do you think would you like to do
+soTXzil_LzI--8
+  ref: did you keep quiet or did you tell your friend what you thought
+  hyp: do you want to do it
+soTXzil_LzI--9
+  ref: read this story about two friends who had to decide what was more important friendship and animity
+  hyp: now the next part of the story the story of the story of the story is shown in the story
+soTXzil_LzI--10
+  ref: or a sense of what is right and what is wrong part 1
+  hyp: what did the barber do you want to do
+soTXzil_LzI--11
+  ref: 1
+  hyp: we have a picture of a boy on the right side of the page we see the picture of the page
+soTXzil_LzI--12
+  ref: jumman shake and algu chaudhry were good friends
+  hyp: in the northern india there is a lot of water in the northern india
+soTXzil_LzI--13
+  ref: so strong was their bond of friendship that when either of them went away from the village the other looked after his family
+  hyp: look at the text on the right side of the page 88
+soTXzil_LzI--14
+  ref: both were greatly respected in the village
+  hyp: find out how many things are there
+soTXzil_LzI--15
+  ref: too
+  hyp: we have a picture of a plant
+soTXzil_LzI--16
+  ref: jumman had an old aunt who had some property
+  hyp: he is the tallest ones
+soTXzil_LzI--17
+  ref: this she transferred to him on the understanding that she would stay with him and he would look after her
+  hyp: the 77 year old girl was sleeping in the nightclusion of her life
+soTXzil_LzI--18
+  ref: the arrangement worked well for a couple of years
+  hyp: do you think
+soTXzil_LzI--19
+  ref: then the situation changed juman and his family were tired of the old relative
+  hyp: do you think this is not true or false
+soTXzil_LzI--20
+  ref: jumman became as indifferent to her as his wife
+  hyp: what is the wife's wife's wife's wife's wife's wife
+soTXzil_LzI--21
+  ref: who gratched even the little food that the old lady wanted every day
+  hyp: what's the farmer's wife's wife's wife's wife's wife's wife
+soTXzil_LzI--22
+  ref: she followed these insults along with the food
+  hyp: mohini
+soTXzil_LzI--23
+  ref: for a few months
+  hyp: the names of the plant
+soTXzil_LzI--24
+  ref: but patient has its limits
+  hyp: he was very happy to be happy
+soTXzil_LzI--26
+  ref: difficult words in the box
+  hyp: here are some words given below
+soTXzil_LzI--27
+  ref: became indifferent
+  hyp: fibers
+soTXzil_LzI--28
+  ref: means lost interest in or did not care for
+  hyp: we can't be able to do it
+soTXzil_LzI--29
+  ref: gratched give unwillingly
+  hyp: gulliver drew
+soTXzil_LzI--31
+  ref: felt angry or unhappy about giving
+  hyp: what do you want to do
+soTXzil_LzI--33
+  ref: swallowed these insults means tolerated them
+  hyp: do you notice that the water is used in water
+soTXzil_LzI--34
+  ref: page 85
+  hyp: page 85
+soTXzil_LzI--35
+  ref: 3 one day she spoke to jumman
+  hyp: water
+soTXzil_LzI--36
+  ref: my son
+  hyp: and on the right side you can see the sun
+soTXzil_LzI--37
+  ref: it is now obvious that i am not wanted in your house kindly give me a monthly allowance so that i can set up a separate kitchen
+  hyp: we have a picture of a boy and a girl tells us what she said
+soTXzil_LzI--38
+  ref: my wife knows best how to run the house the patient said jumman shamelessly
+  hyp: do you think the barber would not be able to see the sultan's face
+soTXzil_LzI--40
+  ref: this made his aunt very angry and she decided to take her case to the village panchayat for
+  hyp: there are four columns in the class 4
+soTXzil_LzI--41
+  ref: for many days the old lady was seen talking to the villagers explaining her case and seeking their support
+  hyp: this is the first time he has been advocacy for people
+soTXzil_LzI--43
+  ref: some sympathize with her others laughed at her and few others advised her to make it up with her nephew and his wife
+  hyp: do you think it's not true or false
+soTXzil_LzI--44
+  ref: at last she came to alguchodhary and spoke to him
+  hyp: i can't be able to go to the end of the day
+soTXzil_LzI--45
+  ref: you know chachi jumman is my best friend how can i go against him algu said
+  hyp: the next part of the story of the story of the story
+soTXzil_LzI--46
+  ref: but is it right my son
+  hyp: how can you think of how much water can you do it
+soTXzil_LzI--47
+  ref: to keep mum and not say what you consider just and fair pleaded the old lady
+  hyp: i can't see the old man
+soTXzil_LzI--48
+  ref: come to the panchayat and speak the truth she said
+  hyp: if you have to pay rs 55 lakh
+soTXzil_LzI--49
+  ref: algu didn't reply but her words kept ringing in his ears
+  hyp: i don't want to go to the shop
+soTXzil_LzI--51
+  ref: page 86
+  hyp: page 88
+soTXzil_LzI--52
+  ref: part 2
+  hyp: unit 2
+soTXzil_LzI--53
+  ref: 5
+  hyp: let's listen to 5
+soTXzil_LzI--54
+  ref: the panchayat was held the same evening under an old banyan tree
+  hyp: one day the night of the day the night of the day
+soTXzil_LzI--55
+  ref: jumman stood up and said
+  hyp: there are five people who are very excited to go to sleep in the mountains
+soTXzil_LzI--56
+  ref: the voice of the punch is the voice of god let my aunt nominate the head punch i will abide by her decision
+  hyp: the sultan told the king that he could not go to the barber's house
+soTXzil_LzI--57
+  ref: difficult words
+  hyp: the barber went to the forest and ran away from the sky
+soTXzil_LzI--58
+  ref: in the box in page 26 make it up
+  hyp: here is a picture of a square
+soTXzil_LzI--59
+  ref: means stop quarreling
+  hyp: kakkad
+soTXzil_LzI--61
+  ref: or come to an agreement with
+  hyp: let's talk
+soTXzil_LzI--62
+  ref: mum means quiet or silent
+  hyp: millime
+soTXzil_LzI--64
+  ref: 20
+  hyp: page 87
+soTXzil_LzI--65
+  ref: 6
+  hyp: 6
+soTXzil_LzI--66
+  ref: the punch knows neither friend nor enemy
+  hyp: 7 she is 7 years old
+soTXzil_LzI--67
+  ref: what do you say to alguchodhary the old lady announced
+  hyp: if they are not allowed to leave the house they are not allowed to enter the house
+soTXzil_LzI--68
+  ref: you
+  hyp: what do you think is the barber's name
+soTXzil_LzI--69
+  ref: fine replied juman hiding his joy over his unexpected piece of luck
+  hyp: the sultan said i can't go to the barber
+soTXzil_LzI--70
+  ref: chachi you are aware of my friendship with jumman said algu
+  hyp: do you know the old man's mother is very happy to see him
+soTXzil_LzI--71
+  ref: i know that replied the aunt but i also know that you will not kill your conscience for the sake of friendship
+  hyp: do you think the old man was aware about the old man
+soTXzil_LzI--73
+  ref: god lives in the heart of the punch and his voice is the voice of god and the old lady explained her case
+  hyp: the farmer's wife said that he was not a part of the chinese army
+soTXzil_LzI--75
+  ref: jumman said algu you i are all friends
+  hyp: it's alike that you are going to be ashamed of the sun
+soTXzil_LzI--76
+  ref: your aunt is as dear to me as you
+  hyp: he was 77 years old and had to be a part of the ghost
+soTXzil_LzI--77
+  ref: now i am a punch you and your aunt are equal before me
+  hyp: do you think the old man is in the spacecraft
+soTXzil_LzI--78
+  ref: what have you to see in your defence
+  hyp: what did the child do you like to do
+soTXzil_LzI--79
+  ref: three years ago began jumman my aunt transferred her property to me
+  hyp: when the sultan heard about the sultan's death he said that he couldn't be able to do it
+soTXzil_LzI--80
+  ref: i promise to support her as long as she lived i have done all i could
+  hyp: the sultan's mother said that he couldn't be able to go to the shop
+soTXzil_LzI--82
+  ref: there have been a couple of quarrels between my wife and her
+  hyp: the king's wife's wife's wife's wife's wife
+soTXzil_LzI--83
+  ref: but i can't stop it
+  hyp: you can't be able to do it
+soTXzil_LzI--84
+  ref: now my aunt is claiming a monthly allowance from me
+  hyp: what did the old man do you want to tell him
+soTXzil_LzI--85
+  ref: this is not possible that's all i have to say 7
+  hyp: the first one is the first one
+soTXzil_LzI--86
+  ref: jumman was cross examined by algu and others
+  hyp: the sultan said that the sultan was adamant to go to the barber
+soTXzil_LzI--87
+  ref: then algu announced we have gone into the matter carefully in our opinion
+  hyp: he said that he would be able to hear the barrels of the caves in the forest
+soTXzil_LzI--88
+  ref: jumman must pay his aunt a monthly allowance or else the property goes back to her
+  hyp: how much will he be able to find out how much money will he go to the house
+soTXzil_LzI--89
+  ref: difficult words in the box in page 87
+  hyp: page 87 new words
+soTXzil_LzI--90
+  ref: nominate
+  hyp: mittune
+soTXzil_LzI--91
+  ref: means purpose or suggest someone's name for something abide by
+  hyp: do you think the names of the plant is shown in figure 3.1
+soTXzil_LzI--92
+  ref: accept page 88
+  hyp: figure 7.1 shows
+soTXzil_LzI--94
+  ref: eat
+  hyp: unit 8
+soTXzil_LzI--95
+  ref: now the two friends were seldom seen together
+  hyp: we have a picture of a friend's friend
+soTXzil_LzI--96
+  ref: the bond of friendship between them was broken
+  hyp: let's find out what they do
+soTXzil_LzI--97
+  ref: in fact jumman was algu's enemy and wanted his revenge
+  hyp: the sultan's mother's mother is administrativer
+soTXzil_LzI--98
+  ref: part 3 9
+  hyp: page 44
+soTXzil_LzI--99
+  ref: days passed and as ill luck would have it algu choudhuri found himself in a tight spot
+  hyp: one day the barrel is going to be ashamed of the barrel
+soTXzil_LzI--100
+  ref: what
+  hyp: there are many problems in the future
+soTXzil_LzI--101
+  ref: one of his fine pair of bullocks died and he sold the other two
+  hyp: he is 25 years old
+soTXzil_LzI--102
+  ref: sanju sahu
+  hyp: there is a picture of a man named shakuntala
+soTXzil_LzI--103
+  ref: a cart driver of the village
+  hyp: he said he was a very good singer
+soTXzil_LzI--104
+  ref: the understanding was that sahoo would pay the price of the bullock in a month's time
+  hyp: how many children do you think it is the same for the next day
+soTXzil_LzI--105
+  ref: it so happened that the bullock died within a month 10
+  hyp: how do you think the girl's mother's mother's mother's mother's mother's name is 10
+soTXzil_LzI--106
+  ref: several months after the bullock's death algu reminded sahoo of the money he hadn't yet paid
+  hyp: what do you think will you like to go to the shop
+soTXzil_LzI--107
+  ref: sahoo got very annoyed i can't pay you a penny for the wretched beast you sold me
+  hyp: the barber heard the sultan's head and asked him to go to the court
+soTXzil_LzI--108
+  ref: he brought us nothing but ruin
+  hyp: the king told him to go to the court
+soTXzil_LzI--109
+  ref: i have a bullock use it for a month and then return it to me
+  hyp: the king told him to go to the forest and go to the forest
+soTXzil_LzI--110
+  ref: no money for the dead bullock he said angrily 11
+  hyp: the king told the king to go to the court 1
+soTXzil_LzI--111
+  ref: algu decided to refer the case to the panchayat
+  hyp: i can't be able to go to the shop
+soTXzil_LzI--113
+  ref: for a second time in a few months preparations for holding the panchayat were made
+  hyp: in the last few days there were a lot of casualties in the day
+soTXzil_LzI--114
+  ref: and both the parties started meeting people seeking their support
+  hyp: i can't be able to find out what you want to do
+soTXzil_LzI--116
+  ref: difficult to words in the box
+  hyp: here is a picture of a kite
+soTXzil_LzI--117
+  ref: page 88
+  hyp: page 8
+soTXzil_LzI--118
+  ref: seldom
+  hyp: slept
+soTXzil_LzI--119
+  ref: means rarely
+  hyp: to find out how much money will be collected
+soTXzil_LzI--120
+  ref: dead spot
+  hyp: t e g i g i g i g
+soTXzil_LzI--121
+  ref: means difficult situation
+  hyp: do you think
+soTXzil_LzI--122
+  ref: page 89 page 89 12
+  hyp: page 90
+soTXzil_LzI--123
+  ref: the panchayat was held under the old banyan tree
+  hyp: theatres are expected to be a part of the country
+soTXzil_LzI--124
+  ref: algu stood up and said
+  hyp: the girl is very happy to see the video
+soTXzil_LzI--125
+  ref: the voice of the punch is the voice of god
+  hyp: how many indian rupees
+soTXzil_LzI--126
+  ref: let's know how to nominate the head punch i will abide by his decision 13
+  hyp: we have a picture of a boy and a boy who has a lot of experiences
+soTXzil_LzI--127
+  ref: saho saw his chance and proposed the name of jumman algu's heart sank
+  hyp: in the evening of the mountains in the mountains
+soTXzil_LzI--128
+  ref: and he turned pale but what could he do
+  hyp: i am very happy
+soTXzil_LzI--129
+  ref: 14 14
+  hyp: what do you want to do
+soTXzil_LzI--130
+  ref: the moment jumman became head punch
+  hyp: the mountains are green
+soTXzil_LzI--131
+  ref: he realized his responsibility as judge and the dignity of his office
+  hyp: he was very worried about the situation in india and had a lot of ideas
+soTXzil_LzI--132
+  ref: could he seated in that high place have his revenge now
+  hyp: if you are not able to do it
+soTXzil_LzI--133
+  ref: he thought and thought no
+  hyp: what do you think
+soTXzil_LzI--134
+  ref: he must not allow his personal feelings to come in the way of speaking the truth and doing justice
+  hyp: he was very worried about his wife's mentality and had no idea about his wife's life
+soTXzil_LzI--135
+  ref: page 90
+  hyp: page 90
+soTXzil_LzI--136
+  ref: 15
+  hyp: pepper
+soTXzil_LzI--137
+  ref: both algu and sahoo stated their cases
+  hyp: what is the reason for this
+soTXzil_LzI--139
+  ref: they were cross examined and the case was considered deeply
+  hyp: i'm going to go to the shop
+soTXzil_LzI--141
+  ref: then jumman stood up and announced it is our opinion that saho should pay algu the price of the bullock
+  hyp: he said that he would be able to be a part of his life
+soTXzil_LzI--142
+  ref: when saho bought the bullock it suffered from no disability or disease the death of the bullock was unfortunate but algu cannot be blamed for it
+  hyp: he said that he couldn't be able to go to the court
+soTXzil_LzI--143
+  ref: algu could not contain his feelings
+  hyp: this is a green color
+soTXzil_LzI--144
+  ref: he stood up and said loudly over and over again victory to the panchayat this is justice god lives in the voice of the panch
+  hyp: in english we have a picture of a indian flag on the top of the page
+soTXzil_LzI--145
+  ref: 16
+  hyp: green
+soTXzil_LzI--146
+  ref: soon after juman came to algo embraced him and said since the last panchayat i had become your enemy
+  hyp: if you have to be able to find out whether it is true or not
+soTXzil_LzI--147
+  ref: today i realised what it meant to be a punch a punch has no friend
+  hyp: in the next part of the country he was the first indian woman to be a part of the country
+soTXzil_LzI--148
+  ref: no enemy
+  hyp: and the other ones of the most important reasons
+soTXzil_LzI--149
+  ref: he knows only justice
+  hyp: there are many benefits
+soTXzil_LzI--150
+  ref: let no one deviate from the path of justice and truth for friendship or enmity
+  hyp: he said that he would not be able to hear the old man's voice
+soTXzil_LzI--151
+  ref: algu embraced his friend and wept
+  hyp: the old man and the lucky shop
+soTXzil_LzI--152
+  ref: and his years washed away all the dirt of misunderstanding between them
+  hyp: what do you think is it's true or false
+soTXzil_LzI--153
+  ref: page 921
+  hyp: page 91
+soTXzil_LzI--154
+  ref: working with the text
+  hyp: 8
+soTXzil_LzI--155
+  ref: a
+  hyp: we have a picture of a b c
+soTXzil_LzI--156
+  ref: match the sentences under
+  hyp: help the children read the following sentences
+soTXzil_LzI--157
+  ref: one with those under two
+  hyp: we have a picture of a plant that has been made in the middle of the plant
+soTXzil_LzI--158
+  ref: 1
+  hyp: look at the maps
+soTXzil_LzI--159
+  ref: jumman and algu were the best of friends jumman
+  hyp: there are two columns 1
+soTXzil_LzI--160
+  ref: jumman's aunt transferred her property to him
+  hyp: in the sky
+soTXzil_LzI--162
+  ref: three
+  hyp: we have a picture of a boy on the right side of the page we have a picture of a boy
+soTXzil_LzI--163
+  ref: the aunt decided to appeal to the panchayat the aunt decided to appeal to the panchayat the aunt decided to appeal to the panchayat
+  hyp: page 55
+soTXzil_LzI--164
+  ref: algo was unwilling to support the ant
+  hyp: do you think the boy is supporting her mother's mother's mother
+soTXzil_LzI--165
+  ref: 5
+  hyp: page 154
+soTXzil_LzI--166
+  ref: jumman was very happy to hear algu's name as head punch
+  hyp: the old man is very happy and enjoyed the barber
+soTXzil_LzI--167
+  ref: now under 2
+  hyp: do you find the opposites in the space provided below
+soTXzil_LzI--168
+  ref: to be matched with individual
+  hyp: we have a picture of a girl
+soTXzil_LzI--169
+  ref: he believed that his friends would never go against him do
+  hyp: he was very angry with the king 3
+soTXzil_LzI--170
+  ref: she wanted justice 3
+  hyp: what is the girl's mother's mother's name
+soTXzil_LzI--171
+  ref: in the absence of one the other took care of his family 4
+  hyp: he is a musician and has three
+soTXzil_LzI--172
+  ref: the condition was that he would be responsible for her welfare 5
+  hyp: what is the area of the square centimeters 4
+soTXzil_LzI--173
+  ref: the bond of friendship between him and jumman was very strong
+  hyp: the sultan's friend's friend's friend's friend's friend
+soTXzil_LzI--174
+  ref: b who says this to whom and why
+  hyp: b
+soTXzil_LzI--175
+  ref: 1 1
+  hyp: what is the colour of the circle
+soTXzil_LzI--176
+  ref: my wife knows best how to run the house true
+  hyp: activity 2
+soTXzil_LzI--177
+  ref: but it is right my son to keep mum and not say what you consider just and fair three
+  hyp: what do you think is your mother's name 1
+soTXzil_LzI--178
+  ref: what have you to say in your defense
+  hyp: do you think one is a girl's name
+soTXzil_LzI--179
+  ref: i can't pay you a penny for the wretched beast you sold me five
+  hyp: how much money will he get
+soTXzil_LzI--180
+  ref: victory to the panchayat this is justice see
+  hyp: in india there are four columns in the country
+soTXzil_LzI--181
+  ref: answer the following questions answer the following questions
+  hyp: figure 7.1
+soTXzil_LzI--182
+  ref: then the situation changed what is being referred to
+  hyp: how many times do you think
+soTXzil_LzI--183
+  ref: 2
+  hyp: here is a table given below
+soTXzil_LzI--185
+  ref: too
+  hyp: we have the picture of a boy on the right side of the page we have a picture of a boy
+soTXzil_LzI--186
+  ref: when jumman's aunt realised that she was not welcome in his house what arrangement did she suggest
+  hyp: what do you think is the difference between the age of 7
+soTXzil_LzI--187
+  ref: 3
+  hyp: we have a picture of a girl on the right side of the page we have a picture of a boy
+soTXzil_LzI--188
+  ref: page 92
+  hyp: page 93
+soTXzil_LzI--189
+  ref: 3
+  hyp: page 34
+soTXzil_LzI--190
+  ref: what was the villagers reaction when the aunt explained her case to them
+  hyp: what do you think is the opposite of the story
+soTXzil_LzI--191
+  ref: 4
+  hyp: we have a picture of a b c
+soTXzil_LzI--192
+  ref: forward
+  hyp: we have a picture of a boy
+soTXzil_LzI--193
+  ref: why was jumman happy over algu's nomination as head punch
+  hyp: what is the girl's name
+soTXzil_LzI--194
+  ref: 6 5
+  hyp: look at the following 1
+soTXzil_LzI--195
+  ref: god lives in the heart of the punch the aunt said what did she mean
+  hyp: what is the area of the indian rupees 55
+soTXzil_LzI--196
+  ref: 6
+  hyp: here are some words given in the box below
+soTXzil_LzI--197
+  ref: 6
+  hyp: we have the picture of a boy on the right side of the page we see a picture of a boy
+soTXzil_LzI--198
+  ref: what was the algu's verdict as head punch how did jumman take it 7
+  hyp: what is the colour of the color of the plant
+soTXzil_LzI--199
+  ref: 8
+  hyp: we have the picture of a boy on the right side of the page we see the picture of the page
+soTXzil_LzI--200
+  ref: 7 algu found himself in a tight spot
+  hyp: the girl is talking to her parents
+soTXzil_LzI--201
+  ref: what was his problem
+  hyp: what part of the page we have the picture of the girl
+soTXzil_LzI--202
+  ref: 9 8
+  hyp: page 98
+soTXzil_LzI--203
+  ref: why was algu upset over jumman's domination as head punch 12
+  hyp: in the third picture you can see the tally marks on the right side
+soTXzil_LzI--204
+  ref: 13 9
+  hyp: we have a picture of a boy on the right side of the page we see the picture of the page
+soTXzil_LzI--205
+  ref: what was jumman's verdict as head punch how did algo take it 14
+  hyp: what are the things that are you interested in the space provided for you
+soTXzil_LzI--206
+  ref: 15
+  hyp: page 145
+soTXzil_LzI--207
+  ref: 10 which up the following sums up the story best 1
+  hyp: we have a picture of a girl on the right side of the page
+soTXzil_LzI--208
+  ref: i also know that you will not kill your conscience for the sake of friendship 2
+  hyp: what do you think is the name of the following sentences 1
+soTXzil_LzI--209
+  ref: let no one deviate from the path of justice and truth for friendship or enmity three
+  hyp: activity 3
+soTXzil_LzI--210
+  ref: the voice of the punch is the voice of god
+  hyp: we have a picture of the indian army
+soTXzil_LzI--211
+  ref: give a reason for your choice
+  hyp: the third one is the third one is the third one is a picture of the third one is the third one
+soTXzil_LzI--212
+  ref: working with language
+  hyp: pot
+soTXzil_LzI--213
+  ref: e
+  hyp: how many times are there
+soTXzil_LzI--214
+  ref: replace the italicized portion of the each sentence here
+  hyp: figure 7.3b
+soTXzil_LzI--215
+  ref: with a suitable phrase from the box make necessary changes wherever required
+  hyp: there are some words that are given in the box
+soTXzil_LzI--216
+  ref: 1
+  hyp: write the names of the following shapes
+soTXzil_LzI--217
+  ref: the best way to avoid an unnecessary argument is to remain silent
+  hyp: there is a lot of argument between the two columns
+soTXzil_LzI--218
+  ref: 2
+  hyp: 2
+soTXzil_LzI--219
+  ref: unfortunately the train i was trying to catch was cancelled
+  hyp: let us find out what you do
+soTXzil_LzI--221
+  ref: page 93 page 93
+  hyp: page 93
+soTXzil_LzI--222
+  ref: he has been told not to take risks while driving a car through a crowded street 4
+  hyp: he said that there were a lot of things in the city 4
+soTXzil_LzI--223
+  ref: the patient needs to be properly taken care of 5
+  hyp: how many people can do 5
+soTXzil_LzI--224
+  ref: why don't the two of you end your quarrel by shaking hands
+  hyp: there is a lot of argument between the two
+soTXzil_LzI--226
+  ref: 6
+  hyp: we have a picture of a boy
+soTXzil_LzI--227
+  ref: i was in a difficult situation till my friends came to my rescue 7 ticking
+  hyp: do you notice that the activity is shown in figure 1.1
+soTXzil_LzI--228
+  ref: when i saw a pile of dirty dishes i felt very disappointed
+  hyp: the barrels of the mountains
+soTXzil_LzI--229
+  ref: 8
+  hyp: unit 8
+soTXzil_LzI--230
+  ref: i will examine the matter carefully before commenting on it
+  hyp: figure 7.3b
+soTXzil_LzI--232
+  ref: nein
+  hyp: page 91
+soTXzil_LzI--233
+  ref: they criticized him in the meeting but he accepted without protest all the criticism 10
+  hyp: the first one is the first one is the first one
+soTXzil_LzI--234
+  ref: it will free me from worry to know that i had done nothing wrong
+  hyp: what do you think is this
+soTXzil_LzI--235
+  ref: b
+  hyp: b
+soTXzil_LzI--236
+  ref: look at the falling phrases and their meanings use the phrases to fill in the blanks in the sentences given below
+  hyp: here are some words given in the box below
+soTXzil_LzI--237
+  ref: set up
+  hyp: do you think
+soTXzil_LzI--238
+  ref: set aside
+  hyp: how do you think
+soTXzil_LzI--239
+  ref: sit down sit out
+  hyp: figure 7.4 shows
+soTXzil_LzI--240
+  ref: set in
+  hyp: turmeric milk
+soTXzil_LzI--241
+  ref: these are to be matched with
+  hyp: let us look at the table
+soTXzil_LzI--242
+  ref: put in place or start save or keep for a particular purpose write or record start on a journey begin and seem likely to continue 1
+  hyp: figure 7.14
+soTXzil_LzI--243
+  ref: why don't you
+  hyp: what do you think is the colour of the barber
+soTXzil_LzI--244
+  ref: blank your ideas on paper
+  hyp: dash milliliters
+soTXzil_LzI--245
+  ref: 2
+  hyp: 2
+soTXzil_LzI--246
+  ref: a fund has been blank for the soldiers families three
+  hyp: the farmer's wife's friend's friend's friend's friend's friend
+soTXzil_LzI--247
+  ref: we should blank a little money every month 4
+  hyp: we have the picture of a boy on the right side of the page we see the picture of the page
+soTXzil_LzI--248
+  ref: you should buy some woolens before winter blank 5 they
+  hyp: we have a picture of a boy on the right side of the page 5
+soTXzil_LzI--249
+  ref: blank on the last stage of their journey
+  hyp: we have a picture of a girl
+soTXzil_LzI--250
+  ref: page 94
+  hyp: page 94
+soTXzil_LzI--251
+  ref: speaking and writing a
+  hyp: activity 1
+soTXzil_LzI--252
+  ref: look at the following picture
+  hyp: here is a picture of a boy standing on the right side
+soTXzil_LzI--253
+  ref: when asks a question the other answers it
+  hyp: we have a picture of a plant
+soTXzil_LzI--254
+  ref: then the answer is noted in a form as shown here
+  hyp: we have a picture of a boy on the right side of the page
+soTXzil_LzI--255
+  ref: girl 1 do you like to meet people
+  hyp: what are the things that do you want to do
+soTXzil_LzI--256
+  ref: girl 2
+  hyp: but he doesn't answer
+soTXzil_LzI--257
+  ref: yes i do but not always i do have some close friends though
+  hyp: i can't be able to do it
+soTXzil_LzI--258
+  ref: go 3
+  hyp: let us look at some of the different kinds of plants
+soTXzil_LzI--259
+  ref: kindly write it in the form
+  hyp: we have a picture of a boy on the right side of the page we see the picture of the page
+soTXzil_LzI--260
+  ref: questions 1
+  hyp: question number one
+soTXzil_LzI--261
+  ref: do you like to meet people 2
+  hyp: what do you want to do 2
+soTXzil_LzI--262
+  ref: do you like the area you live in
+  hyp: what is the area of the plant
+soTXzil_LzI--263
+  ref: yes or no
+  hyp: and on the right side we have a picture of a boy
+soTXzil_LzI--264
+  ref: yes i do but not always
+  hyp: we have a picture of a plant
+soTXzil_LzI--265
+  ref: no i don't
+  hyp: figure 1.1
+soTXzil_LzI--266
+  ref: additional response
+  hyp: there is a picture of a beaker
+soTXzil_LzI--267
+  ref: i do have some close friends though
+  hyp: we have a lot of experiences
+soTXzil_LzI--268
+  ref: but i have no choice
+  hyp: let's read
+soTXzil_LzI--269
+  ref: b work in small groups
+  hyp: figure 7.3b
+soTXzil_LzI--270
+  ref: ask your partner the questions given here if possible ask him or her a reason for saying yes or no then take yes or no whichever is proper one
+  hyp: we have a picture of a boy on the right side of the page we see the picture of the page
+soTXzil_LzI--271
+  ref: do you have a separate room for sleep and study
+  hyp: what is the area of the plant
+soTXzil_LzI--272
+  ref: 2
+  hyp: what is the area of the page number 2
+soTXzil_LzI--273
+  ref: would you prefer to live in a joint family
+  hyp: do you think your family is in your family
+soTXzil_LzI--274
+  ref: 3
+  hyp: we have a picture of a boy who is standing on the right side of the page 34
+soTXzil_LzI--275
+  ref: do you get on with people
+  hyp: what do you think
+soTXzil_LzI--276
+  ref: 4
+  hyp: page 144
+soTXzil_LzI--277
+  ref: do you like the area you live in
+  hyp: we have a picture of a beak
+soTXzil_LzI--278
+  ref: page 95
+  hyp: page 95
+soTXzil_LzI--279
+  ref: 5
+  hyp: dash centimeters
+soTXzil_LzI--280
+  ref: do you find the place overcrowded 6
+  hyp: page 144
+soTXzil_LzI--281
+  ref: do you use public transport
+  hyp: i am a part of the story
+soTXzil_LzI--283
+  ref: 7
+  hyp: page 171
+soTXzil_LzI--284
+  ref: would you like a vehicle of our own
+  hyp: how did she do you think it is easy to find out
+soTXzil_LzI--285
+  ref: 8 do you like reading
+  hyp: do you like to do you like
+soTXzil_LzI--286
+  ref: 9
+  hyp: do you like to do it
+soTXzil_LzI--287
+  ref: would you like to be a teacher doctor engineer or architect
+  hyp: what do you think is the most important thing
+soTXzil_LzI--289
+  ref: the answer has to be given in yes or no c
+  hyp: we have a picture of a boy standing on the right side of the page below this we have a picture of a boy
+soTXzil_LzI--290
+  ref: now that you have completed the project write a brief report stating what you did how you did it and the conclusion
+  hyp: we have a picture of a boy and a girl's friend
+soTXzil_LzI--291
+  ref: dictation
+  hyp: we have a picture of a boy on the right side of the page
+soTXzil_LzI--292
+  ref: your teacher will speak the words here right against each word of opposite meaning
+  hyp: we have a picture of a boy
+soTXzil_LzI--294
+  ref: right against each word of opposite meaning for example liquid
+  hyp: we have a picture of a boy on the right side of the page
+soTXzil_LzI--295
+  ref: solid
+  hyp: turnip
+soTXzil_LzI--296
+  ref: hard soft
+  hyp: activity 3
+soTXzil_LzI--297
+  ref: 1
+  hyp: b
+soTXzil_LzI--298
+  ref: old
+  hyp: what is this
+soTXzil_LzI--299
+  ref: 2 wet
+  hyp: 2 pot
+soTXzil_LzI--300
+  ref: 3 open
+  hyp: page 180
+soTXzil_LzI--301
+  ref: 4 blunt
+  hyp: 3 read the following sentences
+soTXzil_LzI--302
+  ref: 5 forget
+  hyp: question number five
+soTXzil_LzI--303
+  ref: you have to write the opposite meaning of these words
+  hyp: write the following sentences in the space provided below
+soTXzil_LzI--304
+  ref: get involved in ayurveda in the research
+  hyp: music
+5uxqKvxw-FQ--0
+  ref: ekkles
+  hyp: music
+5uxqKvxw-FQ--236
+  ref: what do you think
+  hyp: what do you think
+s8BUs77tQZ4--1
+  ref: page number 103
+  hyp: page 103
+s8BUs77tQZ4--2
+  ref: chapter number 10
+  hyp: 1000 years ago
+s8BUs77tQZ4--3
+  ref: title new empires
+  hyp: we have seen a picture of a boy
+s8BUs77tQZ4--4
+  ref: and kingdoms
+  hyp: the king's courtiers became the king of the king
+s8BUs77tQZ4--5
+  ref: arvind plays a king
+  hyp: archaeologists
+s8BUs77tQZ4--6
+  ref: arvind had been chosen to act as a king in the school play
+  hyp: he went to school for a long time
+s8BUs77tQZ4--8
+  ref: he had expected to march solemnly
+  hyp: i am going to tell you
+s8BUs77tQZ4--9
+  ref: in splendid robes
+  hyp: i can't be able to do it
+s8BUs77tQZ4--10
+  ref: to twirl his moustaches and wield
+  hyp: i am a big bunny
+s8BUs77tQZ4--11
+  ref: the silver paper wrapped sword with gusto
+  hyp: a picture of a bear and a girl is seen wearing a turmeric milk
+s8BUs77tQZ4--12
+  ref: imagine his surprise when he was told
+  hyp: what do you think is it
+s8BUs77tQZ4--13
+  ref: that he would also have to sit and play
+  hyp: i don't want to do it
+s8BUs77tQZ4--14
+  ref: a veena
+  hyp: i am very happy
+s8BUs77tQZ4--15
+  ref: and recite poetry
+  hyp: he was very happy
+s8BUs77tQZ4--16
+  ref: a musician king who was that
+  hyp: the king's wife was very strictly in the court
+s8BUs77tQZ4--17
+  ref: he wondered
+  hyp: what do you want to do
+s8BUs77tQZ4--18
+  ref: prashastis and what they tell us
+  hyp: uttar pradesh's padma shri said that
+s8BUs77tQZ4--19
+  ref: arvind was supposed to be acting as samudragupta a famous ruler
+  hyp: alia bhatttttttttt was very well known as gagandeep singh
+s8BUs77tQZ4--20
+  ref: of a dynasty known as the guptas
+  hyp: and spread all over the world
+s8BUs77tQZ4--21
+  ref: we know about samudrgupta from a long inscription inscribed on the ashokan pillar at allahabad
+  hyp: the southern ruled in the northern india
+s8BUs77tQZ4--22
+  ref: it was composed as a kavya by harishena
+  hyp: archaeologists and architects
+s8BUs77tQZ4--23
+  ref: who was a poet and a minister at the court of samudragupta
+  hyp: and the chief ministers who lived in the southern rulers
+s8BUs77tQZ4--24
+  ref: this inscription is of a special kind known as
+  hyp: the sultan was very angry
+s8BUs77tQZ4--25
+  ref: prashasti
+  hyp: the padma shri and sonu sood were distributed food to the deaf
+s8BUs77tQZ4--26
+  ref: a sanskrit word meaning
+  hyp: what do you think
+s8BUs77tQZ4--27
+  ref: in praise of
+  hyp: bunches
+s8BUs77tQZ4--28
+  ref: while prashastis were composed for some of the rulers
+  hyp: page 99
+s8BUs77tQZ4--29
+  ref: you read about in chapter 9 such as gautamiputra
+  hyp: ajatastrapati shivaji mahajanpada
+s8BUs77tQZ4--30
+  ref: shree satakarni
+  hyp: we have a picture of romani and ashti
+s8BUs77tQZ4--31
+  ref: they became far more important from the time
+  hyp: the central government and the central government
+s8BUs77tQZ4--32
+  ref: of the guptas
+  hyp: it is very important to make sure you are very important
+s8BUs77tQZ4--33
+  ref: samudragupta's prashasti
+  hyp: bhakti was a famous king
+s8BUs77tQZ4--34
+  ref: let us see what samudragupta prashasti tells us
+  hyp: what were the kings who lived in the southern rulers
+s8BUs77tQZ4--35
+  ref: the poet praised the king in glowing terms as a warrior as a king
+  hyp: the king was very afraid of the king
+s8BUs77tQZ4--36
+  ref: who won victories in battle
+  hyp: they were very successful
+s8BUs77tQZ4--37
+  ref: who was learned and best of poets
+  hyp: he was a famous southern ruler
+s8BUs77tQZ4--38
+  ref: he is also described as equal to the gods
+  hyp: he met his friends and called him for a long time he was very happy to meet him
+s8BUs77tQZ4--39
+  ref: the prashasti was composed in very long sentences
+  hyp: here is a table given below the picture of the table below this
+s8BUs77tQZ4--40
+  ref: here is part of one such sentence
+  hyp: to the right side of the page
+s8BUs77tQZ4--41
+  ref: page number 104
+  hyp: page 104
+s8BUs77tQZ4--42
+  ref: samudragupta
+  hyp: the sanghashasha
+s8BUs77tQZ4--43
+  ref: the warrior
+  hyp: he was a close friend of his friends
+s8BUs77tQZ4--44
+  ref: whose body was most charming being covered with plenty of beauty of the marks of hundreds of scars caused by battle axes arrows
+  hyp: the king's wife was very happy to see the king's wife's face
+s8BUs77tQZ4--45
+  ref: spikes speares barbed darts
+  hyp: we have a picture of the punjabi punjabi punjabi punjabi punjabi punjabi punjab
+s8BUs77tQZ4--46
+  ref: swords iron clubs
+  hyp: he went to the bedroom and asked him to go to the shop
+s8BUs77tQZ4--47
+  ref: javelins barbed arrows
+  hyp: do you think it is not possible to be used to find out what you do
+s8BUs77tQZ4--48
+  ref: long arrows and many other weapons
+  hyp: we have a lot of things
+s8BUs77tQZ4--49
+  ref: what does this description tell you about the king
+  hyp: if you have to be able to do it
+s8BUs77tQZ4--50
+  ref: if you look at map 7 page number 105 you will notice an area shaded in green
+  hyp: page 105
+s8BUs77tQZ4--51
+  ref: you will also find a series of red dots along the east coast and you will find areas marked in purple and blue as well
+  hyp: in the northeast asia
+s8BUs77tQZ4--53
+  ref: this map is based on the information provided in the prashasti
+  hyp: what do you think about the buddha ordinary
+s8BUs77tQZ4--54
+  ref: harishena
+  hyp: rajya sabha said that
+s8BUs77tQZ4--55
+  ref: describes four different kinds of rulers and tells us
+  hyp: assemblies
+s8BUs77tQZ4--56
+  ref: about samudragupta's policies towards them
+  hyp: help the children trace the letters
+s8BUs77tQZ4--57
+  ref: number 1 the rulers of aryavarta
+  hyp: one of the most important rulers of the rajas
+s8BUs77tQZ4--58
+  ref: the area shaded in green on the map here there were 9 rulers
+  hyp: in asia there are many people who are not allowed to go on strike
+s8BUs77tQZ4--59
+  ref: who were uprooted and their kingdoms were made a part of samudragupta's empire
+  hyp: he met the court and asked him to take him to court
+s8BUs77tQZ4--60
+  ref: 2
+  hyp: the king's courtiers became the capital of the rajapatnam
+s8BUs77tQZ4--61
+  ref: the rulers of dakshinapatha
+  hyp: dilip kumar
+s8BUs77tQZ4--62
+  ref: here there were 12 rulers
+  hyp: there were 122 members of the indian army
+s8BUs77tQZ4--63
+  ref: some of whose capitals are marked with red dots on the map
+  hyp: in the north of north india
+s8BUs77tQZ4--65
+  ref: they surrendered to samudraupta after being defeated
+  hyp: the vajjit was 20 years old
+s8BUs77tQZ4--66
+  ref: and he then allowed them to rule again number three
+  hyp: why did the king's courtiers do you think 3
+s8BUs77tQZ4--67
+  ref: the inner circle of neighboring states including
+  hyp: the ganga is a famous southern rulers
+s8BUs77tQZ4--68
+  ref: assam coastal bengal
+  hyp: administrative statement
+s8BUs77tQZ4--69
+  ref: nepal and a number of gana sanghas
+  hyp: you may think he would be able to find out about it
+s8BUs77tQZ4--70
+  ref: remember chapter 5
+  hyp: there are five columns
+s8BUs77tQZ4--71
+  ref: in the northwest marked in purple on the map
+  hyp: which was called the ganga
+s8BUs77tQZ4--72
+  ref: they brought tribute followed his orders and attended his court
+  hyp: in south asia and south asia
+s8BUs77tQZ4--73
+  ref: number four the
+  hyp: he was also a group of 41 years old and a half of his friends
+s8BUs77tQZ4--74
+  ref: rulers of the outlying areas marked in blue on the map perhaps
+  hyp: the indian officials are not allowed to participate in the test matches
+s8BUs77tQZ4--75
+  ref: the descendants of the kushanas and shakas
+  hyp: kaushik is the capital of khali
+s8BUs77tQZ4--76
+  ref: and the ruler of sri lanka
+  hyp: who was not a part of the buddha
+s8BUs77tQZ4--77
+  ref: who submitted to him and offered daughters in marriage
+  hyp: we have a picture of a girl and a girl is talking to her parents
+s8BUs77tQZ4--78
+  ref: on this page two pictures are shown
+  hyp: we have a picture of a boy on the right side of the page
+s8BUs77tQZ4--79
+  ref: there are coins in these pictures
+  hyp: what do you think is the area of the buddha
+s8BUs77tQZ4--80
+  ref: they show the king who played the veena
+  hyp: one of the most important rulers
+s8BUs77tQZ4--81
+  ref: some other qualities of samudragupta are shown on coins such as this one
+  hyp: he was also the most important rulers of the buddha
+s8BUs77tQZ4--82
+  ref: where he is shown playing the veena
+  hyp: i am very happy
+s8BUs77tQZ4--83
+  ref: page number 105
+  hyp: page 105
+s8BUs77tQZ4--84
+  ref: find prayaga
+  hyp: earlier abhijeet was abhijar
+s8BUs77tQZ4--85
+  ref: the old name for allahabad
+  hyp: in madhya pradesh there is a picture of the magnificient
+s8BUs77tQZ4--86
+  ref: ujjain and patliputra
+  hyp: this is why they were not allowed to entertainment
+s8BUs77tQZ4--87
+  ref: on the map
+  hyp: do you think
+s8BUs77tQZ4--88
+  ref: these were important centers of the gupta rulers
+  hyp: the gambhir's family
+s8BUs77tQZ4--89
+  ref: what was the difference between the way in which samudragupta
+  hyp: when he heard about the landslides of the buddha
+s8BUs77tQZ4--90
+  ref: treated the rulers of aryavarta and dakshinpatha
+  hyp: ravindra's name is rajapaksa
+s8BUs77tQZ4--92
+  ref: can you suggest any reasons for this difference
+  hyp: to solve the problem of the problem
+s8BUs77tQZ4--93
+  ref: on this page map number 7
+  hyp: page number 77
+s8BUs77tQZ4--94
+  ref: showing important cities and kingdoms is displayed
+  hyp: and the rulers of the ganga
+s8BUs77tQZ4--95
+  ref: the main cities are
+  hyp: one has been done for you
+s8BUs77tQZ4--96
+  ref: khanesar
+  hyp: this is why they were not allowed to entertainment
+s8BUs77tQZ4--97
+  ref: mathure kannauj
+  hyp: there are many people who are not able to use the kandis
+s8BUs77tQZ4--99
+  ref: prayaga
+  hyp: what do you think about
+s8BUs77tQZ4--100
+  ref: patliputra
+  hyp: panchayats
+s8BUs77tQZ4--101
+  ref: nalanda ujjain
+  hyp: ashish kumar said that
+s8BUs77tQZ4--103
+  ref: vallabhi
+  hyp: vajpadas
+s8BUs77tQZ4--104
+  ref: bharuch
+  hyp: buddhism
+s8BUs77tQZ4--105
+  ref: satavahana
+  hyp: vajji
+s8BUs77tQZ4--106
+  ref: ajanta
+  hyp: jayashree
+s8BUs77tQZ4--107
+  ref: amaravati
+  hyp: he was ashamed by his friends and his friends
+s8BUs77tQZ4--108
+  ref: ahul
+  hyp: this is why they were not able to do it
+s8BUs77tQZ4--109
+  ref: chalukya
+  hyp: ahmednagar
+s8BUs77tQZ4--110
+  ref: pallav
+  hyp: vajpada
+s8BUs77tQZ4--111
+  ref: kanchipuram
+  hyp: kamakara
+s8BUs77tQZ4--112
+  ref: mahabali puram
+  hyp: bhakti's name is bhakti
+s8BUs77tQZ4--113
+  ref: arikamidu
+  hyp: this is why they were not allowed to enter the country
+s8BUs77tQZ4--114
+  ref: puhar
+  hyp: do you think he was a part of his friends in france
+s8BUs77tQZ4--115
+  ref: page number 106
+  hyp: page 106 new words
+s8BUs77tQZ4--116
+  ref: genealogies
+  hyp: there were many families
+s8BUs77tQZ4--117
+  ref: most prashastis also mention the ancestors of the ruler
+  hyp: and family members of the rajas of the rajas
+s8BUs77tQZ4--118
+  ref: this one mentions samudrgupta's great grandfather
+  hyp: here is a picture of a square
+s8BUs77tQZ4--120
+  ref: grandfather father
+  hyp: he was the first woman
+s8BUs77tQZ4--121
+  ref: and mother his mother
+  hyp: her mother said that
+s8BUs77tQZ4--122
+  ref: kumara devi
+  hyp: kakkad
+s8BUs77tQZ4--123
+  ref: belonged to the lichchhavi gana while his father chandragupta
+  hyp: the man's name is vijay rupani said that
+s8BUs77tQZ4--125
+  ref: was the first ruler of the gupta dynasty to adopt the grand title of maharaj dhiraj a title that samudragupta
+  hyp: this is the first time that the rulers of kings
+s8BUs77tQZ4--126
+  ref: also used
+  hyp: this is the first time that they are not allowed to enter the country
+s8BUs77tQZ4--127
+  ref: his great grandfather and grandfather are mentioned simply as maharajas
+  hyp: their names are nasa
+s8BUs77tQZ4--128
+  ref: it seems as if the family
+  hyp: family members of the family
+s8BUs77tQZ4--129
+  ref: gradually rose to importance
+  hyp: octagon
+s8BUs77tQZ4--130
+  ref: arrange these titles in order of importance
+  hyp: this is the important reason for this
+s8BUs77tQZ4--131
+  ref: raja
+  hyp: rajapaksa
+s8BUs77tQZ4--132
+  ref: maharaj adhiraja
+  hyp: manjunath singh and his wife
+s8BUs77tQZ4--133
+  ref: maharaja samudra gupta entaan
+  hyp: magadha
+s8BUs77tQZ4--134
+  ref: figures in the genealogies lists of ancestors of later rulers of the dynasty
+  hyp: when the family came to the court
+s8BUs77tQZ4--135
+  ref: such as his son
+  hyp: the ruler bear's son was born
+s8BUs77tQZ4--136
+  ref: chandragupta ii we know about him
+  hyp: the king's courtiers and the king
+s8BUs77tQZ4--137
+  ref: from inscriptions and coins
+  hyp: and buddhism
+s8BUs77tQZ4--138
+  ref: he led an expedition to western india
+  hyp: he was a part of the court
+s8BUs77tQZ4--139
+  ref: where he overcame the last of the shakas
+  hyp: the south india and west asia
+s8BUs77tQZ4--140
+  ref: according to later belief his quote was full of learned people
+  hyp: the gagandeep singh was very happy to meet him
+s8BUs77tQZ4--141
+  ref: about some of them whom you will read in chapter 11 harshvardhan
+  hyp: he decided to be a part of the king's wife
+s8BUs77tQZ4--142
+  ref: and the harsh charit
+  hyp: rashtrapati shivaji mahajanpadas
+s8BUs77tQZ4--143
+  ref: while we can learn about the gupta rulers from their inscriptions and coins
+  hyp: the world's oldest family came to power
+s8BUs77tQZ4--144
+  ref: we can find out about some kings from biographies harshvardan
+  hyp: the king was adamant and the king was adamant
+s8BUs77tQZ4--145
+  ref: who ruled nearly 1 400 years ago was one such ruler
+  hyp: who lived in the sanghastrapati shivaji mahajanpada
+s8BUs77tQZ4--146
+  ref: is court poet
+  hyp: some of the most important rulers who lived in the southern rulers
+s8BUs77tQZ4--147
+  ref: bhan bhatt wrote his biography
+  hyp: we have seen a picture of the buddha
+s8BUs77tQZ4--148
+  ref: the harsh charit
+  hyp: in the letter the brooklinnn
+s8BUs77tQZ4--149
+  ref: in sanskrit this gives us
+  hyp: the story of the story is shown in the story
+s8BUs77tQZ4--150
+  ref: the genealogy of harsh and ends with becoming king xuan zang
+  hyp: the king's courtiers and the king
+s8BUs77tQZ4--151
+  ref: about whom you read in chapter 9
+  hyp: what is the area of the mahajanpada
+s8BUs77tQZ4--152
+  ref: also spent a lot of time at hersha's court
+  hyp: do you think
+s8BUs77tQZ4--153
+  ref: and left a detailed account of what he saw
+  hyp: read the poem aloud with the text
+s8BUs77tQZ4--154
+  ref: vikram samvat
+  hyp: 272 years ago
+s8BUs77tQZ4--155
+  ref: the era beginning in the 58 bce
+  hyp: when the ganas became the capital of the ganga
+s8BUs77tQZ4--156
+  ref: is traditionally associated with gupta king chandragupta ii who had founded it as a mark of victory over the shakas and assumed the title of vikramaditya page no
+  hyp: there were five columns that were made by the vajjis
+s8BUs77tQZ4--157
+  ref: 107 harsh
+  hyp: 700 years ago
+s8BUs77tQZ4--158
+  ref: was not the eldest son of his father
+  hyp: the rajas of the rajapadas
+s8BUs77tQZ4--159
+  ref: but became king of thanesar
+  hyp: magadha
+s8BUs77tQZ4--160
+  ref: after both his father and elder brother died
+  hyp: his friends and friends had no idea about their deaths
+s8BUs77tQZ4--161
+  ref: his brother in law was the ruler of kannauj
+  hyp: you may think it is not possible to see the map of the map 7
+s8BUs77tQZ4--162
+  ref: see map number 7
+  hyp: kim jong universe is the capital of jem
+s8BUs77tQZ4--163
+  ref: and he was killed by the ruler of bengal
+  hyp: his wife went to the court
+s8BUs77tQZ4--165
+  ref: harsh took over the kingdom of kannauj and then led an army against the ruler of bengal
+  hyp: there are many girls who are not allowed to participate in the caves
+s8BUs77tQZ4--166
+  ref: although he was successful in the east and conquered magadha
+  hyp: one of the two men and women
+s8BUs77tQZ4--167
+  ref: and probably bengal also
+  hyp: he was the capital of the northern india
+s8BUs77tQZ4--168
+  ref: he was not as successful elsewhere
+  hyp: bhakti
+s8BUs77tQZ4--170
+  ref: he tried to cross the narmada to march into the deccan
+  hyp: the colonel was given by the certified man
+s8BUs77tQZ4--171
+  ref: but was stopped by a ruler
+  hyp: arabica
+s8BUs77tQZ4--172
+  ref: belonging to the chalukya dynasty
+  hyp: k
+s8BUs77tQZ4--173
+  ref: publication 2
+  hyp: the mahajanpadas were known as the mahajanpada
+s8BUs77tQZ4--174
+  ref: look at political map of india and list the present day states
+  hyp: there were several ways to find out about the buddha
+s8BUs77tQZ4--175
+  ref: which harshvardhan passed through when he went a to bengal
+  hyp: and bhakti
+s8BUs77tQZ4--176
+  ref: and b upto the narmada
+  hyp: what is the reason for this
+s8BUs77tQZ4--178
+  ref: the pallavas
+  hyp: buddhism
+s8BUs77tQZ4--179
+  ref: chalukyas
+  hyp: buddhism
+s8BUs77tQZ4--180
+  ref: and pulakeshins
+  hyp: do you think it is not true or false
+s8BUs77tQZ4--181
+  ref: prashasti the pallavas and chalukyas
+  hyp: we have the right side of the page below this we have a picture of a square grid
+s8BUs77tQZ4--182
+  ref: were the most important ruling dynasties in south india during this period
+  hyp: these were known as the ganga
+s8BUs77tQZ4--183
+  ref: the kingdom of the pallavas spread from the region around their capital kanchipuram
+  hyp: kamakara is the capital of the ganga
+s8BUs77tQZ4--184
+  ref: to the kaveri delta
+  hyp: kakkad
+s8BUs77tQZ4--185
+  ref: while that of the chalukyas was centered
+  hyp: he was also the capital of the ganga
+s8BUs77tQZ4--186
+  ref: around the raichur doab
+  hyp: the ring of the rhinoceros
+s8BUs77tQZ4--187
+  ref: between the river krishna and tungabhadra
+  hyp: and the other side of the page we see a picture of the plant
+s8BUs77tQZ4--188
+  ref: aihole the capital of chalukyas
+  hyp: vajjit
+s8BUs77tQZ4--189
+  ref: was an important trading center
+  hyp: when he met his wife
+s8BUs77tQZ4--190
+  ref: see map 7
+  hyp: do you think
+s8BUs77tQZ4--191
+  ref: it developed as a religious center with a number of temples
+  hyp: some of the most important rulers of the world
+s8BUs77tQZ4--192
+  ref: the pallavas and chalukyas frequently raided one another's lands
+  hyp: in the ganga and the ganga
+s8BUs77tQZ4--193
+  ref: especially attacking the capital cities
+  hyp: what do you think is the difference between the two
+s8BUs77tQZ4--195
+  ref: which were prosperous towns
+  hyp: there are many famous famous celebrities
+s8BUs77tQZ4--196
+  ref: the best known chalukya ruler was pulakeshin ii
+  hyp: look at the map of the table below this we see a picture of a square
+s8BUs77tQZ4--197
+  ref: we know about him from a prasastri composed by his court poet ravi kirti
+  hyp: his wife rivalry is not allowed to enter the house
+s8BUs77tQZ4--198
+  ref: this tells us about his ancestors
+  hyp: this is the first time that he was a person
+s8BUs77tQZ4--199
+  ref: who are traced back through four generations from father to son
+  hyp: he is 4 years old and his son
+s8BUs77tQZ4--200
+  ref: pulakeshin evidently got the kingdom from his
+  hyp: he said that he couldn't be able to do it
+s8BUs77tQZ4--201
+  ref: uncle
+  hyp: dash centimeters
+s8BUs77tQZ4--202
+  ref: page number 108
+  hyp: page 108
+s8BUs77tQZ4--203
+  ref: according to ravi kirti
+  hyp: the king's wife rival said that
+s8BUs77tQZ4--204
+  ref: he led expeditions along both the west and the east coasts
+  hyp: in the north asia and south asia
+s8BUs77tQZ4--205
+  ref: besides he checked the advance of harsh
+  hyp: and arabic rulers
+s8BUs77tQZ4--206
+  ref: there is an interesting play of words in the poem
+  hyp: the brothers and brothers were not allowed to leave for the last three days
+s8BUs77tQZ4--207
+  ref: harsh means happiness the poet says
+  hyp: the rajas of the rajas of the rajas of the rajapati shivaji maharaja
+s8BUs77tQZ4--208
+  ref: that after this defeat harsh was no longer harsh
+  hyp: who lived in the mahajanpadas
+s8BUs77tQZ4--210
+  ref: pulakeshin also attacked the pallava king
+  hyp: djokovic is the government's controlling the ganga
+s8BUs77tQZ4--211
+  ref: who took shelter behind the walls of kanchipuram but the chalukya victory
+  hyp: the king's courtiers came to the rajapattts of the king's court
+s8BUs77tQZ4--212
+  ref: was shot left ultimately
+  hyp: we can see a picture of a plant
+s8BUs77tQZ4--213
+  ref: both the pallavas and the chalukyas gave way to new rulers
+  hyp: the kings and the kings
+s8BUs77tQZ4--214
+  ref: belonging to the rashtrakuta
+  hyp: he was the chief of the rajya sabha
+s8BUs77tQZ4--215
+  ref: and chola dynasties about which
+  hyp: do you think it is not possible to be a part of the plant
+s8BUs77tQZ4--216
+  ref: you will study in class 7
+  hyp: he was also a part of the buddha who lived in a school in the world
+s8BUs77tQZ4--217
+  ref: who were the rulers who tried to control the coasts and why hint
+  hyp: the kings who lived in the forests
+s8BUs77tQZ4--218
+  ref: see chapter 9
+  hyp: page 99
+s8BUs77tQZ4--220
+  ref: music
+  hyp: music
+FyPkQyJWsjs--0
+  ref: music
+  hyp: music
+FyPkQyJWsjs--1
+  ref: page number 28
+  hyp: page 88
+FyPkQyJWsjs--2
+  ref: listen 8 a pact
+  hyp: page 8
+FyPkQyJWsjs--3
+  ref: with the sun
+  hyp: the sunglases
+FyPkQyJWsjs--4
+  ref: the synopsis
+  hyp: figure 8.2 shows
+FyPkQyJWsjs--5
+  ref: for the first part
+  hyp: let me tell you about the next part of the story
+FyPkQyJWsjs--6
+  ref: sayda's mother has not received proper medical treatment for her complaints
+  hyp: he was a very wise man and said he couldn't be a good idea
+FyPkQyJWsjs--7
+  ref: she has denied healthy food
+  hyp: he went to the court

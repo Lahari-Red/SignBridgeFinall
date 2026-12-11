@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignBridge Sentence Demo</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --ink: #16181d; --muted: #5d6573;
+    --line: #e2e5ea; --accent: #2458d6; --accent-soft: #e8eefc;
+    --good: #1f7a45; --warn: #9a5b00; --warn-soft: #fff4e0; --bad: #b3261e;
+    --mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #111317; --panel: #1a1d23; --ink: #e8eaee; --muted: #9aa3b2;
+      --line: #2b2f37; --accent: #7aa2ff; --accent-soft: #1f2a44;
+      --good: #5cc98a; --warn: #f0b35a; --warn-soft: #2e2415; --bad: #ff8a80;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 20px 24px 8px; max-width: 1280px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0; }
+  h1 small { font-weight: 500; color: var(--muted); font-size: 14px; margin-left: 8px; }
+  main { max-width: 1280px; margin: 0 auto; padding: 8px 24px 40px; }
+  .status { background: var(--warn-soft); border: 1px solid var(--warn); color: var(--ink);
+            border-radius: 10px; padding: 12px 16px; margin: 12px 0 16px; }
+  .status b { color: var(--warn); }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+  .tile .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  .tile .v { font-size: 22px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .tile .s { color: var(--muted); font-size: 12px; }
+  .tabs { display: flex; gap: 6px; margin: 22px 0 12px; }
+  .tabs button { border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+                 padding: 8px 14px; border-radius: 8px; cursor: pointer; font: inherit; }
+  .tabs button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .grid { display: grid; grid-template-columns: 380px 1fr; gap: 14px; align-items: start; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+  .list-head { padding: 10px; border-bottom: 1px solid var(--line); display: flex; gap: 6px; flex-wrap: wrap; }
+  input[type=search], select { flex: 1; min-width: 0; padding: 7px 10px; border-radius: 8px;
+         border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; }
+  .list { max-height: 640px; overflow: auto; }
+  .row { padding: 9px 12px; border-bottom: 1px solid var(--line); cursor: pointer; }
+  .row:hover { background: var(--accent-soft); }
+  .row.on { background: var(--accent-soft); box-shadow: inset 3px 0 var(--accent); }
+  .row .ref { font-size: 14px; }
+  .row .meta { font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+  .detail { padding: 16px; }
+  video { width: 100%; max-height: 420px; background: #000; border-radius: 8px; }
+  .pair { display: grid; gap: 10px; margin-top: 14px; }
+  .box { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+  .box .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .box .txt { font-size: 18px; margin-top: 2px; word-wrap: break-word; }
+  .box.hyp { border-color: var(--accent); }
+  .facts { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--muted); font-size: 13px; margin-top: 10px; }
+  .facts b { color: var(--ink); font-variant-numeric: tabular-nums; }
+  .btn { border: 1px solid var(--accent); background: var(--accent); color: #fff; padding: 8px 14px;
+         border-radius: 8px; cursor: pointer; font: inherit; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .chip { font-family: var(--mono); font-size: 12px; }
+  .q-hi { color: var(--good); } .q-mid { color: var(--warn); } .q-lo { color: var(--bad); }
+  .hidden { display: none !important; }
+  .upload { padding: 18px; }
+  .drop { border: 2px dashed var(--line); border-radius: 12px; padding: 24px; text-align: center; color: var(--muted); }
+  .err { color: var(--bad); margin-top: 8px; }
+  footer { color: var(--muted); font-size: 12px; margin-top: 24px; }
+  code { font-family: var(--mono); font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SignBridge: sentence translation <small>ISL video → English · research preview</small></h1>
+</header>
+<main>
+  <div class="status" id="status">Loading model summary…</div>
+  <div class="tiles" id="tiles"></div>
+
+  <div class="tabs">
+    <button class="on" data-tab="clips">Test clips (unseen videos)</button>
+    <button data-tab="upload">Upload or record your own</button>
+  </div>
+
+  <section id="tab-clips" class="grid">
+    <div class="panel">
+      <div class="list-head">
+        <input type="search" id="q" placeholder="Search reference or output…">
+        <select id="sort">
+          <option value="order">Dataset order</option>
+          <option value="best">Best match first (chrF)</option>
+          <option value="worst">Worst match first</option>
+        </select>
+        <button class="btn ghost" id="random">Random</button>
+      </div>
+      <div class="list" id="list"></div>
+    </div>
+    <div class="panel detail" id="detail">
+      <p style="color:var(--muted)">Pick a clip on the left. Its original iSign video will play and the model
+        will translate it live on the GPU.</p>
+    </div>
+  </section>
+
+  <section id="tab-upload" class="panel upload hidden">
+    <p>Upload a short video of one signed ISL sentence (MP4/WebM), or record one with your webcam.
+      Landmarks are extracted with MediaPipe on the CPU (no GPU build exists for Windows), then the
+      Transformer runs on the GPU. Only the first <span id="maxf">150</span> frames are used.</p>
+    <div class="drop">
+      <input type="file" id="file" accept="video/*">
+      <div class="actions" style="justify-content:center">
+        <button class="btn" id="send" disabled>Translate uploaded video</button>
+        <button class="btn ghost" id="rec">Record 5 s from webcam</button>
+      </div>
+    </div>
+    <video id="preview" class="hidden" controls muted playsinline style="margin-top:14px"></video>
+    <div id="upres"></div>
+  </section>
+
+  <footer>
+    Dataset: <a href="https://huggingface.co/datasets/Exploration-Lab/iSign">iSign v1.1</a>
+    (Joshi et al., 2024; CC BY-NC-SA 4.0, research use). Outputs shown are unedited.
+  </footer>
+</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const qClass = (c) => c >= 30 ? "q-hi" : c >= 15 ? "q-mid" : "q-lo";
+let CLIPS = [], current = null;
+
+async function getJSON(url, opts) {
+  const r = await fetch(url, opts);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+
+async function loadSummary() {
+  const s = await getJSON("/api/summary");
+  const m = s.metrics, d = s.data, md = s.model;
+  $("#maxf").textContent = md.max_frames;
+  $("#status").innerHTML =
+    `<b>Honest status:</b> trained on ${d.splits.train.toLocaleString()} clips from the
+     ${d.preprocessed_ok.toLocaleString()}-clip medium run (${d.video_ids} iSign videos in total; test
+     clips come from videos never seen in training). It does <b>not</b> translate reliably yet. It has learned the
+     <i>kind</i> of video (news vs. school lesson) more than the individual signs, so most outputs
+     are fluent-looking but wrong. Every output on this page is real and unedited.`;
+  const gap = (m.loss_shuffled_input - m.loss_real_input);
+  const tiles = [
+    ["BLEU", m.bleu.toFixed(2), `test, ${m.num_samples} clips`],
+    ["chrF", m.chrf.toFixed(1), "character overlap, 0 to 100"],
+    ["WER", (m.wer * 100).toFixed(1) + "%", "lower is better"],
+    ["Uses the video?", (gap >= 0 ? "+" : "") + gap.toFixed(2),
+      "loss rise with another clip's landmarks"],
+    ["Distinct outputs", `${m.distinct_outputs}/${m.num_samples}`, "on the test set"],
+    ["Model", (md.params / 1e6).toFixed(1) + "M",
+      `${md.layers}+${md.layers} layers · ${md.tokenizer} ${md.vocab_size}`],
+    ["Runs on", "CUDA", md.gpu],
+  ];
+  $("#tiles").innerHTML = tiles.map(([k, v, sub]) =>
+    `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="s">${esc(sub)}</div></div>`).join("");
+}
+
+function renderList() {
+  const q = $("#q").value.trim().toLowerCase();
+  let rows = CLIPS.filter(c => !q || c.ref.includes(q) || c.hyp.includes(q) || c.uid.toLowerCase().includes(q));
+  const sort = $("#sort").value;
+  if (sort === "best") rows = [...rows].sort((a, b) => b.chrf - a.chrf);
+  if (sort === "worst") rows = [...rows].sort((a, b) => a.chrf - b.chrf);
+  $("#list").innerHTML = rows.slice(0, 400).map(c => `
+    <div class="row ${current === c.uid ? "on" : ""}" data-uid="${esc(c.uid)}">
+      <div class="ref">${esc(c.ref || "(empty)")}</div>
+      <div class="meta"><span class="chip">${esc(c.uid)}</span>
+        <span class="${qClass(c.chrf)}">chrF ${c.chrf}</span></div>
+    </div>`).join("") + (rows.length > 400 ? `<div class="row meta">…${rows.length - 400} more, refine the search</div>` : "");
+}
+
+async function showClip(uid) {
+  current = uid;
+  renderList();
+  const det = $("#detail");
+  det.innerHTML = `
+    <video src="/video/${encodeURIComponent(uid)}" controls autoplay muted playsinline></video>
+    <div class="pair">
+      <div class="box"><div class="lbl">Reference (what was signed)</div><div class="txt" id="ref">…</div></div>
+      <div class="box hyp"><div class="lbl">Model output (live on GPU)</div><div class="txt" id="hyp">translating…</div></div>
+    </div>
+    <div class="facts" id="facts"></div>
+    <div class="actions"><button class="btn ghost" id="again">Translate again</button></div>`;
+  $("#again").onclick = () => runClip(uid);
+  runClip(uid);
+}
+
+async function runClip(uid) {
+  $("#hyp").textContent = "translating…";
+  try {
+    const r = await getJSON(`/api/translate/${encodeURIComponent(uid)}`);
+    if (current !== uid) return;
+    $("#ref").textContent = r.original_text;
+    $("#hyp").textContent = r.hypothesis || "(empty output)";
+    $("#facts").innerHTML = `
+      <span>clip <b class="chip">${esc(r.uid)}</b></span>
+      <span>sentence chrF <b class="${qClass(r.chrf)}">${r.chrf}</b></span>
+      <span>frames <b>${r.frames}</b></span>
+      <span>frames with landmarks <b>${(r.detect * 100).toFixed(0)}%</b></span>
+      <span>model time <b>${r.gpu_ms} ms</b> on <b>${esc(r.device)}</b></span>`;
+  } catch (e) {
+    $("#hyp").innerHTML = `<span class="err">${esc(e.message)}</span>`;
+  }
+}
+
+// ---- tabs
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === b));
+  $("#tab-clips").classList.toggle("hidden", b.dataset.tab !== "clips");
+  $("#tab-upload").classList.toggle("hidden", b.dataset.tab !== "upload");
+});
+
+$("#q").oninput = renderList;
+$("#sort").onchange = renderList;
+$("#list").onclick = (e) => { const r = e.target.closest(".row[data-uid]"); if (r) showClip(r.dataset.uid); };
+$("#random").onclick = () => showClip(CLIPS[Math.floor(Math.random() * CLIPS.length)].uid);
+
+// ---- upload / record
+let blob = null;
+$("#file").onchange = () => {
+  blob = $("#file").files[0] || null;
+  $("#send").disabled = !blob;
+  if (blob) { const v = $("#preview"); v.src = URL.createObjectURL(blob); v.classList.remove("hidden"); }
+};
+$("#send").onclick = () => sendVideo(blob, blob.name || "upload.mp4");
+
+$("#rec").onclick = async () => {
+  const btn = $("#rec");
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+    const v = $("#preview"); v.srcObject = stream; v.classList.remove("hidden"); v.play();
+    const rec = new MediaRecorder(stream, { mimeType: "video/webm" });
+    const chunks = [];
+    rec.ondataavailable = (e) => chunks.push(e.data);
+    rec.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
+      v.srcObject = null;
+      const b = new Blob(chunks, { type: "video/webm" });
+      v.src = URL.createObjectURL(b);
+      btn.disabled = false; btn.textContent = "Record 5 s from webcam";
+      sendVideo(b, "webcam.webm");
+    };
+    btn.disabled = true;
+    let left = 5;
+    btn.textContent = `Recording… ${left}`;
+    const t = setInterval(() => { left--; btn.textContent = `Recording… ${left}`; if (left <= 0) clearInterval(t); }, 1000);
+    rec.start();
+    setTimeout(() => rec.stop(), 5000);
+  } catch (e) {
+    $("#upres").innerHTML = `<p class="err">Webcam unavailable: ${esc(e.message)}</p>`;
+  }
+};
+
+async function sendVideo(b, name) {
+  $("#upres").innerHTML = `<p>Extracting landmarks and translating…</p>`;
+  const fd = new FormData(); fd.append("video", b, name);
+  try {
+    const r = await getJSON("/api/upload", { method: "POST", body: fd });
+    $("#upres").innerHTML = `
+      <div class="pair"><div class="box hyp"><div class="lbl">Model output (GPU)</div>
+        <div class="txt">${esc(r.hypothesis || "(empty output)")}</div></div></div>
+      <div class="facts">
+        <span>frames used <b>${r.frames}</b>${r.truncated ? " (truncated)" : ""}</span>
+        <span>frames with landmarks <b>${(r.detect * 100).toFixed(0)}%</b></span>
+        <span>landmark extraction <b>${r.extract_ms} ms</b> (CPU)</span>
+        <span>model <b>${r.gpu_ms} ms</b> (GPU)</span></div>`;
+  } catch (e) {
+    $("#upres").innerHTML = `<p class="err">${esc(e.message)}</p>`;
+  }
+}
+
+(async () => {
+  try {
+    await loadSummary();
+    CLIPS = await getJSON("/api/clips");
+    renderList();
+    showClip(CLIPS[0].uid);
+  } catch (e) {
+    $("#status").innerHTML = `<span class="err">Failed to load: ${esc(e.message)}</span>`;
+  }
+})();
+</script>
+</body>
+</html>

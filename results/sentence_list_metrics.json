@@ -1,0 +1,210 @@
+{
+  "full": {
+    "val_clips": 119,
+    "test_clips": 173,
+    "test_top1": 0.5086705202312138,
+    "chosen_threshold": 4.0,
+    "test_at_chosen": {
+      "threshold": 4.0,
+      "accepted": 0.2138728323699422,
+      "rejected": 0.7861271676300579,
+      "precision": 0.8918918918918919,
+      "wrong_of_all": 0.023121387283236993,
+      "correct_of_all": 0.1907514450867052
+    },
+    "sweep_test": [
+      {
+        "threshold": 0.0,
+        "accepted": 1.0,
+        "rejected": 0.0,
+        "precision": 0.5086705202312138,
+        "wrong_of_all": 0.4913294797687861,
+        "correct_of_all": 0.5086705202312138
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 0.7630057803468208,
+        "rejected": 0.23699421965317924,
+        "precision": 0.6060606060606061,
+        "wrong_of_all": 0.30057803468208094,
+        "correct_of_all": 0.4624277456647399
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 0.6358381502890174,
+        "rejected": 0.36416184971098264,
+        "precision": 0.7,
+        "wrong_of_all": 0.1907514450867052,
+        "correct_of_all": 0.44508670520231214
+      },
+      {
+        "threshold": 1.5,
+        "accepted": 0.5202312138728323,
+        "rejected": 0.47976878612716767,
+        "precision": 0.7888888888888889,
+        "wrong_of_all": 0.10982658959537572,
+        "correct_of_all": 0.41040462427745666
+      },
+      {
+        "threshold": 2.0,
+        "accepted": 0.43352601156069365,
+        "rejected": 0.5664739884393064,
+        "precision": 0.8266666666666667,
+        "wrong_of_all": 0.07514450867052024,
+        "correct_of_all": 0.3583815028901734
+      },
+      {
+        "threshold": 2.5,
+        "accepted": 0.37572254335260113,
+        "rejected": 0.6242774566473989,
+        "precision": 0.8769230769230769,
+        "wrong_of_all": 0.046242774566473986,
+        "correct_of_all": 0.32947976878612717
+      },
+      {
+        "threshold": 3.0,
+        "accepted": 0.28901734104046245,
+        "rejected": 0.7109826589595376,
+        "precision": 0.92,
+        "wrong_of_all": 0.023121387283236993,
+        "correct_of_all": 0.2658959537572254
+      },
+      {
+        "threshold": 4.0,
+        "accepted": 0.2138728323699422,
+        "rejected": 0.7861271676300579,
+        "precision": 0.8918918918918919,
+        "wrong_of_all": 0.023121387283236993,
+        "correct_of_all": 0.1907514450867052
+      },
+      {
+        "threshold": 5.0,
+        "accepted": 0.14450867052023122,
+        "rejected": 0.8554913294797688,
+        "precision": 0.96,
+        "wrong_of_all": 0.005780346820809248,
+        "correct_of_all": 0.13872832369942195
+      },
+      {
+        "threshold": 6.0,
+        "accepted": 0.08092485549132948,
+        "rejected": 0.9190751445086706,
+        "precision": 1.0,
+        "wrong_of_all": 0.0,
+        "correct_of_all": 0.08092485549132948
+      },
+      {
+        "threshold": 8.0,
+        "accepted": 0.04046242774566474,
+        "rejected": 0.9595375722543352,
+        "precision": 1.0,
+        "wrong_of_all": 0.0,
+        "correct_of_all": 0.04046242774566474
+      }
+    ]
+  },
+  "hands-only": {
+    "val_clips": 119,
+    "test_clips": 173,
+    "test_top1": 0.028901734104046242,
+    "chosen_threshold": 5.0,
+    "test_at_chosen": {
+      "threshold": 5.0,
+      "accepted": 0.017341040462427744,
+      "rejected": 0.9826589595375722,
+      "precision": 0.6666666666666666,
+      "wrong_of_all": 0.005780346820809248,
+      "correct_of_all": 0.011560693641618497
+    },
+    "sweep_test": [
+      {
+        "threshold": 0.0,
+        "accepted": 1.0,
+        "rejected": 0.0,
+        "precision": 0.028901734104046242,
+        "wrong_of_all": 0.9710982658959537,
+        "correct_of_all": 0.028901734104046242
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 0.8265895953757225,
+        "rejected": 0.17341040462427748,
+        "precision": 0.03496503496503497,
+        "wrong_of_all": 0.7976878612716763,
+        "correct_of_all": 0.028901734104046242
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 0.5895953757225434,
+        "rejected": 0.4104046242774566,
+        "precision": 0.0392156862745098,
+        "wrong_of_all": 0.5664739884393064,
+        "correct_of_all": 0.023121387283236993
+      },
+      {
+        "threshold": 1.5,
+        "accepted": 0.43352601156069365,
+        "rejected": 0.5664739884393064,
+        "precision": 0.05333333333333334,
+        "wrong_of_all": 0.41040462427745666,
+        "correct_of_all": 0.023121387283236993
+      },
+      {
+        "threshold": 2.0,
+        "accepted": 0.2832369942196532,
+        "rejected": 0.7167630057803468,
+        "precision": 0.061224489795918366,
+        "wrong_of_all": 0.2658959537572254,
+        "correct_of_all": 0.017341040462427744
+      },
+      {
+        "threshold": 2.5,
+        "accepted": 0.2138728323699422,
+        "rejected": 0.7861271676300579,
+        "precision": 0.08108108108108109,
+        "wrong_of_all": 0.19653179190751446,
+        "correct_of_all": 0.017341040462427744
+      },
+      {
+        "threshold": 3.0,
+        "accepted": 0.1329479768786127,
+        "rejected": 0.8670520231213873,
+        "precision": 0.13043478260869565,
+        "wrong_of_all": 0.11560693641618497,
+        "correct_of_all": 0.017341040462427744
+      },
+      {
+        "threshold": 4.0,
+        "accepted": 0.05202312138728324,
+        "rejected": 0.9479768786127167,
+        "precision": 0.2222222222222222,
+        "wrong_of_all": 0.04046242774566474,
+        "correct_of_all": 0.011560693641618497
+      },
+      {
+        "threshold": 5.0,
+        "accepted": 0.017341040462427744,
+        "rejected": 0.9826589595375722,
+        "precision": 0.6666666666666666,
+        "wrong_of_all": 0.005780346820809248,
+        "correct_of_all": 0.011560693641618497
+      },
+      {
+        "threshold": 6.0,
+        "accepted": 0.0,
+        "rejected": 1.0,
+        "precision": 1.0,
+        "wrong_of_all": 0.0,
+        "correct_of_all": 0.0
+      },
+      {
+        "threshold": 8.0,
+        "accepted": 0.0,
+        "rejected": 1.0,
+        "precision": 1.0,
+        "wrong_of_all": 0.0,
+        "correct_of_all": 0.0
+      }
+    ]
+  }
+}

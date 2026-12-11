@@ -1,0 +1,12 @@
+iSign train clips: 101141
+sentence clips to read: 98085
+  64/98085 clips, words found 0, segments 0
+  12864/98085 clips, words found 26, segments 61
+  25664/98085 clips, words found 42, segments 140
+  38464/98085 clips, words found 54, segments 193
+  51264/98085 clips, words found 56, segments 240
+  64064/98085 clips, words found 59, segments 275
+  76864/98085 clips, words found 59, segments 308
+  89664/98085 clips, words found 59, segments 335
+saved 305 segments for 60 words -> C:\Users\my\Desktop\Students Project\signbridge3\signbridge\data\isign_mined\mined.npz
+median per word: 2

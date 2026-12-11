@@ -1,0 +1,168 @@
+{
+  "v5 (INCLUDE + iSign)": {
+    "words": 19,
+    "cut_matches_include": 0.5263157894736842,
+    "random_segment_matches": 0.0,
+    "per_word": {
+      "teacher": {
+        "cuts": 40,
+        "nearest_include_word": "teacher"
+      },
+      "school": {
+        "cuts": 35,
+        "nearest_include_word": "happy"
+      },
+      "mother": {
+        "cuts": 28,
+        "nearest_include_word": "mother"
+      },
+      "doctor": {
+        "cuts": 30,
+        "nearest_include_word": "hospital"
+      },
+      "happy": {
+        "cuts": 37,
+        "nearest_include_word": "happy"
+      },
+      "book": {
+        "cuts": 34,
+        "nearest_include_word": "book"
+      },
+      "friend": {
+        "cuts": 38,
+        "nearest_include_word": "court"
+      },
+      "today": {
+        "cuts": 26,
+        "nearest_include_word": "market"
+      },
+      "time": {
+        "cuts": 33,
+        "nearest_include_word": "time"
+      },
+      "father": {
+        "cuts": 32,
+        "nearest_include_word": "court"
+      },
+      "police": {
+        "cuts": 24,
+        "nearest_include_word": "police"
+      },
+      "family": {
+        "cuts": 33,
+        "nearest_include_word": "family"
+      },
+      "house": {
+        "cuts": 33,
+        "nearest_include_word": "night"
+      },
+      "city": {
+        "cuts": 30,
+        "nearest_include_word": "market"
+      },
+      "night": {
+        "cuts": 30,
+        "nearest_include_word": "night"
+      },
+      "morning": {
+        "cuts": 30,
+        "nearest_include_word": "market"
+      },
+      "hospital": {
+        "cuts": 23,
+        "nearest_include_word": "doctor"
+      },
+      "market": {
+        "cuts": 28,
+        "nearest_include_word": "market"
+      },
+      "court": {
+        "cuts": 27,
+        "nearest_include_word": "court"
+      }
+    }
+  },
+  "v1 (iSign only)": {
+    "words": 19,
+    "cut_matches_include": 0.3157894736842105,
+    "random_segment_matches": 0.0,
+    "per_word": {
+      "teacher": {
+        "cuts": 39,
+        "nearest_include_word": "teacher"
+      },
+      "school": {
+        "cuts": 32,
+        "nearest_include_word": "doctor"
+      },
+      "mother": {
+        "cuts": 30,
+        "nearest_include_word": "mother"
+      },
+      "doctor": {
+        "cuts": 29,
+        "nearest_include_word": "today"
+      },
+      "happy": {
+        "cuts": 38,
+        "nearest_include_word": "happy"
+      },
+      "book": {
+        "cuts": 37,
+        "nearest_include_word": "market"
+      },
+      "friend": {
+        "cuts": 36,
+        "nearest_include_word": "today"
+      },
+      "today": {
+        "cuts": 34,
+        "nearest_include_word": "market"
+      },
+      "time": {
+        "cuts": 29,
+        "nearest_include_word": "today"
+      },
+      "father": {
+        "cuts": 31,
+        "nearest_include_word": "market"
+      },
+      "police": {
+        "cuts": 33,
+        "nearest_include_word": "police"
+      },
+      "family": {
+        "cuts": 32,
+        "nearest_include_word": "market"
+      },
+      "house": {
+        "cuts": 30,
+        "nearest_include_word": "night"
+      },
+      "city": {
+        "cuts": 31,
+        "nearest_include_word": "market"
+      },
+      "night": {
+        "cuts": 31,
+        "nearest_include_word": "night"
+      },
+      "morning": {
+        "cuts": 33,
+        "nearest_include_word": "night"
+      },
+      "hospital": {
+        "cuts": 18,
+        "nearest_include_word": "market"
+      },
+      "market": {
+        "cuts": 31,
+        "nearest_include_word": "market"
+      },
+      "court": {
+        "cuts": 32,
+        "nearest_include_word": "today"
+      }
+    }
+  }
+}

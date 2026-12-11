@@ -1,0 +1,17 @@
+.venv/
+frontend/node_modules/
+frontend/dist/
+**/__pycache__/
+*.pyc
+models/*.pt
+data/**/*.npy
+data/**/*.npz
+results/spotted/*.npy
+
+# Too large for GitHub (models ~4 GB, data ~6 GB): share separately
+models/
+data/
+# Personal webcam captures
+data/live_dumps/
+data/personal_clips/
+.claude/

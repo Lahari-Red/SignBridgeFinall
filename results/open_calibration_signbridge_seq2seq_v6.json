@@ -1,0 +1,5 @@
+{
+  "checkpoint": "signbridge_seq2seq_v6.pt",
+  "precision_target": 0.9,
+  "threshold": null
+}

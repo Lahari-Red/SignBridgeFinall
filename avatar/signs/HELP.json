@@ -1,0 +1,23 @@
+{
+  "id": "HELP",
+  "gloss": "HELP",
+  "verified": false,
+  "unavailable_reason": "No verified ISL reference for HELP has been sourced yet. ISLRTC reference video is available for HELLO, YES, NO and THANK YOU only. Rather than approximate the sign, SIGNBRIDGE refuses to animate it.",
+  "provenance": {
+    "source": null,
+    "method": null,
+    "video_file": null,
+    "captured_at": null,
+    "human_signoff": null
+  },
+  "durationMs": 0,
+  "phases": ["neutral", "transition", "handshape", "movement", "final", "neutral"],
+  "coverage": {
+    "frames": 0,
+    "frames_with_arms": 0,
+    "bones": 0,
+    "finger_bones": 0,
+    "has_arms": false
+  },
+  "track": null
+}

@@ -1,0 +1,23 @@
+# SIGNBRIDGE — Python backend + training pipeline
+# Verified against Python 3.13 / macOS arm64 (2026-09-02)
+
+# --- web ---
+Flask==3.1.3
+flask-socketio>=5.5.1
+python-socketio>=5.12.0
+simple-websocket>=1.1.0        # WSGI websocket transport for flask-socketio
+
+# --- vision / landmarks ---
+mediapipe==0.10.35             # 1.0.x crashes on macOS (Metal service required by the detector subgraph)
+opencv-python>=4.13.0
+
+# --- ml ---
+torch>=2.10.0
+numpy>=2.3.0
+scikit-learn>=1.8.0
+sentencepiece>=0.2.0           # subword vocabulary of the iSign sentence models
+scipy>=1.15.0                  # rotations in training/retarget.py (avatar clips)
+
+# --- evaluation artifacts ---
+matplotlib>=3.10.0
+sacrebleu>=2.4.0               # BLEU/WER for sentence translation

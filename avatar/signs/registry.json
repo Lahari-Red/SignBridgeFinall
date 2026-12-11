@@ -1,0 +1,104 @@
+{
+  "canonical_signs": [
+    "HELLO",
+    "HELP",
+    "NO",
+    "THANK_YOU",
+    "YES"
+  ],
+  "signs": {
+    "HELLO": {
+      "file": "/avatar/signs/HELLO.json",
+      "gloss": "HELLO",
+      "verified": true,
+      "durationMs": 2920,
+      "source": "ISLRTC reference video (HELLO.mp4), Indian Sign Language Research and Training Centre",
+      "human_signoff": null,
+      "unavailable_reason": null,
+      "coverage": {
+        "frames": 74,
+        "frames_with_arms": 74,
+        "bones": 20,
+        "finger_bones": 15,
+        "has_arms": true
+      }
+    },
+    "HELP": {
+      "file": "/avatar/signs/HELP.json",
+      "gloss": "HELP",
+      "verified": false,
+      "durationMs": 0,
+      "source": null,
+      "human_signoff": null,
+      "unavailable_reason": "No verified ISL reference for HELP has been sourced yet. ISLRTC reference video is available for HELLO, YES, NO and THANK YOU only. Rather than approximate the sign, SIGNBRIDGE refuses to animate it.",
+      "coverage": {
+        "frames": 0,
+        "frames_with_arms": 0,
+        "bones": 0,
+        "finger_bones": 0,
+        "has_arms": false
+      }
+    },
+    "NO": {
+      "file": "/avatar/signs/NO.json",
+      "gloss": "NO",
+      "verified": true,
+      "durationMs": 3040,
+      "source": "ISLRTC reference video (NO.mp4), Indian Sign Language Research and Training Centre",
+      "human_signoff": null,
+      "unavailable_reason": null,
+      "coverage": {
+        "frames": 77,
+        "frames_with_arms": 77,
+        "bones": 20,
+        "finger_bones": 15,
+        "has_arms": true
+      }
+    },
+    "THANK_YOU": {
+      "file": "/avatar/signs/THANK_YOU.json",
+      "gloss": "THANK_YOU",
+      "verified": true,
+      "durationMs": 2640,
+      "source": "ISLRTC reference video (THANK-YOU.mp4), Indian Sign Language Research and Training Centre",
+      "human_signoff": null,
+      "unavailable_reason": null,
+      "coverage": {
+        "frames": 67,
+        "frames_with_arms": 67,
+        "bones": 20,
+        "finger_bones": 15,
+        "has_arms": true
+      }
+    },
+    "YES": {
+      "file": "/avatar/signs/YES.json",
+      "gloss": "YES",
+      "verified": true,
+      "durationMs": 3400,
+      "source": "ISLRTC reference video (YES.mp4), Indian Sign Language Research and Training Centre",
+      "human_signoff": null,
+      "unavailable_reason": null,
+      "coverage": {
+        "frames": 86,
+        "frames_with_arms": 86,
+        "bones": 20,
+        "finger_bones": 15,
+        "has_arms": true
+      }
+    }
+  },
+  "aliases": {
+    "HELLO": "HELLO",
+    "HELP": "HELP",
+    "HI": "HELLO",
+    "NO": "NO",
+    "NOPE": "NO",
+    "THANK YOU": "THANK_YOU",
+    "THANK-YOU": "THANK_YOU",
+    "THANKS": "THANK_YOU",
+    "THANKYOU": "THANK_YOU",
+    "YEAH": "YES",
+    "YES": "YES"
+  }
+}

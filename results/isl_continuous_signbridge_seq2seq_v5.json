@@ -1,0 +1,81 @@
+{
+  "checkpoint": "signbridge_seq2seq_v5.pt",
+  "include_test_clips": 1139,
+  "include_words": 268,
+  "isolated_word_free_accuracy": 0.6900790166812993,
+  "isolated_word_closed_set_accuracy": 0.6733977172958736,
+  "random_word_recall": 0.7019344650611923,
+  "random_all_words_found": 0.438,
+  "random_recall_by_length": {
+    "1": 0.728448275862069,
+    "2": 0.6857707509881423,
+    "3": 0.7069182389937106,
+    "4": 0.7
+  },
+  "stitched_sentences": 1000,
+  "sentence_exact_match": 0.678,
+  "sentence_bleu": 81.58246882528142,
+  "signed_word_recall": 0.8639166666666667,
+  "examples": [
+    {
+      "ref": "the teacher is a soldier",
+      "hyp": "the teacher is a soldier"
+    },
+    {
+      "ref": "the cat is brown",
+      "hyp": "the cat is brown"
+    },
+    {
+      "ref": "the sister and the husband are loud",
+      "hyp": "the sister and the husband are big"
+    },
+    {
+      "ref": "she is old",
+      "hyp": "she is warm"
+    },
+    {
+      "ref": "she goes to the shop on thursday",
+      "hyp": "she goes to the television yesterday"
+    },
+    {
+      "ref": "she calls the television",
+      "hyp": "she calls the television"
+    },
+    {
+      "ref": "he is a patient",
+      "hyp": "he is a patient"
+    },
+    {
+      "ref": "where is the child",
+      "hyp": "where is the child"
+    },
+    {
+      "ref": "where is the bank",
+      "hyp": "where is the doctor"
+    },
+    {
+      "ref": "they are sick",
+      "hyp": "they are sick"
+    },
+    {
+      "ref": "what is the time",
+      "hyp": "what is the time"
+    },
+    {
+      "ref": "he learns",
+      "hyp": "he learns"
+    },
+    {
+      "ref": "the lawyer writes the bus",
+      "hyp": "the lawyer writes the bus"
+    },
+    {
+      "ref": "the husband has a horse",
+      "hyp": "the husband has a horse"
+    },
+    {
+      "ref": "the author has a train",
+      "hyp": "the author has a train"
+    }
+  ]
+}

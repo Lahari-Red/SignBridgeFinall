@@ -1,0 +1,24 @@
+{
+  "words": {
+    "teacher": "teacher",
+    "school": "happy",
+    "mother": "mother",
+    "doctor": "hospital",
+    "happy": "happy",
+    "book": "today",
+    "friend": "friend",
+    "today": "today",
+    "time": "time",
+    "father": "mother",
+    "police": "police",
+    "family": "family",
+    "house": "house",
+    "city": "city",
+    "night": "night",
+    "morning": "night",
+    "hospital": "hospital",
+    "market": "mother",
+    "court": "court"
+  },
+  "accuracy": 0.6842105263157895
+}

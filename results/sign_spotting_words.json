@@ -1,0 +1,842 @@
+{
+  "name": {
+    "word": "name",
+    "positives": 150,
+    "uid": "x_Dxmx1DuxA--40",
+    "text": "Type in your addrees like the building name, flat number, road etc.",
+    "start": 21,
+    "length": 8,
+    "score": 0.003309309482574463,
+    "consensus": 0.42347708344459534,
+    "best_windows": [
+      [
+        "x_Dxmx1DuxA--40",
+        21,
+        8
+      ],
+      [
+        "ZzGPy1XA1s4--5",
+        21,
+        16
+      ],
+      [
+        "uz7-ZnrrK_U--48",
+        21,
+        12
+      ],
+      [
+        "9WKuUy988do--14",
+        15,
+        16
+      ],
+      [
+        "gbXXKaZcm3A--6",
+        12,
+        12
+      ],
+      [
+        "KqmOQvXq818--25",
+        15,
+        12
+      ]
+    ]
+  },
+  "study": {
+    "word": "study",
+    "positives": 74,
+    "uid": "ljLQHhEt-6M--69",
+    "text": "McAfee\u2019s latest Global Scam Message study conducted a research all across India.",
+    "start": 36,
+    "length": 12,
+    "score": 0.11529523134231567,
+    "consensus": 0.4158748388290405,
+    "best_windows": [
+      [
+        "ljLQHhEt-6M--69",
+        36,
+        12
+      ],
+      [
+        "HoeIyCOuphA--14",
+        15,
+        8
+      ],
+      [
+        "ljLQHhEt-6M--9",
+        33,
+        16
+      ],
+      [
+        "faZQNy4aErk--55",
+        0,
+        8
+      ],
+      [
+        "9fTSWlzrcDo--11",
+        78,
+        12
+      ],
+      [
+        "d8w0fW18Jns--17",
+        12,
+        8
+      ]
+    ]
+  },
+  "drink": {
+    "word": "drink",
+    "positives": 68,
+    "uid": "m0eI4O2b5Kg--5",
+    "text": "Mimoh gave her a spiked alcoholic drink and after that he allegedly raped her.",
+    "start": 30,
+    "length": 8,
+    "score": 0.012800276279449463,
+    "consensus": 0.45728379487991333,
+    "best_windows": [
+      [
+        "m0eI4O2b5Kg--5",
+        30,
+        8
+      ],
+      [
+        "jAghAkoN9kc--12",
+        12,
+        12
+      ],
+      [
+        "NU4-4ZG0-mc--3",
+        33,
+        8
+      ],
+      [
+        "NNgkuhJVaT0--12",
+        66,
+        8
+      ],
+      [
+        "O7IL-NfP8ZQ--24",
+        33,
+        8
+      ],
+      [
+        "zu_bd3r2GIA--0",
+        57,
+        12
+      ]
+    ]
+  },
+  "my": {
+    "word": "my",
+    "positives": 150,
+    "uid": "0RgZOhOoZpc--125",
+    "text": "My skin has many, many folds.",
+    "start": 3,
+    "length": 8,
+    "score": 0.06279027462005615,
+    "consensus": 0.549127995967865,
+    "best_windows": [
+      [
+        "0RgZOhOoZpc--125",
+        3,
+        8
+      ],
+      [
+        "bMqwQWqdZJ8--39",
+        36,
+        8
+      ],
+      [
+        "VHqWKG8mzhY--20",
+        69,
+        8
+      ],
+      [
+        "ohvsIE-6Slw--105",
+        3,
+        8
+      ],
+      [
+        "Gs78ruj8l3M--56",
+        3,
+        8
+      ],
+      [
+        "LoRoTolSRO0--155",
+        6,
+        8
+      ]
+    ]
+  },
+  "want": {
+    "word": "want",
+    "positives": 150,
+    "uid": "a6uk6x8Ffnk--6",
+    "text": "Do you want to know why? Let me tell you.",
+    "start": 9,
+    "length": 12,
+    "score": 0.004580676555633545,
+    "consensus": 0.48432719707489014,
+    "best_windows": [
+      [
+        "a6uk6x8Ffnk--6",
+        9,
+        12
+      ],
+      [
+        "CouVtWfGuuk--1",
+        81,
+        12
+      ],
+      [
+        "_-WlcSxiqjQ--46",
+        60,
+        16
+      ],
+      [
+        "FBOhnGQ-Sx4--25",
+        45,
+        8
+      ],
+      [
+        "IzZVA-d2ajY--7",
+        0,
+        16
+      ],
+      [
+        "BOQYAFQVS8M--2",
+        12,
+        16
+      ]
+    ]
+  },
+  "video": {
+    "word": "video",
+    "positives": 150,
+    "uid": "xFJw5GMtlCk--1",
+    "text": "In the video a Punjabi man and his wife holding 2 photos are crying.",
+    "start": 3,
+    "length": 12,
+    "score": 0.20343375205993652,
+    "consensus": 0.5368682742118835,
+    "best_windows": [
+      [
+        "xFJw5GMtlCk--1",
+        3,
+        12
+      ],
+      [
+        "_PkkQIlhgjc--12",
+        12,
+        12
+      ],
+      [
+        "uEb9gve9b7s--13",
+        54,
+        8
+      ],
+      [
+        "_PkkQIlhgjc--7",
+        42,
+        8
+      ],
+      [
+        "2N_vG88trc8--3",
+        21,
+        16
+      ],
+      [
+        "bkIHDsgZ0RA--14",
+        21,
+        8
+      ]
+    ]
+  },
+  "come": {
+    "word": "come",
+    "positives": 150,
+    "uid": "LoRoTolSRO0--89",
+    "text": "symptoms would come back again",
+    "start": 6,
+    "length": 12,
+    "score": -0.007112562656402588,
+    "consensus": 0.4610039293766022,
+    "best_windows": [
+      [
+        "LoRoTolSRO0--89",
+        6,
+        12
+      ],
+      [
+        "1ABuSBGJlwk--180",
+        9,
+        16
+      ],
+      [
+        "ohvsIE-6Slw--103",
+        60,
+        12
+      ],
+      [
+        "MMCChJ2aD20--25",
+        3,
+        16
+      ],
+      [
+        "LoRoTolSRO0--20",
+        15,
+        8
+      ],
+      [
+        "-hpbvSjpEiY--134",
+        3,
+        16
+      ]
+    ]
+  },
+  "help": {
+    "word": "help",
+    "positives": 150,
+    "uid": "jfyPXp__S7M--1",
+    "text": "They help people from the funds received by the NGO through donations.",
+    "start": 105,
+    "length": 8,
+    "score": 0.1416516900062561,
+    "consensus": 0.5306269526481628,
+    "best_windows": [
+      [
+        "jfyPXp__S7M--1",
+        105,
+        8
+      ],
+      [
+        "jEnplEfhkj4--22",
+        27,
+        12
+      ],
+      [
+        "dlkhs07D1cw--11",
+        15,
+        8
+      ],
+      [
+        "sm0ZmynP-20--6",
+        24,
+        8
+      ],
+      [
+        "sm0ZmynP-20--14",
+        30,
+        8
+      ],
+      [
+        "a1DR41r-l-I--3",
+        123,
+        8
+      ]
+    ]
+  },
+  "love": {
+    "word": "love",
+    "positives": 150,
+    "uid": "UJna0LLbQOo--21",
+    "text": "Thank you everyone for your support. I love my family here.\u201d",
+    "start": 45,
+    "length": 8,
+    "score": 0.2820289731025696,
+    "consensus": 0.5768543481826782,
+    "best_windows": [
+      [
+        "UJna0LLbQOo--21",
+        45,
+        8
+      ],
+      [
+        "CMUc5glAiSA--23",
+        30,
+        8
+      ],
+      [
+        "NEhp4A5rAJ4--20",
+        3,
+        8
+      ],
+      [
+        "1O04t21gPBM--4",
+        36,
+        8
+      ],
+      [
+        "9nZJ89JpEOc--24",
+        72,
+        8
+      ],
+      [
+        "5vMTsuUv-Oc--11",
+        87,
+        8
+      ]
+    ]
+  },
+  "your": {
+    "word": "your",
+    "positives": 150,
+    "uid": "MYGqMojGwBE--68",
+    "text": "Your plate has your favourite food",
+    "start": 6,
+    "length": 16,
+    "score": 0.04494732618331909,
+    "consensus": 0.4624062180519104,
+    "best_windows": [
+      [
+        "MYGqMojGwBE--68",
+        6,
+        16
+      ],
+      [
+        "MYGqMojGwBE--73",
+        12,
+        16
+      ],
+      [
+        "Y4hixcGyOoQ--76",
+        6,
+        12
+      ],
+      [
+        "I2T62eq87-E--20",
+        45,
+        16
+      ],
+      [
+        "MYGqMojGwBE--163",
+        3,
+        12
+      ],
+      [
+        "MYGqMojGwBE--177",
+        0,
+        12
+      ]
+    ]
+  },
+  "think": {
+    "word": "think",
+    "positives": 150,
+    "uid": "aEHUz105rXw--29",
+    "text": "So do you think he was right? Let us know in the comments.",
+    "start": 6,
+    "length": 8,
+    "score": 0.0896947979927063,
+    "consensus": 0.5909522175788879,
+    "best_windows": [
+      [
+        "aEHUz105rXw--29",
+        6,
+        8
+      ],
+      [
+        "ur9gfiurgNg--15",
+        36,
+        8
+      ],
+      [
+        "FEhg6J463s0--17",
+        42,
+        8
+      ],
+      [
+        "ewfwZAqk2jY--13",
+        9,
+        8
+      ],
+      [
+        "d80b02f1b480-34",
+        90,
+        8
+      ],
+      [
+        "e90d992d5756-122",
+        33,
+        8
+      ]
+    ]
+  },
+  "know": {
+    "word": "know",
+    "positives": 150,
+    "uid": "3_QAeNi2b64--21",
+    "text": "he did not know why her uncle's and her brother's statement were different.",
+    "start": 12,
+    "length": 8,
+    "score": 0.11601114273071289,
+    "consensus": 0.582572877407074,
+    "best_windows": [
+      [
+        "3_QAeNi2b64--21",
+        12,
+        8
+      ],
+      [
+        "N6yp2MKKY20--3",
+        0,
+        8
+      ],
+      [
+        "ljLQHhEt-6M--97",
+        42,
+        12
+      ],
+      [
+        "AKvWUfY4OSQ--10",
+        6,
+        8
+      ],
+      [
+        "rIAx3FPvjhg--0",
+        54,
+        8
+      ],
+      [
+        "OYiDPoyylNQ--22",
+        12,
+        12
+      ]
+    ]
+  },
+  "learn": {
+    "word": "learn",
+    "positives": 150,
+    "uid": "819eHYUDTTo--17",
+    "text": "First let's learn how to prepare peanut butter",
+    "start": 12,
+    "length": 8,
+    "score": 0.09612494707107544,
+    "consensus": 0.4999406039714813,
+    "best_windows": [
+      [
+        "819eHYUDTTo--17",
+        12,
+        8
+      ],
+      [
+        "xvQic0bzDFQ--15",
+        54,
+        8
+      ],
+      [
+        "819eHYUDTTo--6",
+        6,
+        8
+      ],
+      [
+        "fVYU48ftZaI--43",
+        39,
+        8
+      ],
+      [
+        "glNqZ8w4iy8--35",
+        9,
+        16
+      ],
+      [
+        "5Z-NeEBC53M--6",
+        18,
+        16
+      ]
+    ]
+  },
+  "live": {
+    "word": "live",
+    "positives": 150,
+    "uid": "yCGbMMl-w3Y--40",
+    "text": "her health was failing and she would not live long.",
+    "start": 27,
+    "length": 8,
+    "score": 0.1540602445602417,
+    "consensus": 0.44655147194862366,
+    "best_windows": [
+      [
+        "yCGbMMl-w3Y--40",
+        27,
+        8
+      ],
+      [
+        "Wo6i-YEKN90--24",
+        39,
+        8
+      ],
+      [
+        "JC2E6UPAmgA--21",
+        105,
+        8
+      ],
+      [
+        "LgjVBc6Y7fQ--5",
+        66,
+        8
+      ],
+      [
+        "nq2Tyzfvn_4--34",
+        0,
+        8
+      ],
+      [
+        "ewfwZAqk2jY--58",
+        9,
+        8
+      ]
+    ]
+  },
+  "work": {
+    "word": "work",
+    "positives": 150,
+    "uid": "lcNzoGLYq6I--20",
+    "text": "is to give the employees positivity to work better.",
+    "start": 96,
+    "length": 8,
+    "score": 0.05238187313079834,
+    "consensus": 0.48256227374076843,
+    "best_windows": [
+      [
+        "lcNzoGLYq6I--20",
+        96,
+        8
+      ],
+      [
+        "I96CIiP3WZc_e2",
+        27,
+        12
+      ],
+      [
+        "OEM3CR-HYmk--9",
+        54,
+        8
+      ],
+      [
+        "yCGbMMl-w3Y--51",
+        3,
+        8
+      ],
+      [
+        "CFgVXaHM6eY--27",
+        33,
+        8
+      ],
+      [
+        "j7VL9V4CF4U--10",
+        24,
+        12
+      ]
+    ]
+  },
+  "play": {
+    "word": "play",
+    "positives": 150,
+    "uid": "9ooF4_GPrPY--40",
+    "text": "However when you go to download the App on Google Play Store,",
+    "start": 42,
+    "length": 8,
+    "score": 0.02199399471282959,
+    "consensus": 0.40508848428726196,
+    "best_windows": [
+      [
+        "9ooF4_GPrPY--40",
+        42,
+        8
+      ],
+      [
+        "4c422e10f21d-14",
+        3,
+        8
+      ],
+      [
+        "29e7bf42fd88-32",
+        60,
+        12
+      ],
+      [
+        "d494f4d97eb5-8",
+        6,
+        8
+      ],
+      [
+        "29e7bf42fd88-145",
+        27,
+        12
+      ],
+      [
+        "d494f4d97eb5-14",
+        30,
+        12
+      ]
+    ]
+  },
+  "sleep": {
+    "word": "sleep",
+    "positives": 89,
+    "uid": "Y4hixcGyOoQ--105",
+    "text": "the ability to sleep deeply at night",
+    "start": 18,
+    "length": 8,
+    "score": 0.32210230827331543,
+    "consensus": 0.5037258267402649,
+    "best_windows": [
+      [
+        "Y4hixcGyOoQ--105",
+        18,
+        8
+      ],
+      [
+        "aetXJzZET68--20",
+        63,
+        8
+      ],
+      [
+        "1ABuSBGJlwk--211",
+        24,
+        8
+      ],
+      [
+        "LoRoTolSRO0--230",
+        15,
+        8
+      ],
+      [
+        "lXSHkJsuw2s--11",
+        21,
+        8
+      ],
+      [
+        "LoRoTolSRO0--263",
+        6,
+        8
+      ]
+    ]
+  },
+  "give": {
+    "word": "give",
+    "positives": 150,
+    "uid": "3lBUYbTn934--4",
+    "text": "they give expensive gifts to to the President or the Prime Minister.",
+    "start": 81,
+    "length": 12,
+    "score": -0.014803171157836914,
+    "consensus": 0.42370349168777466,
+    "best_windows": [
+      [
+        "3lBUYbTn934--4",
+        81,
+        12
+      ],
+      [
+        "9b96L_5O_vw--7",
+        45,
+        8
+      ],
+      [
+        "ky90wy5wsO4--7",
+        18,
+        8
+      ],
+      [
+        "lmgXmERWCGE--19",
+        51,
+        8
+      ],
+      [
+        "C6CIPVno_yQ--8",
+        54,
+        16
+      ],
+      [
+        "YnvT2TZt17c_d",
+        87,
+        12
+      ]
+    ]
+  },
+  "like": {
+    "word": "like",
+    "positives": 150,
+    "uid": "_-WlcSxiqjQ--54",
+    "text": "Shabaaz said just like how he helped people,",
+    "start": 9,
+    "length": 8,
+    "score": -0.012839853763580322,
+    "consensus": 0.43164876103401184,
+    "best_windows": [
+      [
+        "_-WlcSxiqjQ--54",
+        9,
+        8
+      ],
+      [
+        "xm5YC-KDXyg--11",
+        18,
+        8
+      ],
+      [
+        "d0cKwTPoCAY--0",
+        27,
+        8
+      ],
+      [
+        "Bx047psani8--106",
+        27,
+        8
+      ],
+      [
+        "7bccd31315d7-18",
+        15,
+        8
+      ],
+      [
+        "hwfdG2jY0xs--22",
+        54,
+        8
+      ]
+    ]
+  },
+  "need": {
+    "word": "need",
+    "positives": 150,
+    "uid": "1ABuSBGJlwk--243",
+    "text": "You won\u2019t be need them anymore",
+    "start": 6,
+    "length": 12,
+    "score": -0.003068864345550537,
+    "consensus": 0.43728160858154297,
+    "best_windows": [
+      [
+        "1ABuSBGJlwk--243",
+        6,
+        12
+      ],
+      [
+        "N8aBoRiTBEE--1",
+        27,
+        8
+      ],
+      [
+        "fvMpk94fIDI--3",
+        18,
+        12
+      ],
+      [
+        "nWXVnRgJCqk--18",
+        0,
+        16
+      ],
+      [
+        "s2vP3P5pF2k--2",
+        15,
+        8
+      ],
+      [
+        "VnU7dyXgsAo_e2",
+        87,
+        8
+      ]
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "checkpoint": "signbridge_seq2seq_v5.pt",
+  "precision_target": 0.9,
+  "threshold": -0.05888896174728873,
+  "INCLUDE unseen signers": {
+    "answered": 0.04666666666666667,
+    "right_when_answered": 0.8857142857142857,
+    "examples": [
+      {
+        "hyp": "computer",
+        "ref": "computer"
+      },
+      {
+        "hyp": "president",
+        "ref": "president"
+      },
+      {
+        "hyp": "patient hour wednesday",
+        "ref": "patient hour wednesday"
+      },
+      {
+        "hyp": "computer",
+        "ref": "computer"
+      },
+      {
+        "hyp": "sister school",
+        "ref": "sister school"
+      },
+      {
+        "hyp": "orange car crowd transportation",
+        "ref": "orange car crowd transportation"
+      },
+      {
+        "hyp": "india",
+        "ref": "india"
+      },
+      {
+        "hyp": "reporter",
+        "ref": "reporter"
+      }
+    ]
+  },
+  "iSign validation": {
+    "answered": 0.0006666666666666666,
+    "right_when_answered": 1.0,
+    "examples": [
+      {
+        "hyp": "blank",
+        "ref": "blank"
+      }
+    ]
+  },
+  "reviewed sentences": {
+    "answered": 0.05202312138728324,
+    "right_when_answered": 1.0,
+    "examples": [
+      {
+        "hyp": "let's write",
+        "ref": "let's write"
+      },
+      {
+        "hyp": "2",
+        "ref": "2"
+      },
+      {
+        "hyp": "1",
+        "ref": "1"
+      },
+      {
+        "hyp": "let's talk",
+        "ref": "let's talk"
+      },
+      {
+        "hyp": "let's read",
+        "ref": "let's read"
+      },
+      {
+        "hyp": "let's talk",
+        "ref": "let's talk"
+      },
+      {
+        "hyp": "let's write",
+        "ref": "let's write"
+      },
+      {
+        "hyp": "say aloud",
+        "ref": "say aloud"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "takes_read_back": {
+    "good": "5/5",
+    "hello": "5/5",
+    "how are you": "5/5",
+    "mother": "5/5",
+    "no": "5/5",
+    "slideshow": "12/12",
+    "thank you": "5/5",
+    "victory": "10/10",
+    "what is your name": "5/5",
+    "yes": "5/5"
+  },
+  "dataset_isolated_before": 0.7466666666666667,
+  "dataset_isolated_after": 0.7433333333333333,
+  "new_words": [
+    "no",
+    "slideshow",
+    "victory",
+    "what is your name"
+  ]
+}
